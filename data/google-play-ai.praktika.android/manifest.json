@@ -1,0 +1,1101 @@
+{
+  "sourceUrl": "https://appmagic.rocks/google-play/praktika-ai-language-tutor/ai.praktika.android",
+  "crawledAt": "2026-05-12T08:48:49.755Z",
+  "productSlug": "praktika-ai-language-tutor",
+  "store": 1,
+  "storeApplicationId": "ai.praktika.android",
+  "unitedApplicationId": 14666488,
+  "appIds": [
+    "ai.praktika.android",
+    "1624701477",
+    "5866952716138453027",
+    "1624701479"
+  ],
+  "apiResponses": [
+    {
+      "name": "01-search-by-ids",
+      "url": "https://appmagic.rocks/api/v2/united-applications/search-by-ids",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/01-search-by-ids.json"
+    },
+    {
+      "name": "02-app-info",
+      "url": "https://appmagic.rocks/api/v2/applications/app-info",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/02-app-info.json"
+    },
+    {
+      "name": "03-similarity-app-info",
+      "url": "https://appmagic.rocks/api/v2/similarity/app-info",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/03-similarity-app-info.json"
+    },
+    {
+      "name": "04-data-countries",
+      "url": "https://appmagic.rocks/api/v2/united-applications/data-countries?united_application_id=14666488",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/04-data-countries.json"
+    },
+    {
+      "name": "05-creative-infos",
+      "url": "https://appmagic.rocks/api/v2/dmint/tops/creativeInfos?aggregation=day&dateTo=2026-05-11&dateFrom=2026-02-10&country=WW&offset=0&scoreMetric=impression&count=50&sort=score&appIds=ai.praktika.android&appIds=1624701477&appIds=5866952716138453027&appIds=1624701479",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/05-creative-infos.json"
+    },
+    {
+      "name": "creative-cb44fbe2-495f-0a39-e03d-89e982369351",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=cb44fbe2-495f-0a39-e03d-89e982369351&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/cb44fbe2-495f-0a39-e03d-89e982369351.json"
+    },
+    {
+      "name": "creative-4aded712-1acf-0c89-e23d-7a596736b007",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=4aded712-1acf-0c89-e23d-7a596736b007&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/4aded712-1acf-0c89-e23d-7a596736b007.json"
+    },
+    {
+      "name": "creative-b04e47c0-700c-0293-e72f-20485c819449",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=b04e47c0-700c-0293-e72f-20485c819449&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/b04e47c0-700c-0293-e72f-20485c819449.json"
+    },
+    {
+      "name": "creative-2c2b4c04-6947-0367-e883-6fd7a87f5af0",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2c2b4c04-6947-0367-e883-6fd7a87f5af0&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/2c2b4c04-6947-0367-e883-6fd7a87f5af0.json"
+    },
+    {
+      "name": "creative-69cd54e5-57ab-002e-fe2c-fff01fe669d2",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=69cd54e5-57ab-002e-fe2c-fff01fe669d2&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/69cd54e5-57ab-002e-fe2c-fff01fe669d2.json"
+    },
+    {
+      "name": "creative-1e8a7af9-8701-013a-e5bc-8f67d2bdc70a",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=1e8a7af9-8701-013a-e5bc-8f67d2bdc70a&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/1e8a7af9-8701-013a-e5bc-8f67d2bdc70a.json"
+    },
+    {
+      "name": "creative-9b8e0576-e63f-088e-e166-5b12fee06172",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=9b8e0576-e63f-088e-e166-5b12fee06172&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/9b8e0576-e63f-088e-e166-5b12fee06172.json"
+    },
+    {
+      "name": "creative-ec61444a-3b4b-00bd-e0da-ae0d6c95a902",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=ec61444a-3b4b-00bd-e0da-ae0d6c95a902&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/ec61444a-3b4b-00bd-e0da-ae0d6c95a902.json"
+    },
+    {
+      "name": "creative-c84dabeb-23d4-0fce-ff2f-0ee89fd9db9e",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c84dabeb-23d4-0fce-ff2f-0ee89fd9db9e&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/c84dabeb-23d4-0fce-ff2f-0ee89fd9db9e.json"
+    },
+    {
+      "name": "creative-d80e3144-5a2e-01f3-ff46-615dd72dbbbc",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d80e3144-5a2e-01f3-ff46-615dd72dbbbc&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/d80e3144-5a2e-01f3-ff46-615dd72dbbbc.json"
+    },
+    {
+      "name": "creative-d0e598ce-469c-0fb0-f251-22d9d06e59fe",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d0e598ce-469c-0fb0-f251-22d9d06e59fe&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/d0e598ce-469c-0fb0-f251-22d9d06e59fe.json"
+    },
+    {
+      "name": "creative-b71ac5e3-37a7-0c35-e52b-071d4636f2e1",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=b71ac5e3-37a7-0c35-e52b-071d4636f2e1&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/b71ac5e3-37a7-0c35-e52b-071d4636f2e1.json"
+    },
+    {
+      "name": "creative-899689bb-136f-0867-ff7f-acbc2b9d292b",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=899689bb-136f-0867-ff7f-acbc2b9d292b&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/899689bb-136f-0867-ff7f-acbc2b9d292b.json"
+    },
+    {
+      "name": "creative-0a53a350-9585-0e77-edbf-0d36db7007dc",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=0a53a350-9585-0e77-edbf-0d36db7007dc&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/0a53a350-9585-0e77-edbf-0d36db7007dc.json"
+    },
+    {
+      "name": "creative-5ca1550d-214c-0065-f88b-4d8046437623",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=5ca1550d-214c-0065-f88b-4d8046437623&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/5ca1550d-214c-0065-f88b-4d8046437623.json"
+    },
+    {
+      "name": "creative-69ae02d6-c63c-053b-f7dd-b429997d423e",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=69ae02d6-c63c-053b-f7dd-b429997d423e&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/69ae02d6-c63c-053b-f7dd-b429997d423e.json"
+    },
+    {
+      "name": "creative-c696ca9e-c996-0a08-e3f0-986ca7c812b3",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c696ca9e-c996-0a08-e3f0-986ca7c812b3&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/c696ca9e-c996-0a08-e3f0-986ca7c812b3.json"
+    },
+    {
+      "name": "creative-8f171a0b-d139-0a8b-f31e-3c83a5560c41",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=8f171a0b-d139-0a8b-f31e-3c83a5560c41&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/8f171a0b-d139-0a8b-f31e-3c83a5560c41.json"
+    },
+    {
+      "name": "creative-cfe34c21-d922-0f64-e4a5-a7c1fc6c8bb6",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=cfe34c21-d922-0f64-e4a5-a7c1fc6c8bb6&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/cfe34c21-d922-0f64-e4a5-a7c1fc6c8bb6.json"
+    },
+    {
+      "name": "creative-60da004d-e162-0633-e945-668c42361bea",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=60da004d-e162-0633-e945-668c42361bea&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/60da004d-e162-0633-e945-668c42361bea.json"
+    },
+    {
+      "name": "creative-a89f347d-eefc-03fe-e977-98d133020672",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=a89f347d-eefc-03fe-e977-98d133020672&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/a89f347d-eefc-03fe-e977-98d133020672.json"
+    },
+    {
+      "name": "creative-b881d71d-b56c-0496-e20c-75575298a986",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=b881d71d-b56c-0496-e20c-75575298a986&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/b881d71d-b56c-0496-e20c-75575298a986.json"
+    },
+    {
+      "name": "creative-d306bdd1-7f7a-0acb-f344-6b44fbb94fc0",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d306bdd1-7f7a-0acb-f344-6b44fbb94fc0&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/d306bdd1-7f7a-0acb-f344-6b44fbb94fc0.json"
+    },
+    {
+      "name": "creative-331a5669-14e1-0061-fec8-4d4b39e583b9",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=331a5669-14e1-0061-fec8-4d4b39e583b9&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/331a5669-14e1-0061-fec8-4d4b39e583b9.json"
+    },
+    {
+      "name": "creative-f8dfd37e-1197-04cc-f5a4-b9a116d9a865",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=f8dfd37e-1197-04cc-f5a4-b9a116d9a865&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/f8dfd37e-1197-04cc-f5a4-b9a116d9a865.json"
+    },
+    {
+      "name": "creative-43477bf6-8c69-089a-fe8e-2340448a9381",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=43477bf6-8c69-089a-fe8e-2340448a9381&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/43477bf6-8c69-089a-fe8e-2340448a9381.json"
+    },
+    {
+      "name": "creative-0f80c3b2-8093-0bef-e475-ed5ee1f3d4d8",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=0f80c3b2-8093-0bef-e475-ed5ee1f3d4d8&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/0f80c3b2-8093-0bef-e475-ed5ee1f3d4d8.json"
+    },
+    {
+      "name": "creative-4ca971e5-6ac9-0ba3-ece9-798011d226bf",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=4ca971e5-6ac9-0ba3-ece9-798011d226bf&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/4ca971e5-6ac9-0ba3-ece9-798011d226bf.json"
+    },
+    {
+      "name": "creative-c70ff311-07f6-05f0-e1d9-697492a504ef",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c70ff311-07f6-05f0-e1d9-697492a504ef&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/c70ff311-07f6-05f0-e1d9-697492a504ef.json"
+    },
+    {
+      "name": "creative-7a989257-3839-0eba-e46d-f3711328355a",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=7a989257-3839-0eba-e46d-f3711328355a&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/7a989257-3839-0eba-e46d-f3711328355a.json"
+    },
+    {
+      "name": "creative-85d16d2e-72ef-4c02-9a85-f83378293dbb",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=85d16d2e-72ef-4c02-9a85-f83378293dbb&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/85d16d2e-72ef-4c02-9a85-f83378293dbb.json"
+    },
+    {
+      "name": "creative-9849f927-5ede-0483-fe03-c4d89943d353",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=9849f927-5ede-0483-fe03-c4d89943d353&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/9849f927-5ede-0483-fe03-c4d89943d353.json"
+    },
+    {
+      "name": "creative-9b182c58-e828-04c7-fa11-19b2f351c604",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=9b182c58-e828-04c7-fa11-19b2f351c604&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/9b182c58-e828-04c7-fa11-19b2f351c604.json"
+    },
+    {
+      "name": "creative-439c6b9a-6799-01f4-f18e-aada2fa6f88b",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=439c6b9a-6799-01f4-f18e-aada2fa6f88b&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/439c6b9a-6799-01f4-f18e-aada2fa6f88b.json"
+    },
+    {
+      "name": "creative-2448570a-4949-02a0-eb14-da4e033a5149",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2448570a-4949-02a0-eb14-da4e033a5149&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/2448570a-4949-02a0-eb14-da4e033a5149.json"
+    },
+    {
+      "name": "creative-e44cd79a-7e51-0db7-e303-a62e263638ea",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=e44cd79a-7e51-0db7-e303-a62e263638ea&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/e44cd79a-7e51-0db7-e303-a62e263638ea.json"
+    },
+    {
+      "name": "creative-87fc6c9b-7505-0d05-ee5d-e7bca14fa2ca",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=87fc6c9b-7505-0d05-ee5d-e7bca14fa2ca&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/87fc6c9b-7505-0d05-ee5d-e7bca14fa2ca.json"
+    },
+    {
+      "name": "creative-c96ec229-e76d-00a1-ed78-86083ee11dec",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c96ec229-e76d-00a1-ed78-86083ee11dec&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/c96ec229-e76d-00a1-ed78-86083ee11dec.json"
+    },
+    {
+      "name": "creative-e697e71b-5de4-01ec-f237-b0a1e235a45a",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=e697e71b-5de4-01ec-f237-b0a1e235a45a&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/e697e71b-5de4-01ec-f237-b0a1e235a45a.json"
+    },
+    {
+      "name": "creative-8eef8202-5d5d-0f23-fc8b-40ca847f6f36",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=8eef8202-5d5d-0f23-fc8b-40ca847f6f36&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/8eef8202-5d5d-0f23-fc8b-40ca847f6f36.json"
+    },
+    {
+      "name": "creative-9f315fca-ac31-082b-eaf0-51201cb0c2af",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=9f315fca-ac31-082b-eaf0-51201cb0c2af&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/9f315fca-ac31-082b-eaf0-51201cb0c2af.json"
+    },
+    {
+      "name": "creative-5286709d-74fd-0a56-fdeb-b818f53ac087",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=5286709d-74fd-0a56-fdeb-b818f53ac087&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/5286709d-74fd-0a56-fdeb-b818f53ac087.json"
+    },
+    {
+      "name": "creative-d1f1677a-7802-0e03-f7ef-562dcd0699bf",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d1f1677a-7802-0e03-f7ef-562dcd0699bf&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/d1f1677a-7802-0e03-f7ef-562dcd0699bf.json"
+    },
+    {
+      "name": "creative-d72213d8-a7fe-0b64-e14c-cf4b9ee11051",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d72213d8-a7fe-0b64-e14c-cf4b9ee11051&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/d72213d8-a7fe-0b64-e14c-cf4b9ee11051.json"
+    },
+    {
+      "name": "creative-baadbfe5-3463-04b3-e525-051c2c75c395",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=baadbfe5-3463-04b3-e525-051c2c75c395&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/baadbfe5-3463-04b3-e525-051c2c75c395.json"
+    },
+    {
+      "name": "creative-ec61a51e-eed5-005e-fdb7-1cfc218ce4c3",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=ec61a51e-eed5-005e-fdb7-1cfc218ce4c3&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/ec61a51e-eed5-005e-fdb7-1cfc218ce4c3.json"
+    },
+    {
+      "name": "creative-ac4848f8-22a0-04d5-fb69-c7b76932a386",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=ac4848f8-22a0-04d5-fb69-c7b76932a386&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/ac4848f8-22a0-04d5-fb69-c7b76932a386.json"
+    },
+    {
+      "name": "creative-9672bcaf-fbe2-0b9f-faff-a6f8de670824",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=9672bcaf-fbe2-0b9f-faff-a6f8de670824&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/9672bcaf-fbe2-0b9f-faff-a6f8de670824.json"
+    },
+    {
+      "name": "creative-a21699dd-b889-0d84-f9c1-854ec5359702",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=a21699dd-b889-0d84-f9c1-854ec5359702&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/a21699dd-b889-0d84-f9c1-854ec5359702.json"
+    },
+    {
+      "name": "creative-767a3e88-7abd-06b6-ed2f-2fe145217650",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=767a3e88-7abd-06b6-ed2f-2fe145217650&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/creative-details/767a3e88-7abd-06b6-ed2f-2fe145217650.json"
+    }
+  ],
+  "downloadedAssets": [
+    {
+      "creativeId": "69cd54e5-57ab-002e-fe2c-fff01fe669d2",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQP1DdZLjL3zvz0SOFGJFcahew0f0A_t2REn6CGkmQdC8kCGGT86c51zn_XkUQ2RZFKt7kIR8T7n27au2LqlsqWdTSfOFiCdPN3GS2FJGu0rkg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/69cd54e5-57ab-002e-fe2c-fff01fe669d2-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4764221
+    },
+    {
+      "creativeId": "69cd54e5-57ab-002e-fe2c-fff01fe669d2",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/69/69c/69cd/69cd5/69cd54/69cd54e5-57ab-002e-fe2c-fff01fe669d2/AQP1DdZLjL3zvz0SOFGJFcahew0f0A_t2REn6CGkmQdC8kCGGT86c51zn_XkUQ2RZFKt7kIR8T7n27au2LqlsqWdTSfOFiCdPN3GS2FJGu0rkg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/69cd54e5-57ab-002e-fe2c-fff01fe669d2-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 44838
+    },
+    {
+      "creativeId": "cb44fbe2-495f-0a39-e03d-89e982369351",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNi2WNotMO1-5JpHSwtcb1FFkTAJRE2EuaE6UZKsVEEmM0vQBOHE5YuUUA4NSv-s5CGYLz67Cg-kG2UmiLAbleVsp3vNPHmu_iFWiXRmiswag.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/cb44fbe2-495f-0a39-e03d-89e982369351-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4106987
+    },
+    {
+      "creativeId": "cb44fbe2-495f-0a39-e03d-89e982369351",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/cb/cb4/cb44/cb44f/cb44fb/cb44fbe2-495f-0a39-e03d-89e982369351/AQNi2WNotMO1-5JpHSwtcb1FFkTAJRE2EuaE6UZKsVEEmM0vQBOHE5YuUUA4NSv-s5CGYLz67Cg-kG2UmiLAbleVsp3vNPHmu_iFWiXRmiswag.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/cb44fbe2-495f-0a39-e03d-89e982369351-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 54673
+    },
+    {
+      "creativeId": "2c2b4c04-6947-0367-e883-6fd7a87f5af0",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOOj1_9kPhO5PjALqIH5fq7PJG-XLFdXzIvxzmBZZUQlCE-ODG0qMBLpN1qS-GbrptsWTY9tfccGFwd2qJNuXPa1qF61gk74boGcF4mv2U8Gw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/2c2b4c04-6947-0367-e883-6fd7a87f5af0-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5649688
+    },
+    {
+      "creativeId": "2c2b4c04-6947-0367-e883-6fd7a87f5af0",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2c/2c2/2c2b/2c2b4/2c2b4c/2c2b4c04-6947-0367-e883-6fd7a87f5af0/AQOOj1_9kPhO5PjALqIH5fq7PJG-XLFdXzIvxzmBZZUQlCE-ODG0qMBLpN1qS-GbrptsWTY9tfccGFwd2qJNuXPa1qF61gk74boGcF4mv2U8Gw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/2c2b4c04-6947-0367-e883-6fd7a87f5af0-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 76221
+    },
+    {
+      "creativeId": "1e8a7af9-8701-013a-e5bc-8f67d2bdc70a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMsj-yf3U48NRNsAysGc5yTfot9gItyYKyEa2ucOuRYiRJCdAY_Oo_LXsBQCSrOAw-nAcJ9WwWHuAUglO6SpRXdV3d20WK1Ac_JmTD3r8sxfg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/1e8a7af9-8701-013a-e5bc-8f67d2bdc70a-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4097848
+    },
+    {
+      "creativeId": "1e8a7af9-8701-013a-e5bc-8f67d2bdc70a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/1/1e/1e8/1e8a/1e8a7/1e8a7a/1e8a7af9-8701-013a-e5bc-8f67d2bdc70a/AQMsj-yf3U48NRNsAysGc5yTfot9gItyYKyEa2ucOuRYiRJCdAY_Oo_LXsBQCSrOAw-nAcJ9WwWHuAUglO6SpRXdV3d20WK1Ac_JmTD3r8sxfg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/1e8a7af9-8701-013a-e5bc-8f67d2bdc70a-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 71416
+    },
+    {
+      "creativeId": "4aded712-1acf-0c89-e23d-7a596736b007",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNKVr7cHASDESJsTKOFjo6de8a_SamKSJAlKvjKBhzWDbGTh0ESkkf4-7FAQ8va59xmGx9KDJKkaQsmoA5W7Hqe9orfAwSxNnSRx7tlqT_2Vg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/4aded712-1acf-0c89-e23d-7a596736b007-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5806036
+    },
+    {
+      "creativeId": "4aded712-1acf-0c89-e23d-7a596736b007",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/4a/4ad/4ade/4aded/4aded7/4aded712-1acf-0c89-e23d-7a596736b007/AQNKVr7cHASDESJsTKOFjo6de8a_SamKSJAlKvjKBhzWDbGTh0ESkkf4-7FAQ8va59xmGx9KDJKkaQsmoA5W7Hqe9orfAwSxNnSRx7tlqT_2Vg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/4aded712-1acf-0c89-e23d-7a596736b007-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 69947
+    },
+    {
+      "creativeId": "b04e47c0-700c-0293-e72f-20485c819449",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQM1Wov3wGEUonW0F1M2Q6mIVtSvAEcp4P_02aZ5ZEJvP35AbSCMtLTIqenmNbnbhMD7Td3yCEmUpAw33e9rVCa-B6WrCIyz11tEeqBObDmrcA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/b04e47c0-700c-0293-e72f-20485c819449-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2977329
+    },
+    {
+      "creativeId": "b04e47c0-700c-0293-e72f-20485c819449",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/b/b0/b04/b04e/b04e4/b04e47/b04e47c0-700c-0293-e72f-20485c819449/AQM1Wov3wGEUonW0F1M2Q6mIVtSvAEcp4P_02aZ5ZEJvP35AbSCMtLTIqenmNbnbhMD7Td3yCEmUpAw33e9rVCa-B6WrCIyz11tEeqBObDmrcA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/b04e47c0-700c-0293-e72f-20485c819449-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 53250
+    },
+    {
+      "creativeId": "d80e3144-5a2e-01f3-ff46-615dd72dbbbc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMqfZhfK2HIRx_8_zittWQzjqQZXNGFlDWFSpCZLQ66-NTDtAjetYa2Id4ypClywb2dLnrbvczM6nTtjN0M4GU6RLWok5N4f4SRO7ZshPEUzA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d80e3144-5a2e-01f3-ff46-615dd72dbbbc-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3034358
+    },
+    {
+      "creativeId": "d80e3144-5a2e-01f3-ff46-615dd72dbbbc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d8/d80/d80e/d80e3/d80e31/d80e3144-5a2e-01f3-ff46-615dd72dbbbc/AQMqfZhfK2HIRx_8_zittWQzjqQZXNGFlDWFSpCZLQ66-NTDtAjetYa2Id4ypClywb2dLnrbvczM6nTtjN0M4GU6RLWok5N4f4SRO7ZshPEUzA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d80e3144-5a2e-01f3-ff46-615dd72dbbbc-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 57748
+    },
+    {
+      "creativeId": "c84dabeb-23d4-0fce-ff2f-0ee89fd9db9e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOq10SKiz3P2-mKIcgxGBs4vNIEltosMpxo3OWLKsQZH2vU6aXsy8gWRg-8_0Q9Z1WowNpHx-Mnc15aE4XLL2qmuiRhE22E1uULCtBGVLVRQg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/c84dabeb-23d4-0fce-ff2f-0ee89fd9db9e-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4908359
+    },
+    {
+      "creativeId": "c84dabeb-23d4-0fce-ff2f-0ee89fd9db9e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/c8/c84/c84d/c84da/c84dab/c84dabeb-23d4-0fce-ff2f-0ee89fd9db9e/AQOq10SKiz3P2-mKIcgxGBs4vNIEltosMpxo3OWLKsQZH2vU6aXsy8gWRg-8_0Q9Z1WowNpHx-Mnc15aE4XLL2qmuiRhE22E1uULCtBGVLVRQg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/c84dabeb-23d4-0fce-ff2f-0ee89fd9db9e-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 66907
+    },
+    {
+      "creativeId": "9b8e0576-e63f-088e-e166-5b12fee06172",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNQPcwwyLfftnM6AUU3Etjg_K-Wdn99IYOqWhniIr6aFYB8KpZifKOkOF-mCg2pGnjFNMyDDgNoe82zLVpwda5NvmCRqoLrFHPTDer5eOeLwg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9b8e0576-e63f-088e-e166-5b12fee06172-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4582571
+    },
+    {
+      "creativeId": "9b8e0576-e63f-088e-e166-5b12fee06172",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/f/f5/f51/f513/f5130/f51309/f5130914-d6a6-0815-ff18-122cbf03e63b/AQNQPcwwyLfftnM6AUU3Etjg_K-Wdn99IYOqWhniIr6aFYB8KpZifKOkOF-mCg2pGnjFNMyDDgNoe82zLVpwda5NvmCRqoLrFHPTDer5eOeLwg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9b8e0576-e63f-088e-e166-5b12fee06172-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 47208
+    },
+    {
+      "creativeId": "b71ac5e3-37a7-0c35-e52b-071d4636f2e1",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPrbRBP3DceYiLMAYCJjSOExRvRVIgiQ2Fi38x_4kqrAQx8b7bvh0jWTvfhNANh8H_HiIA9jWn7dKrh5QhQTwRQ1peYfPB_V3DjGy-w-vYgxg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/b71ac5e3-37a7-0c35-e52b-071d4636f2e1-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 6267262
+    },
+    {
+      "creativeId": "b71ac5e3-37a7-0c35-e52b-071d4636f2e1",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/b/b7/b71/b71a/b71ac/b71ac5/b71ac5e3-37a7-0c35-e52b-071d4636f2e1/AQPrbRBP3DceYiLMAYCJjSOExRvRVIgiQ2Fi38x_4kqrAQx8b7bvh0jWTvfhNANh8H_HiIA9jWn7dKrh5QhQTwRQ1peYfPB_V3DjGy-w-vYgxg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/b71ac5e3-37a7-0c35-e52b-071d4636f2e1-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 80497
+    },
+    {
+      "creativeId": "0a53a350-9585-0e77-edbf-0d36db7007dc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQO7s5SwD3YbPgi2cEVf3wfyo2PPPbC4cliN3JuF0JE37ah8TG4P_bc38XPeUU_-NLaEqV98L07-6Q-rzr0Mi8mw7p-nG4zzTKsm6wUTAuFpRw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/0a53a350-9585-0e77-edbf-0d36db7007dc-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2118050
+    },
+    {
+      "creativeId": "0a53a350-9585-0e77-edbf-0d36db7007dc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/42/427/4276/42763/427637/427637f6-507c-0594-fb09-fc9c81a331fe/AQO2ybYop8NBA1DbNhswVS_RsAbu3MwRAGDTQu331f2e3NdDE6ugG9ssiI_z7DW_a1vABjq1hnL3AeU-gpaI0Nuh207j6WbGTFBIjM_jlMDw4g.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/0a53a350-9585-0e77-edbf-0d36db7007dc-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 29183
+    },
+    {
+      "creativeId": "899689bb-136f-0867-ff7f-acbc2b9d292b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPDYi74xrQJdjrqSQwHolOkVeT52kaRbT2zT4U9BJwBv41ESTM6tShPuAtx1t2l9MNgIKs6O9GUjv1vHKProVS9X78D_5W-JWL7F6hHfV4zRg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/899689bb-136f-0867-ff7f-acbc2b9d292b-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3803860
+    },
+    {
+      "creativeId": "899689bb-136f-0867-ff7f-acbc2b9d292b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/89/899/8996/89968/899689/899689bb-136f-0867-ff7f-acbc2b9d292b/AQPDYi74xrQJdjrqSQwHolOkVeT52kaRbT2zT4U9BJwBv41ESTM6tShPuAtx1t2l9MNgIKs6O9GUjv1vHKProVS9X78D_5W-JWL7F6hHfV4zRg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/899689bb-136f-0867-ff7f-acbc2b9d292b-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 67692
+    },
+    {
+      "creativeId": "ec61444a-3b4b-00bd-e0da-ae0d6c95a902",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMnx618t9lbMULO-gcSq4hkKsm3HnAfkwn-C1gLOqvoxXD3CLCUWf7Odys54_JmtxkwQ6NtVPsDScS-lsAQFkfW7yGyvkhJcHZPBRqCDqk0pw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/ec61444a-3b4b-00bd-e0da-ae0d6c95a902-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5110545
+    },
+    {
+      "creativeId": "ec61444a-3b4b-00bd-e0da-ae0d6c95a902",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/ec/ec6/ec61/ec614/ec6144/ec61444a-3b4b-00bd-e0da-ae0d6c95a902/AQMnx618t9lbMULO-gcSq4hkKsm3HnAfkwn-C1gLOqvoxXD3CLCUWf7Odys54_JmtxkwQ6NtVPsDScS-lsAQFkfW7yGyvkhJcHZPBRqCDqk0pw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/ec61444a-3b4b-00bd-e0da-ae0d6c95a902-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 48665
+    },
+    {
+      "creativeId": "69ae02d6-c63c-053b-f7dd-b429997d423e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQN9EThbdGlvT2hwLtrySbGeLvhg9_BgGlUG_hsNC0zowUyDkR2TDlkCCmwFnmJJoWe-Hxyafv1Lfs0M0xxUpgxRbkuOJdk79bTFNGKCcq3dGQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/69ae02d6-c63c-053b-f7dd-b429997d423e-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3817762
+    },
+    {
+      "creativeId": "69ae02d6-c63c-053b-f7dd-b429997d423e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/69/69a/69ae/69ae0/69ae02/69ae02d6-c63c-053b-f7dd-b429997d423e/AQN9EThbdGlvT2hwLtrySbGeLvhg9_BgGlUG_hsNC0zowUyDkR2TDlkCCmwFnmJJoWe-Hxyafv1Lfs0M0xxUpgxRbkuOJdk79bTFNGKCcq3dGQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/69ae02d6-c63c-053b-f7dd-b429997d423e-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 63174
+    },
+    {
+      "creativeId": "5ca1550d-214c-0065-f88b-4d8046437623",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQM2APgAXoykKlQy-uDaP4AJCmmoGpNWlG1bFWHviDlB33_aPTQxm9bYLbKXXt4AyUz2O1VMDDuQxS1HufpkFkTUKUTd3WOJRNznXMv2zPwR_w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/5ca1550d-214c-0065-f88b-4d8046437623-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3193812
+    },
+    {
+      "creativeId": "5ca1550d-214c-0065-f88b-4d8046437623",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/5c/5ca/5ca1/5ca15/5ca155/5ca1550d-214c-0065-f88b-4d8046437623/AQM2APgAXoykKlQy-uDaP4AJCmmoGpNWlG1bFWHviDlB33_aPTQxm9bYLbKXXt4AyUz2O1VMDDuQxS1HufpkFkTUKUTd3WOJRNznXMv2zPwR_w.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/5ca1550d-214c-0065-f88b-4d8046437623-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 46332
+    },
+    {
+      "creativeId": "c696ca9e-c996-0a08-e3f0-986ca7c812b3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPTg5VV68VLT_s7Xx6LmFT1xxs7uyXEfwgCZq5s2pLhUQnec9kmO0hb8so7W-EmGViMkpKnFx5gDsnJN8v4Pzi2tGwUbw4U4k2UNUet1KYJOA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/c696ca9e-c996-0a08-e3f0-986ca7c812b3-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 7760887
+    },
+    {
+      "creativeId": "c696ca9e-c996-0a08-e3f0-986ca7c812b3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/c6/c69/c696/c696c/c696ca/c696ca9e-c996-0a08-e3f0-986ca7c812b3/AQPTg5VV68VLT_s7Xx6LmFT1xxs7uyXEfwgCZq5s2pLhUQnec9kmO0hb8so7W-EmGViMkpKnFx5gDsnJN8v4Pzi2tGwUbw4U4k2UNUet1KYJOA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/c696ca9e-c996-0a08-e3f0-986ca7c812b3-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 74451
+    },
+    {
+      "creativeId": "d0e598ce-469c-0fb0-f251-22d9d06e59fe",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNWojXZL70M_nZ3HVfnd6PuwMC8-TQCmznCHof65cUL7Xa_mgMM1_YtaBoddr17kqg3LzvLI48yT_56t-YYp_dS3u5a5EYVSDrB8tLoVdVyrg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d0e598ce-469c-0fb0-f251-22d9d06e59fe-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4331687
+    },
+    {
+      "creativeId": "d0e598ce-469c-0fb0-f251-22d9d06e59fe",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d0/d0e/d0e5/d0e59/d0e598/d0e598ce-469c-0fb0-f251-22d9d06e59fe/AQNWojXZL70M_nZ3HVfnd6PuwMC8-TQCmznCHof65cUL7Xa_mgMM1_YtaBoddr17kqg3LzvLI48yT_56t-YYp_dS3u5a5EYVSDrB8tLoVdVyrg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d0e598ce-469c-0fb0-f251-22d9d06e59fe-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 42187
+    },
+    {
+      "creativeId": "8f171a0b-d139-0a8b-f31e-3c83a5560c41",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPXeOxolJy1aT5qVpCIb0DJBjNenwRcitc-tvY5Gvl1iIJOc9-CZMiyiQSwttVr7JjpYi3JKIxo8mDTUuGW2jY_tH5GxvA_Sg0A_zy7L4LbWg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/8f171a0b-d139-0a8b-f31e-3c83a5560c41-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 7885842
+    },
+    {
+      "creativeId": "8f171a0b-d139-0a8b-f31e-3c83a5560c41",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/96/96e/96e5/96e5b/96e5b0/96e5b023-af32-0ff5-e15f-4d7e9cb0814b/AQPXeOxolJy1aT5qVpCIb0DJBjNenwRcitc-tvY5Gvl1iIJOc9-CZMiyiQSwttVr7JjpYi3JKIxo8mDTUuGW2jY_tH5GxvA_Sg0A_zy7L4LbWg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/8f171a0b-d139-0a8b-f31e-3c83a5560c41-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 42327
+    },
+    {
+      "creativeId": "b881d71d-b56c-0496-e20c-75575298a986",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNHFsP_dAINR3nzRrUUBlA4Xnd_VZ8YVAahSXVhY7mhLJhWMYr2Sz_cOq6r8aUzWFG7uTJwaYqbqHmvCKCoydzPcQQe-dkDwSP-bdPaTrPefA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/b881d71d-b56c-0496-e20c-75575298a986-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3936396
+    },
+    {
+      "creativeId": "b881d71d-b56c-0496-e20c-75575298a986",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/b/b8/b88/b881/b881d/b881d7/b881d71d-b56c-0496-e20c-75575298a986/AQNHFsP_dAINR3nzRrUUBlA4Xnd_VZ8YVAahSXVhY7mhLJhWMYr2Sz_cOq6r8aUzWFG7uTJwaYqbqHmvCKCoydzPcQQe-dkDwSP-bdPaTrPefA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/b881d71d-b56c-0496-e20c-75575298a986-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 42223
+    },
+    {
+      "creativeId": "a89f347d-eefc-03fe-e977-98d133020672",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMQPPa6TL2cuNnM3BpvGOulpbTw7s4CVkU0tPFOqoWITf1iMPanpPBrSmvCcY4kSTExGD91JaMxIi_3ncTW8tANAKYCUEgqljv0iXhBX3VzzA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/a89f347d-eefc-03fe-e977-98d133020672-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5486842
+    },
+    {
+      "creativeId": "a89f347d-eefc-03fe-e977-98d133020672",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a8/a89/a89f/a89f3/a89f34/a89f347d-eefc-03fe-e977-98d133020672/AQMQPPa6TL2cuNnM3BpvGOulpbTw7s4CVkU0tPFOqoWITf1iMPanpPBrSmvCcY4kSTExGD91JaMxIi_3ncTW8tANAKYCUEgqljv0iXhBX3VzzA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/a89f347d-eefc-03fe-e977-98d133020672-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 58779
+    },
+    {
+      "creativeId": "cfe34c21-d922-0f64-e4a5-a7c1fc6c8bb6",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/cf/cfe/cfe3/cfe34/cfe34c/cfe34c21-d922-0f64-e4a5-a7c1fc6c8bb6/AQNnL8NAU-g4jMyELHv5QkR1e2Sglyucry6YLjmmfxQkqPnxUeSenSb3h5dW82v7XHBSA9jbfryp-6qyIaQlgdiQjEyh5hGRiHiqYIeB6zSK9A.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/cfe34c21-d922-0f64-e4a5-a7c1fc6c8bb6-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 71312
+    },
+    {
+      "creativeId": "d306bdd1-7f7a-0acb-f344-6b44fbb94fc0",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPJUh8s6zfZzGtwPGjMkCZSruGe7o8SvEnAC-_f5dZiuoSPKCef_35qpCuPMqKd9tzH19tm0d_LALac4JOctzir_W5qrd5zSZGUgxV4rCosdw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d306bdd1-7f7a-0acb-f344-6b44fbb94fc0-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3302032
+    },
+    {
+      "creativeId": "d306bdd1-7f7a-0acb-f344-6b44fbb94fc0",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d3/d30/d306/d306b/d306bd/d306bdd1-7f7a-0acb-f344-6b44fbb94fc0/AQPJUh8s6zfZzGtwPGjMkCZSruGe7o8SvEnAC-_f5dZiuoSPKCef_35qpCuPMqKd9tzH19tm0d_LALac4JOctzir_W5qrd5zSZGUgxV4rCosdw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d306bdd1-7f7a-0acb-f344-6b44fbb94fc0-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 56831
+    },
+    {
+      "creativeId": "60da004d-e162-0633-e945-668c42361bea",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNI--xzMGzTtcskVRqB71flQtZokmqFs08ybLzK_DKjTBjgXSELv_A48AnW12IMAUd1-KFJE9HqpJVP30KNomjgGv6UDqWN3yWMnsSMoJom_Q.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/60da004d-e162-0633-e945-668c42361bea-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5271746
+    },
+    {
+      "creativeId": "60da004d-e162-0633-e945-668c42361bea",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/60/60d/60da/60da0/60da00/60da004d-e162-0633-e945-668c42361bea/AQNI--xzMGzTtcskVRqB71flQtZokmqFs08ybLzK_DKjTBjgXSELv_A48AnW12IMAUd1-KFJE9HqpJVP30KNomjgGv6UDqWN3yWMnsSMoJom_Q.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/60da004d-e162-0633-e945-668c42361bea-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 72364
+    },
+    {
+      "creativeId": "331a5669-14e1-0061-fec8-4d4b39e583b9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPrEEK70OMzlM6eMRqNGSaVYbVgYMGo2O2MJnO3EGH4U2kHSEND4uJLtes5zJOzsimtGrsBPPHSlqIO07wghoaK8MG5el-J5Y66T1_XOjonzw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/331a5669-14e1-0061-fec8-4d4b39e583b9-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4852180
+    },
+    {
+      "creativeId": "331a5669-14e1-0061-fec8-4d4b39e583b9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/33/331/331a/331a5/331a56/331a5669-14e1-0061-fec8-4d4b39e583b9/AQPrEEK70OMzlM6eMRqNGSaVYbVgYMGo2O2MJnO3EGH4U2kHSEND4uJLtes5zJOzsimtGrsBPPHSlqIO07wghoaK8MG5el-J5Y66T1_XOjonzw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/331a5669-14e1-0061-fec8-4d4b39e583b9-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 53337
+    },
+    {
+      "creativeId": "f8dfd37e-1197-04cc-f5a4-b9a116d9a865",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNsmfSo5Gxh9P9Re755LcyUgNI1HLWX7iKsviwJoz9e0R08GbpJIpq3_qzv_Vqo4at-N9Pml9XkhxoKADbhUnmm9ru7hh2acevtujOeA516eQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/f8dfd37e-1197-04cc-f5a4-b9a116d9a865-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4377460
+    },
+    {
+      "creativeId": "f8dfd37e-1197-04cc-f5a4-b9a116d9a865",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/f/f8/f8d/f8df/f8dfd/f8dfd3/f8dfd37e-1197-04cc-f5a4-b9a116d9a865/AQNsmfSo5Gxh9P9Re755LcyUgNI1HLWX7iKsviwJoz9e0R08GbpJIpq3_qzv_Vqo4at-N9Pml9XkhxoKADbhUnmm9ru7hh2acevtujOeA516eQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/f8dfd37e-1197-04cc-f5a4-b9a116d9a865-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 50998
+    },
+    {
+      "creativeId": "43477bf6-8c69-089a-fe8e-2340448a9381",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNm1KASS0-KJk-FT7kkXSwQb9E9jB0l92nl7BOdcYHeYMCR5gr0XBDWrrbFwkEsfXfi-qmcZ5A_WL17TFkP_8I7RfCMXPsl3dTGV0mrEF3_JQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/43477bf6-8c69-089a-fe8e-2340448a9381-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2862957
+    },
+    {
+      "creativeId": "43477bf6-8c69-089a-fe8e-2340448a9381",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/43/434/4347/43477/43477b/43477bf6-8c69-089a-fe8e-2340448a9381/AQNm1KASS0-KJk-FT7kkXSwQb9E9jB0l92nl7BOdcYHeYMCR5gr0XBDWrrbFwkEsfXfi-qmcZ5A_WL17TFkP_8I7RfCMXPsl3dTGV0mrEF3_JQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/43477bf6-8c69-089a-fe8e-2340448a9381-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 72622
+    },
+    {
+      "creativeId": "85d16d2e-72ef-4c02-9a85-f83378293dbb",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/h/hM/hMR/hMRe/hMRev/hMRevN/hMRevNvTF7g.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/85d16d2e-72ef-4c02-9a85-f83378293dbb-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2124606
+    },
+    {
+      "creativeId": "85d16d2e-72ef-4c02-9a85-f83378293dbb",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/37/374/374c/374c4/374c42/374c420e-6c5e-0513-edee-2598561a4521/hMRevNvTF7g.mp4.frame.5.63.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/85d16d2e-72ef-4c02-9a85-f83378293dbb-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 52129
+    },
+    {
+      "creativeId": "c70ff311-07f6-05f0-e1d9-697492a504ef",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQN1o5hejWPSKRxm_zJxcLiMOZiki63wLcx9QmQa_4J3rNHPXkp4TAQprYd4RRQ_Nej9dL3zSxmVUTeluCDLxblNTrpr_xrAB3txAbEDEI197g.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/c70ff311-07f6-05f0-e1d9-697492a504ef-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3142406
+    },
+    {
+      "creativeId": "c70ff311-07f6-05f0-e1d9-697492a504ef",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/c7/c70/c70f/c70ff/c70ff3/c70ff311-07f6-05f0-e1d9-697492a504ef/AQN1o5hejWPSKRxm_zJxcLiMOZiki63wLcx9QmQa_4J3rNHPXkp4TAQprYd4RRQ_Nej9dL3zSxmVUTeluCDLxblNTrpr_xrAB3txAbEDEI197g.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/c70ff311-07f6-05f0-e1d9-697492a504ef-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 50203
+    },
+    {
+      "creativeId": "7a989257-3839-0eba-e46d-f3711328355a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQM2APgAXoykKlQy-uDaP4AJCmmoGpNWlG1bFWHviDlB33_aPTQxm9bYLbKXXt4AyUz2O1VMDDuQxS1HufpkFkTUKUTd3WOJRNznXMv2zPwR_w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/7a989257-3839-0eba-e46d-f3711328355a-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3193812
+    },
+    {
+      "creativeId": "7a989257-3839-0eba-e46d-f3711328355a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/7a/7a9/7a98/7a989/7a9892/7a989257-3839-0eba-e46d-f3711328355a/AQM2APgAXoykKlQy-uDaP4AJCmmoGpNWlG1bFWHviDlB33_aPTQxm9bYLbKXXt4AyUz2O1VMDDuQxS1HufpkFkTUKUTd3WOJRNznXMv2zPwR_w.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/7a989257-3839-0eba-e46d-f3711328355a-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 46332
+    },
+    {
+      "creativeId": "0f80c3b2-8093-0bef-e475-ed5ee1f3d4d8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/e/eh/eh2/eh2W/eh2WG/eh2WGB/eh2WGBo4hKs.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/0f80c3b2-8093-0bef-e475-ed5ee1f3d4d8-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4285754
+    },
+    {
+      "creativeId": "0f80c3b2-8093-0bef-e475-ed5ee1f3d4d8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/b/b1/b15/b15a/b15a4/b15a46/b15a46e4-b782-0ef7-fb77-a906c82f731d/eh2WGBo4hKs.mp4.frame.7.64.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/0f80c3b2-8093-0bef-e475-ed5ee1f3d4d8-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 61999
+    },
+    {
+      "creativeId": "9849f927-5ede-0483-fe03-c4d89943d353",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOOwA98sy7V5gINjb3cBabGwoHVyRxvVJ_-Ss4JSMGbs9vI9WuIHgWxII1QX46QIV4sh1yC_0J3CBJZtqpqxjgB51xvY3nxHsUukydzoIuBIg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9849f927-5ede-0483-fe03-c4d89943d353-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4437342
+    },
+    {
+      "creativeId": "9849f927-5ede-0483-fe03-c4d89943d353",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/98/984/9849/9849f/9849f9/9849f927-5ede-0483-fe03-c4d89943d353/AQOOwA98sy7V5gINjb3cBabGwoHVyRxvVJ_-Ss4JSMGbs9vI9WuIHgWxII1QX46QIV4sh1yC_0J3CBJZtqpqxjgB51xvY3nxHsUukydzoIuBIg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9849f927-5ede-0483-fe03-c4d89943d353-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40554
+    },
+    {
+      "creativeId": "439c6b9a-6799-01f4-f18e-aada2fa6f88b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNhQZ5We9icpl9m6duHuhMvItCRt41vt6JdQQ0OhIgh5Xcr-SBv_uHeq5en4OJF6CHSAX1MaS2ao2_8mRsSnSYVidHxpVvs0dVAOpSYlzF42g.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/439c6b9a-6799-01f4-f18e-aada2fa6f88b-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2926367
+    },
+    {
+      "creativeId": "439c6b9a-6799-01f4-f18e-aada2fa6f88b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/43/439/439c/439c6/439c6b/439c6b9a-6799-01f4-f18e-aada2fa6f88b/AQNhQZ5We9icpl9m6duHuhMvItCRt41vt6JdQQ0OhIgh5Xcr-SBv_uHeq5en4OJF6CHSAX1MaS2ao2_8mRsSnSYVidHxpVvs0dVAOpSYlzF42g.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/439c6b9a-6799-01f4-f18e-aada2fa6f88b-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 51191
+    },
+    {
+      "creativeId": "4ca971e5-6ac9-0ba3-ece9-798011d226bf",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNhMri0x1XQ-pdskjKiE9Sragu2WsV5-t_3HycIzh2HKkcFFHqCLYgEHS7uboo2cU92Y0jFsph7z8PUYYvMHYaSk1b6GlDz95_ZhBfDcpEdSQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/4ca971e5-6ac9-0ba3-ece9-798011d226bf-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4482033
+    },
+    {
+      "creativeId": "4ca971e5-6ac9-0ba3-ece9-798011d226bf",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/4c/4ca/4ca9/4ca97/4ca971/4ca971e5-6ac9-0ba3-ece9-798011d226bf/AQNhMri0x1XQ-pdskjKiE9Sragu2WsV5-t_3HycIzh2HKkcFFHqCLYgEHS7uboo2cU92Y0jFsph7z8PUYYvMHYaSk1b6GlDz95_ZhBfDcpEdSQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/4ca971e5-6ac9-0ba3-ece9-798011d226bf-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 78329
+    },
+    {
+      "creativeId": "9b182c58-e828-04c7-fa11-19b2f351c604",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNSHMQ5vh2gLBiqk8vxcYQCRIDLQrc5omjMSx4VrMajgVVuDSTdiAYUQ5zP3mGyGY9fUAPBLQa1PlXFebtbtyTkxVucnTQz8bsFH920rjzH_w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9b182c58-e828-04c7-fa11-19b2f351c604-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2893017
+    },
+    {
+      "creativeId": "9b182c58-e828-04c7-fa11-19b2f351c604",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/9b/9b1/9b18/9b182/9b182c/9b182c58-e828-04c7-fa11-19b2f351c604/AQNSHMQ5vh2gLBiqk8vxcYQCRIDLQrc5omjMSx4VrMajgVVuDSTdiAYUQ5zP3mGyGY9fUAPBLQa1PlXFebtbtyTkxVucnTQz8bsFH920rjzH_w.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9b182c58-e828-04c7-fa11-19b2f351c604-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 53243
+    },
+    {
+      "creativeId": "2448570a-4949-02a0-eb14-da4e033a5149",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNxWqtEkJI0CTWwTW2vlXKnWSyStRu1yhSjfxEXu0accw6lFwJR6_vx8ycWAlTDBmzONglm358JdyhkWmSEsGua4hDF75Hs1w46-ccBK0ipdA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/2448570a-4949-02a0-eb14-da4e033a5149-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3625701
+    },
+    {
+      "creativeId": "2448570a-4949-02a0-eb14-da4e033a5149",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/24/244/2448/24485/244857/2448570a-4949-02a0-eb14-da4e033a5149/AQNxWqtEkJI0CTWwTW2vlXKnWSyStRu1yhSjfxEXu0accw6lFwJR6_vx8ycWAlTDBmzONglm358JdyhkWmSEsGua4hDF75Hs1w46-ccBK0ipdA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/2448570a-4949-02a0-eb14-da4e033a5149-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 47653
+    },
+    {
+      "creativeId": "87fc6c9b-7505-0d05-ee5d-e7bca14fa2ca",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOV6_Y6Y1FfHn5qFXYyFqTcY4dwLWRaH4jWOiR-0JKpKGiA2zijB1x8Tq-_NghPamdnJeMg7kYp5JDF7jDpEPqQ6v04X1qTZdzkVB4OzTzDOw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/87fc6c9b-7505-0d05-ee5d-e7bca14fa2ca-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3212452
+    },
+    {
+      "creativeId": "87fc6c9b-7505-0d05-ee5d-e7bca14fa2ca",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/87/87f/87fc/87fc6/87fc6c/87fc6c9b-7505-0d05-ee5d-e7bca14fa2ca/AQOV6_Y6Y1FfHn5qFXYyFqTcY4dwLWRaH4jWOiR-0JKpKGiA2zijB1x8Tq-_NghPamdnJeMg7kYp5JDF7jDpEPqQ6v04X1qTZdzkVB4OzTzDOw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/87fc6c9b-7505-0d05-ee5d-e7bca14fa2ca-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 49610
+    },
+    {
+      "creativeId": "c96ec229-e76d-00a1-ed78-86083ee11dec",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNxTiN_1IpAL6Y5Rp--8G-LrH8mVGHp-RPwqeKMX36ht9bLnNfJ0p0ACkd5VV1I1lqFwXFBFLzPPeoixd3JuvbkuCGV21dVZjRvwD7Ps1wiFA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/c96ec229-e76d-00a1-ed78-86083ee11dec-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1995561
+    },
+    {
+      "creativeId": "c96ec229-e76d-00a1-ed78-86083ee11dec",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/c9/c96/c96e/c96ec/c96ec2/c96ec229-e76d-00a1-ed78-86083ee11dec/AQNxTiN_1IpAL6Y5Rp--8G-LrH8mVGHp-RPwqeKMX36ht9bLnNfJ0p0ACkd5VV1I1lqFwXFBFLzPPeoixd3JuvbkuCGV21dVZjRvwD7Ps1wiFA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/c96ec229-e76d-00a1-ed78-86083ee11dec-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 50392
+    },
+    {
+      "creativeId": "e697e71b-5de4-01ec-f237-b0a1e235a45a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOtBybLxAiVXvn0AbKBVqrnIuALfgFXxSuyn2NEdlHX5WHwMSsvMEXy6_LSY41E36E9Eg9-M_l6cXPyXbaEnzsPE3ixEpwhu_z5ZILtoa85JQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/e697e71b-5de4-01ec-f237-b0a1e235a45a-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3439581
+    },
+    {
+      "creativeId": "e697e71b-5de4-01ec-f237-b0a1e235a45a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/e6/e69/e697/e697e/e697e7/e697e71b-5de4-01ec-f237-b0a1e235a45a/AQOtBybLxAiVXvn0AbKBVqrnIuALfgFXxSuyn2NEdlHX5WHwMSsvMEXy6_LSY41E36E9Eg9-M_l6cXPyXbaEnzsPE3ixEpwhu_z5ZILtoa85JQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/e697e71b-5de4-01ec-f237-b0a1e235a45a-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 51894
+    },
+    {
+      "creativeId": "9f315fca-ac31-082b-eaf0-51201cb0c2af",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/P/P1/P1_/P1_l/P1_lp/P1_lpq/P1_lpqPnQOk.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9f315fca-ac31-082b-eaf0-51201cb0c2af-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4919305
+    },
+    {
+      "creativeId": "9f315fca-ac31-082b-eaf0-51201cb0c2af",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/aa/aaf/aaf5/aaf59/aaf597/aaf59778-30b1-03e7-ed16-352a79e1f785/P1_lpqPnQOk.mp4.frame.9.58.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9f315fca-ac31-082b-eaf0-51201cb0c2af-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 57091
+    },
+    {
+      "creativeId": "e44cd79a-7e51-0db7-e303-a62e263638ea",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPJoByOg56LIwr3voD93geBGelLgAJJVbDvPqnJPhmhk_ZXweak0ZNRVwpKdKS2KQ789H5Qsix0GHiUp9njmhKhR5RV8NUPFEAttNumksrXOg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/e44cd79a-7e51-0db7-e303-a62e263638ea-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 8946690
+    },
+    {
+      "creativeId": "e44cd79a-7e51-0db7-e303-a62e263638ea",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/e4/e44/e44c/e44cd/e44cd7/e44cd79a-7e51-0db7-e303-a62e263638ea/AQPJoByOg56LIwr3voD93geBGelLgAJJVbDvPqnJPhmhk_ZXweak0ZNRVwpKdKS2KQ789H5Qsix0GHiUp9njmhKhR5RV8NUPFEAttNumksrXOg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/e44cd79a-7e51-0db7-e303-a62e263638ea-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 65377
+    },
+    {
+      "creativeId": "5286709d-74fd-0a56-fdeb-b818f53ac087",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNKJ-znJ6uH-hfEnJCy1iRGI76ndeeQHYiSkPNXtId_JLaGLN2Y7Vu-cPBGFEVKpEpBt6vyOUH27CDErxrOxlIEACCepZXSQSzAGnU1dm9LdA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/5286709d-74fd-0a56-fdeb-b818f53ac087-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4508313
+    },
+    {
+      "creativeId": "5286709d-74fd-0a56-fdeb-b818f53ac087",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/52/528/5286/52867/528670/5286709d-74fd-0a56-fdeb-b818f53ac087/AQNKJ-znJ6uH-hfEnJCy1iRGI76ndeeQHYiSkPNXtId_JLaGLN2Y7Vu-cPBGFEVKpEpBt6vyOUH27CDErxrOxlIEACCepZXSQSzAGnU1dm9LdA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/5286709d-74fd-0a56-fdeb-b818f53ac087-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 52742
+    },
+    {
+      "creativeId": "8eef8202-5d5d-0f23-fc8b-40ca847f6f36",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPO06Y6fO77iOsMkEEA2oQ41GqYu9gfR18Wt0KQjsQeKWRuCznfu0SNhArLa96aekbfSV2qp6flXjZdPguhYTOhyrCZ7_SQs4MslGX9iK179w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/8eef8202-5d5d-0f23-fc8b-40ca847f6f36-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5062086
+    },
+    {
+      "creativeId": "8eef8202-5d5d-0f23-fc8b-40ca847f6f36",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/88/888/8884/88843/888438/888438ec-10f6-0c75-f11c-f75fd80ae38d/AQMqFirqFLYt-0qFUWvwhH0cWoz82C2cLoDoxO59CBqhLbAbqJPNgIujjYEeVpp4z20oF9H8qTOeYj40786pri2R8YTuTPWX4ERQ3RFtY0TOIA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/8eef8202-5d5d-0f23-fc8b-40ca847f6f36-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 51902
+    },
+    {
+      "creativeId": "d1f1677a-7802-0e03-f7ef-562dcd0699bf",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNnTPGZLMJWH_1wSr6HWuoMKjpYMAlrjj4ew-Z9VJz6EbKYaTD9whDC4W6-ARnFSKpowWYmjfoaFDcA2Z7n3Vl6sky5y8RZ25_LF2418Z7PkQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d1f1677a-7802-0e03-f7ef-562dcd0699bf-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3093271
+    },
+    {
+      "creativeId": "d1f1677a-7802-0e03-f7ef-562dcd0699bf",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d1/d1f/d1f1/d1f16/d1f167/d1f1677a-7802-0e03-f7ef-562dcd0699bf/AQNnTPGZLMJWH_1wSr6HWuoMKjpYMAlrjj4ew-Z9VJz6EbKYaTD9whDC4W6-ARnFSKpowWYmjfoaFDcA2Z7n3Vl6sky5y8RZ25_LF2418Z7PkQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d1f1677a-7802-0e03-f7ef-562dcd0699bf-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 54612
+    },
+    {
+      "creativeId": "baadbfe5-3463-04b3-e525-051c2c75c395",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOfpVAIg5AoBxhGw5EoMsTZ95SbiFwwjVDt0zFgg9M2D6GxjRyN2j9jLmqyQfRVrQFLMXHmKoOM6lyJ-BiW7P30dQ9iQV6lNImMburlX7Oz8A.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/baadbfe5-3463-04b3-e525-051c2c75c395-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2774682
+    },
+    {
+      "creativeId": "baadbfe5-3463-04b3-e525-051c2c75c395",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/b/ba/baa/baad/baadb/baadbf/baadbfe5-3463-04b3-e525-051c2c75c395/AQOfpVAIg5AoBxhGw5EoMsTZ95SbiFwwjVDt0zFgg9M2D6GxjRyN2j9jLmqyQfRVrQFLMXHmKoOM6lyJ-BiW7P30dQ9iQV6lNImMburlX7Oz8A.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/baadbfe5-3463-04b3-e525-051c2c75c395-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 60322
+    },
+    {
+      "creativeId": "ac4848f8-22a0-04d5-fb69-c7b76932a386",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOrRVAUkmzX3nxd6lTQHiidPRMvDpili5vUpgw0J6UV4yUeQND91GA5sijD1pl3OnuT4t6b5GZFNmIzZVTbubTV5CAQeFzbsOf7bo9MNKO_gQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/ac4848f8-22a0-04d5-fb69-c7b76932a386-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3280913
+    },
+    {
+      "creativeId": "ac4848f8-22a0-04d5-fb69-c7b76932a386",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/ac/ac4/ac48/ac484/ac4848/ac4848f8-22a0-04d5-fb69-c7b76932a386/AQOrRVAUkmzX3nxd6lTQHiidPRMvDpili5vUpgw0J6UV4yUeQND91GA5sijD1pl3OnuT4t6b5GZFNmIzZVTbubTV5CAQeFzbsOf7bo9MNKO_gQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/ac4848f8-22a0-04d5-fb69-c7b76932a386-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43579
+    },
+    {
+      "creativeId": "ec61a51e-eed5-005e-fdb7-1cfc218ce4c3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMnx618t9lbMULO-gcSq4hkKsm3HnAfkwn-C1gLOqvoxXD3CLCUWf7Odys54_JmtxkwQ6NtVPsDScS-lsAQFkfW7yGyvkhJcHZPBRqCDqk0pw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/ec61a51e-eed5-005e-fdb7-1cfc218ce4c3-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5110545
+    },
+    {
+      "creativeId": "ec61a51e-eed5-005e-fdb7-1cfc218ce4c3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/ec/ec6/ec61/ec61a/ec61a5/ec61a51e-eed5-005e-fdb7-1cfc218ce4c3/AQMnx618t9lbMULO-gcSq4hkKsm3HnAfkwn-C1gLOqvoxXD3CLCUWf7Odys54_JmtxkwQ6NtVPsDScS-lsAQFkfW7yGyvkhJcHZPBRqCDqk0pw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/ec61a51e-eed5-005e-fdb7-1cfc218ce4c3-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 48665
+    },
+    {
+      "creativeId": "d72213d8-a7fe-0b64-e14c-cf4b9ee11051",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPLDHfbNBE0ulY4HG-Ls8FJzRS6uqMzatBlQMITRMlYBna4YWjKpajHQUkRcrMgDwcwCN6RMsm4wK8NIb_xIlhqAhFXt1OqV6F2FZ1U_V_g3A.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d72213d8-a7fe-0b64-e14c-cf4b9ee11051-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4515115
+    },
+    {
+      "creativeId": "d72213d8-a7fe-0b64-e14c-cf4b9ee11051",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/1/1e/1e5/1e5e/1e5ee/1e5ee4/1e5ee4be-0551-0bd8-fcd7-6aeabd3c167f/AQPLDHfbNBE0ulY4HG-Ls8FJzRS6uqMzatBlQMITRMlYBna4YWjKpajHQUkRcrMgDwcwCN6RMsm4wK8NIb_xIlhqAhFXt1OqV6F2FZ1U_V_g3A.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/d72213d8-a7fe-0b64-e14c-cf4b9ee11051-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 56515
+    },
+    {
+      "creativeId": "767a3e88-7abd-06b6-ed2f-2fe145217650",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQP-CU8SNO-rdGooLLeNqdwy81zc_MMQX4upbftq5K6rfb0UgONDYzgiOdqpzzgtNNFVUmkj439498r2wolCPF9-UrPXQkv4ldRmt1-LmU8FCQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/767a3e88-7abd-06b6-ed2f-2fe145217650-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3203150
+    },
+    {
+      "creativeId": "767a3e88-7abd-06b6-ed2f-2fe145217650",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/76/767/767a/767a3/767a3e/767a3e88-7abd-06b6-ed2f-2fe145217650/AQPsABzgzGLwprtIaG6s3xgQ3Pp8PfhS6m-j75C2ANQtQ4pJZIqeG_y0l2ctscOtdcpN9sT-3b8QxeL43nP-Vmm6XKDkOz7G9Cqm9YNSMlxIMg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/767a3e88-7abd-06b6-ed2f-2fe145217650-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40948
+    },
+    {
+      "creativeId": "9672bcaf-fbe2-0b9f-faff-a6f8de670824",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNjhFNcVTdhMeN8NDX1kK7nZcvNI9hnUEAXhM-Cl_RG5we0iEJDnCUGSoIFKaPVIwgOlz4dE2W-0-UMq-MHuWGmJ6L2M0WMwT2MwxPgxe0u0A.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9672bcaf-fbe2-0b9f-faff-a6f8de670824-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3557367
+    },
+    {
+      "creativeId": "9672bcaf-fbe2-0b9f-faff-a6f8de670824",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/96/967/9672/9672b/9672bc/9672bcaf-fbe2-0b9f-faff-a6f8de670824/AQNjhFNcVTdhMeN8NDX1kK7nZcvNI9hnUEAXhM-Cl_RG5we0iEJDnCUGSoIFKaPVIwgOlz4dE2W-0-UMq-MHuWGmJ6L2M0WMwT2MwxPgxe0u0A.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/9672bcaf-fbe2-0b9f-faff-a6f8de670824-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 63104
+    },
+    {
+      "creativeId": "a21699dd-b889-0d84-f9c1-854ec5359702",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQO2ls8GXhO9NidxXq01LDTtAc1V6Y3lRZIAbAQSvyafn5iYM1v9IraIuo3xpUkst_B1MYhFofAsXs7dOFv-1IVsIQrjyojR7BJP9zysz0c-gA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/a21699dd-b889-0d84-f9c1-854ec5359702-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2684164
+    },
+    {
+      "creativeId": "a21699dd-b889-0d84-f9c1-854ec5359702",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a2/a21/a216/a2169/a21699/a21699dd-b889-0d84-f9c1-854ec5359702/AQO2ls8GXhO9NidxXq01LDTtAc1V6Y3lRZIAbAQSvyafn5iYM1v9IraIuo3xpUkst_B1MYhFofAsXs7dOFv-1IVsIQrjyojR7BJP9zysz0c-gA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media/a21699dd-b889-0d84-f9c1-854ec5359702-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 57654
+    }
+  ],
+  "artifacts": {
+    "directory": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android",
+    "mediaDirectory": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/media",
+    "manifestPath": "/Users/maiducgiang/Documents/New project 2/data/google-play-ai.praktika.android/manifest.json"
+  }
+}

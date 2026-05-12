@@ -1,0 +1,730 @@
+{
+  "creative": {
+    "id": "179b7370-8a8f-4116-9daf-2c9f4331c5e9",
+    "store": 1,
+    "storeApplicationId": "com.duolingo",
+    "targetUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/7/73/73c/73c2/73c2c/73c2c7/73c2c793-b54e-4c71-bf16-4924b43b4558/76adff22-7221-4168-99ed-3902ae6b287f",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/7/73/73c/73c2/73c2c/73c2c7/73c2c793-b54e-4c71-bf16-4924b43b4558/76adff22-7221-4168-99ed-3902ae6b287f.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 6
+    },
+    "endImageUrl": "",
+    "htmlUrl": "https://mraid-proxy.dmint.dev/7/73/73c/73c2/73c2c/73c2c7/73c2c793-b54e-4c71-bf16-4924b43b4558/index.html",
+    "htmlScreenshot": "https://adint-assets.appmagic.rocks/7/73/73c/73c2/73c2c/73c2c7/73c2c793-b54e-4c71-bf16-4924b43b4558/cc816d0d-e6b1-404a-bebb-dd58e5beaade.jpg",
+    "isPlayable": false,
+    "createdDate": "2026-04-06",
+    "score": 2934479,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      942068678740011,
+      1919306002056689,
+      1489858472845846,
+      1622839805506249
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-04-06",
+      "score": 1
+    },
+    {
+      "date": "2026-04-07",
+      "score": 1
+    },
+    {
+      "date": "2026-04-08",
+      "score": 1
+    },
+    {
+      "date": "2026-04-09",
+      "score": 1
+    },
+    {
+      "date": "2026-04-15",
+      "score": 19
+    },
+    {
+      "date": "2026-04-16",
+      "score": 170
+    },
+    {
+      "date": "2026-04-17",
+      "score": 12183
+    },
+    {
+      "date": "2026-04-18",
+      "score": 35665
+    },
+    {
+      "date": "2026-04-19",
+      "score": 40240
+    },
+    {
+      "date": "2026-04-20",
+      "score": 34512
+    },
+    {
+      "date": "2026-04-21",
+      "score": 24501
+    },
+    {
+      "date": "2026-04-22",
+      "score": 19971
+    },
+    {
+      "date": "2026-04-23",
+      "score": 19006
+    },
+    {
+      "date": "2026-04-24",
+      "score": 22618
+    },
+    {
+      "date": "2026-04-25",
+      "score": 27249
+    },
+    {
+      "date": "2026-04-26",
+      "score": 41567
+    },
+    {
+      "date": "2026-04-27",
+      "score": 66793
+    },
+    {
+      "date": "2026-04-28",
+      "score": 116811
+    },
+    {
+      "date": "2026-04-29",
+      "score": 193294
+    },
+    {
+      "date": "2026-04-30",
+      "score": 296784
+    },
+    {
+      "date": "2026-05-01",
+      "score": 390568
+    },
+    {
+      "date": "2026-05-02",
+      "score": 441584
+    },
+    {
+      "date": "2026-05-03",
+      "score": 427216
+    },
+    {
+      "date": "2026-05-04",
+      "score": 341512
+    },
+    {
+      "date": "2026-05-05",
+      "score": 221875
+    },
+    {
+      "date": "2026-05-06",
+      "score": 111127
+    },
+    {
+      "date": "2026-05-07",
+      "score": 40164
+    },
+    {
+      "date": "2026-05-08",
+      "score": 7456
+    },
+    {
+      "date": "2026-05-09",
+      "score": 1161
+    },
+    {
+      "date": "2026-05-10",
+      "score": 429
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "free.vpn.unblock.proxy.vpnmaster",
+      "score": 95723
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "pdf.pdfreader.viewer.editor.free",
+      "score": 78201
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "free.vpn.proxy.secure",
+      "score": 73518
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "free.vpn.unblock.proxy.vpn.master.pro",
+      "score": 61273
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "gallery.hidepictures.photovault.lockgallery",
+      "score": 42100
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.frojo.moy7",
+      "score": 38683
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "vpn.fast.unlimited.free",
+      "score": 37003
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "photo.gallery.photoeditor.photo.album",
+      "score": 36064
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tapblaze.pizzabusiness",
+      "score": 33795
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.psiphon3.subscription",
+      "score": 32865
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "colorwidgets.ios.widget.topwidgets",
+      "score": 32369
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "art.widgeet.android",
+      "score": 31567
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.isharing.isharing",
+      "score": 27375
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.facebook.katana",
+      "score": 24406
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.avast.android.vpn",
+      "score": 23051
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.widgetable.theme.android",
+      "score": 22891
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.eyecon.global",
+      "score": 22310
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "all.documentreader.filereader.office.viewer",
+      "score": 22216
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.kitkagames.fallbuddies",
+      "score": 21735
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "photo.manager.private.photogallery",
+      "score": 18956
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.gamma.scan",
+      "score": 16902
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "applock.lockapps.fingerprint.password.lockit",
+      "score": 16169
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "slide.widgetFrenzy",
+      "score": 16053
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "air.com.hypah.io.slither",
+      "score": 15740
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "app.loopad.loopad",
+      "score": 14792
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "splits.splitstraining.dothesplits.splitsin30days",
+      "score": 13432
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "video.player.videoplayer",
+      "score": 12186
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.popularapp.periodcalendar",
+      "score": 11974
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.slimaidgame.apps.family",
+      "score": 11714
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.astravpn.security.vpnproxy",
+      "score": 11371
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "gallery.photogallery.pictures.vault.album",
+      "score": 10920
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.eco.voicerecorder.audiorecorder.recorder",
+      "score": 10685
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "myfiles.filemanager.fileexplorer.cleaner",
+      "score": 10524
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.edgevpn.secure.proxy.unblock",
+      "score": 9900
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.Beauchamp.Messenger.external",
+      "score": 9756
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.colorweddinggames.apps.bobocastle",
+      "score": 9735
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.digitalcosmos.shimeji",
+      "score": 9659
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.luutinhit.lockscreennotificationsios",
+      "score": 9429
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.beansprites.princesscakemakerFREE",
+      "score": 9354
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.accordion.analogcam",
+      "score": 9308
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.goethe.ca",
+      "score": 9277
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.iz.museum.town.life.my.world.play.games",
+      "score": 9264
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.fast.vpn.secure.unblock.proxy",
+      "score": 8981
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.epiphany.lunadiary",
+      "score": 8923
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.eruditoplus.acad.funnyfood",
+      "score": 8773
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.kigle.cocobi.colortoycraft",
+      "score": 8593
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.iz.pretend.play.space.kids.planet.galaxy.games",
+      "score": 8461
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.slimaidgame.apps.idollife",
+      "score": 8445
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "h7.hamzio.emuithemeotg",
+      "score": 8403
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.customkidsstories.customkidsstoriesapp",
+      "score": 8269
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "privacy.explorer.fast.safe.browser",
+      "score": 7861
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "armworkout.armworkoutformen.armexercises",
+      "score": 7779
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.pixplicity.cryptogram",
+      "score": 7713
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.edujoy.kidecats",
+      "score": 7654
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.soccer.score.star",
+      "score": 7636
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.lenovo.anyshare.gps",
+      "score": 7585
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.pawziiworld.game",
+      "score": 7450
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.avast.android.mobilesecurity",
+      "score": 7386
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.vpn.proxy.unblock.privatevpn.fastvpn.securevpn",
+      "score": 7380
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.miaworld.life.avatar.doll.dressup.design.makeover",
+      "score": 7314
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "women.workout.female.fitness",
+      "score": 7222
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.avocards",
+      "score": 7219
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.yazio.android",
+      "score": 7012
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.rud.twelvelocksvn",
+      "score": 6981
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.rud.twelvelocks2",
+      "score": 6951
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.brennerd.grid_puzzle.queens",
+      "score": 6874
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.photoscan.enhancer.remini.photomyne.colorize.scanner",
+      "score": 6792
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.themepress.icon.changer.wallpaper.widget",
+      "score": 6788
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.andalusi.app.android",
+      "score": 6760
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tabtale.skyhigh",
+      "score": 6758
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.papoworld.apps.amusementpark",
+      "score": 6752
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.prisma3D.prisma3D",
+      "score": 6720
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "running.tracker.gps.map",
+      "score": 6645
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.toytown.world",
+      "score": 6621
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.boboworld.apps.pethospital",
+      "score": 6545
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.jrzheng.supervpnfree",
+      "score": 6414
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "br.com.tapps.donotdisturb",
+      "score": 6106
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.indiedeveloperluck.cheat_code_gta_five",
+      "score": 5782
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sc.scorecreator",
+      "score": 5766
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.elbuscator.ratoncitoprez",
+      "score": 5758
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "any.icon",
+      "score": 5697
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "bvt.oyun.akilli.cay.bardagi.com",
+      "score": 5685
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "tizi.water.park.aqua.slide.world.theme.avatar.games.pretend.play",
+      "score": 5682
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.chessking.android.learn.dvoretsky",
+      "score": 5679
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "vn.innoloop.VOALearningEnglish",
+      "score": 5563
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.ivianuu.immersivemodemanager2",
+      "score": 5557
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.free.vpn.turkey.proxy.planet",
+      "score": 5488
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.efecto3d.cuento1",
+      "score": 5406
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "workout.pushup.pushuptime",
+      "score": 5388
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.free.vpn.usa.proxy.planet",
+      "score": 5365
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.aviapp.translator",
+      "score": 5351
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.dressup.avatar.vlinder.doll.gacha",
+      "score": 5311
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.YovoGames.airport3",
+      "score": 5031
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.themes.widget.iconchanger.wallpaper.phonelauncher",
+      "score": 4972
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.liba.voice",
+      "score": 4932
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.freevpnplanet",
+      "score": 4931
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "ledscroller.led.scroller.ledbanner",
+      "score": 4930
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.team.assistivetouch.easytouch",
+      "score": 4917
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "jp.co.studioms32",
+      "score": 4860
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.bubbleapps.kidswordcardapp",
+      "score": 4857
+    }
+  ],
+  "countries": [
+    {
+      "country": "IN",
+      "score": 19726
+    },
+    {
+      "country": "KZ",
+      "score": 25458
+    },
+    {
+      "country": "US",
+      "score": 4
+    },
+    {
+      "country": "AE",
+      "score": 568
+    },
+    {
+      "country": "ID",
+      "score": 67
+    },
+    {
+      "country": "IL",
+      "score": 13803
+    },
+    {
+      "country": "AU",
+      "score": 19
+    },
+    {
+      "country": "BR",
+      "score": 2627
+    },
+    {
+      "country": "PT",
+      "score": 1521
+    },
+    {
+      "country": "CA",
+      "score": 176
+    },
+    {
+      "country": "UA",
+      "score": 2869715
+    },
+    {
+      "country": "SA",
+      "score": 795
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 24406
+    },
+    {
+      "adNetwork": "admob",
+      "score": 2910073
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 24406
+    },
+    {
+      "adSource": "Admob",
+      "score": 2910073
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 2934479
+    }
+  ],
+  "childCount": 10
+}

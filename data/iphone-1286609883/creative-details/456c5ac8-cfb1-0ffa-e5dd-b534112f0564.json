@@ -1,0 +1,477 @@
+{
+  "creative": {
+    "id": "456c5ac8-cfb1-0ffa-e5dd-b534112f0564",
+    "store": 2,
+    "storeApplicationId": "1286609883",
+    "targetUrl": "https://apps.apple.com/app/id1286609883",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNIFwZvfSzfRXRIpf8SUC_JLPuEWbZU_MhnY4yzfqgfGx7qnnTGiLS5sKkXmxMjb2g9COSoqWWaf188Whb3FqUyPh7LCiR06k5KZ9S3nBp_sQ.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/2/26/26d/26d5/26d54/26d543/26d54370-8a6f-0b38-ea92-232ae4556409/AQNIFwZvfSzfRXRIpf8SUC_JLPuEWbZU_MhnY4yzfqgfGx7qnnTGiLS5sKkXmxMjb2g9COSoqWWaf188Whb3FqUyPh7LCiR06k5KZ9S3nBp_sQ.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 35
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-01-21",
+    "score": 40335,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      1358128146001513,
+      1839426796761417,
+      1791756814835064,
+      866860992826934,
+      1459452105563482,
+      1321456539824693,
+      1456541919310673,
+      25839943698995196,
+      1582046459682432,
+      1790217801656076
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-01-21",
+      "score": 234
+    },
+    {
+      "date": "2026-01-22",
+      "score": 242
+    },
+    {
+      "date": "2026-01-23",
+      "score": 288
+    },
+    {
+      "date": "2026-01-24",
+      "score": 378
+    },
+    {
+      "date": "2026-01-25",
+      "score": 350
+    },
+    {
+      "date": "2026-01-26",
+      "score": 220
+    },
+    {
+      "date": "2026-01-27",
+      "score": 216
+    },
+    {
+      "date": "2026-01-28",
+      "score": 252
+    },
+    {
+      "date": "2026-01-29",
+      "score": 213
+    },
+    {
+      "date": "2026-01-30",
+      "score": 263
+    },
+    {
+      "date": "2026-01-31",
+      "score": 350
+    },
+    {
+      "date": "2026-02-01",
+      "score": 353
+    },
+    {
+      "date": "2026-02-02",
+      "score": 540
+    },
+    {
+      "date": "2026-02-03",
+      "score": 556
+    },
+    {
+      "date": "2026-02-04",
+      "score": 473
+    },
+    {
+      "date": "2026-02-05",
+      "score": 234
+    },
+    {
+      "date": "2026-02-06",
+      "score": 285
+    },
+    {
+      "date": "2026-02-07",
+      "score": 303
+    },
+    {
+      "date": "2026-02-08",
+      "score": 357
+    },
+    {
+      "date": "2026-02-09",
+      "score": 227
+    },
+    {
+      "date": "2026-02-10",
+      "score": 249
+    },
+    {
+      "date": "2026-02-16",
+      "score": 360
+    },
+    {
+      "date": "2026-02-17",
+      "score": 339
+    },
+    {
+      "date": "2026-02-18",
+      "score": 699
+    },
+    {
+      "date": "2026-02-19",
+      "score": 574
+    },
+    {
+      "date": "2026-02-20",
+      "score": 944
+    },
+    {
+      "date": "2026-02-21",
+      "score": 937
+    },
+    {
+      "date": "2026-02-22",
+      "score": 1035
+    },
+    {
+      "date": "2026-02-23",
+      "score": 769
+    },
+    {
+      "date": "2026-02-24",
+      "score": 721
+    },
+    {
+      "date": "2026-02-25",
+      "score": 715
+    },
+    {
+      "date": "2026-02-26",
+      "score": 397
+    },
+    {
+      "date": "2026-02-27",
+      "score": 419
+    },
+    {
+      "date": "2026-02-28",
+      "score": 499
+    },
+    {
+      "date": "2026-03-01",
+      "score": 473
+    },
+    {
+      "date": "2026-03-02",
+      "score": 423
+    },
+    {
+      "date": "2026-03-03",
+      "score": 372
+    },
+    {
+      "date": "2026-03-04",
+      "score": 267
+    },
+    {
+      "date": "2026-03-05",
+      "score": 339
+    },
+    {
+      "date": "2026-03-06",
+      "score": 116
+    },
+    {
+      "date": "2026-03-07",
+      "score": 155
+    },
+    {
+      "date": "2026-03-08",
+      "score": 450
+    },
+    {
+      "date": "2026-03-09",
+      "score": 455
+    },
+    {
+      "date": "2026-03-10",
+      "score": 516
+    },
+    {
+      "date": "2026-03-11",
+      "score": 582
+    },
+    {
+      "date": "2026-03-12",
+      "score": 577
+    },
+    {
+      "date": "2026-03-13",
+      "score": 546
+    },
+    {
+      "date": "2026-03-14",
+      "score": 762
+    },
+    {
+      "date": "2026-03-15",
+      "score": 718
+    },
+    {
+      "date": "2026-03-16",
+      "score": 549
+    },
+    {
+      "date": "2026-03-17",
+      "score": 499
+    },
+    {
+      "date": "2026-03-18",
+      "score": 453
+    },
+    {
+      "date": "2026-03-19",
+      "score": 405
+    },
+    {
+      "date": "2026-03-20",
+      "score": 401
+    },
+    {
+      "date": "2026-03-21",
+      "score": 477
+    },
+    {
+      "date": "2026-03-22",
+      "score": 449
+    },
+    {
+      "date": "2026-03-23",
+      "score": 344
+    },
+    {
+      "date": "2026-03-24",
+      "score": 366
+    },
+    {
+      "date": "2026-03-25",
+      "score": 286
+    },
+    {
+      "date": "2026-03-26",
+      "score": 311
+    },
+    {
+      "date": "2026-03-27",
+      "score": 373
+    },
+    {
+      "date": "2026-03-28",
+      "score": 492
+    },
+    {
+      "date": "2026-03-29",
+      "score": 504
+    },
+    {
+      "date": "2026-03-30",
+      "score": 386
+    },
+    {
+      "date": "2026-03-31",
+      "score": 381
+    },
+    {
+      "date": "2026-04-01",
+      "score": 402
+    },
+    {
+      "date": "2026-04-02",
+      "score": 388
+    },
+    {
+      "date": "2026-04-03",
+      "score": 425
+    },
+    {
+      "date": "2026-04-04",
+      "score": 481
+    },
+    {
+      "date": "2026-04-05",
+      "score": 585
+    },
+    {
+      "date": "2026-04-06",
+      "score": 438
+    },
+    {
+      "date": "2026-04-07",
+      "score": 369
+    },
+    {
+      "date": "2026-04-08",
+      "score": 384
+    },
+    {
+      "date": "2026-04-09",
+      "score": 366
+    },
+    {
+      "date": "2026-04-10",
+      "score": 360
+    },
+    {
+      "date": "2026-04-11",
+      "score": 474
+    },
+    {
+      "date": "2026-04-12",
+      "score": 466
+    },
+    {
+      "date": "2026-04-13",
+      "score": 347
+    },
+    {
+      "date": "2026-04-14",
+      "score": 283
+    },
+    {
+      "date": "2026-04-15",
+      "score": 347
+    },
+    {
+      "date": "2026-04-16",
+      "score": 268
+    },
+    {
+      "date": "2026-04-17",
+      "score": 271
+    },
+    {
+      "date": "2026-04-18",
+      "score": 366
+    },
+    {
+      "date": "2026-04-19",
+      "score": 326
+    },
+    {
+      "date": "2026-04-20",
+      "score": 301
+    },
+    {
+      "date": "2026-04-21",
+      "score": 282
+    },
+    {
+      "date": "2026-04-22",
+      "score": 243
+    },
+    {
+      "date": "2026-04-23",
+      "score": 243
+    },
+    {
+      "date": "2026-04-24",
+      "score": 247
+    },
+    {
+      "date": "2026-04-25",
+      "score": 340
+    },
+    {
+      "date": "2026-04-26",
+      "score": 297
+    },
+    {
+      "date": "2026-04-27",
+      "score": 240
+    },
+    {
+      "date": "2026-04-28",
+      "score": 217
+    },
+    {
+      "date": "2026-04-29",
+      "score": 243
+    },
+    {
+      "date": "2026-04-30",
+      "score": 250
+    },
+    {
+      "date": "2026-05-01",
+      "score": 289
+    },
+    {
+      "date": "2026-05-02",
+      "score": 361
+    },
+    {
+      "date": "2026-05-03",
+      "score": 321
+    },
+    {
+      "date": "2026-05-04",
+      "score": 202
+    },
+    {
+      "date": "2026-05-05",
+      "score": 138
+    },
+    {
+      "date": "2026-05-06",
+      "score": 177
+    },
+    {
+      "date": "2026-05-07",
+      "score": 180
+    }
+  ],
+  "apps": [
+    {
+      "store": 2,
+      "storeApplicationId": "284882215",
+      "score": 40335
+    }
+  ],
+  "countries": [
+    {
+      "country": "US",
+      "score": 40335
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 40335
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 40335
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "ios",
+      "score": 40335
+    }
+  ],
+  "childCount": 6
+}

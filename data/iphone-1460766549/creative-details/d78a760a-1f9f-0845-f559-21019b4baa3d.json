@@ -1,0 +1,173 @@
+{
+  "creative": {
+    "id": "d78a760a-1f9f-0845-f559-21019b4baa3d",
+    "store": 2,
+    "storeApplicationId": "1460766549",
+    "targetUrl": "https://apps.apple.com/app/id1460766549",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQO4vkoKeLrlqRa4cIgstnOGxxquRkAgk_i8sg9psIwe4gi_WToqgfuE7Y9TC3-Dc3ZKZ-QBJvKNLd0OCfwGnAk3Vz6t7b2VQ6x1k0Vg5zEbKQ.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/d/d7/d78/d78a/d78a7/d78a76/d78a760a-1f9f-0845-f559-21019b4baa3d/AQO4vkoKeLrlqRa4cIgstnOGxxquRkAgk_i8sg9psIwe4gi_WToqgfuE7Y9TC3-Dc3ZKZ-QBJvKNLd0OCfwGnAk3Vz6t7b2VQ6x1k0Vg5zEbKQ.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 55.622289
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-04-15",
+    "score": 2673,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      1662850264623086,
+      930927429817574,
+      2024753878392298,
+      1577202173365605,
+      2460282584432174,
+      1302001071870145
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-04-15",
+      "score": 4
+    },
+    {
+      "date": "2026-04-16",
+      "score": 14
+    },
+    {
+      "date": "2026-04-17",
+      "score": 31
+    },
+    {
+      "date": "2026-04-18",
+      "score": 44
+    },
+    {
+      "date": "2026-04-19",
+      "score": 51
+    },
+    {
+      "date": "2026-04-20",
+      "score": 63
+    },
+    {
+      "date": "2026-04-21",
+      "score": 68
+    },
+    {
+      "date": "2026-04-22",
+      "score": 79
+    },
+    {
+      "date": "2026-04-23",
+      "score": 120
+    },
+    {
+      "date": "2026-04-24",
+      "score": 108
+    },
+    {
+      "date": "2026-04-25",
+      "score": 113
+    },
+    {
+      "date": "2026-04-26",
+      "score": 141
+    },
+    {
+      "date": "2026-04-27",
+      "score": 120
+    },
+    {
+      "date": "2026-04-28",
+      "score": 112
+    },
+    {
+      "date": "2026-04-29",
+      "score": 170
+    },
+    {
+      "date": "2026-04-30",
+      "score": 114
+    },
+    {
+      "date": "2026-05-01",
+      "score": 122
+    },
+    {
+      "date": "2026-05-02",
+      "score": 170
+    },
+    {
+      "date": "2026-05-03",
+      "score": 131
+    },
+    {
+      "date": "2026-05-04",
+      "score": 188
+    },
+    {
+      "date": "2026-05-05",
+      "score": 167
+    },
+    {
+      "date": "2026-05-06",
+      "score": 115
+    },
+    {
+      "date": "2026-05-07",
+      "score": 110
+    },
+    {
+      "date": "2026-05-08",
+      "score": 126
+    },
+    {
+      "date": "2026-05-09",
+      "score": 91
+    },
+    {
+      "date": "2026-05-10",
+      "score": 101
+    }
+  ],
+  "apps": [
+    {
+      "store": 2,
+      "storeApplicationId": "284882215",
+      "score": 2673
+    }
+  ],
+  "countries": [
+    {
+      "country": "TW",
+      "score": 1150
+    },
+    {
+      "country": "HK",
+      "score": 1523
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 2673
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 2673
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "ios",
+      "score": 2673
+    }
+  ],
+  "childCount": 1
+}

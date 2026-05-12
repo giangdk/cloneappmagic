@@ -1,0 +1,139 @@
+{
+  "creative": {
+    "id": "657afa1f-d13a-4c26-9767-cadfc8ba7c98",
+    "store": 1,
+    "storeApplicationId": "app.getfluently.app",
+    "targetUrl": "https://play.google.com/store/apps/details?id=app.getfluently.app",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/6/65/657/657a/657af/657afa/657afa1f-d13a-4c26-9767-cadfc8ba7c98/5e6e2723-ec8f-4968-8cbf-3fc039e497d1",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/6/65/657/657a/657af/657afa/657afa1f-d13a-4c26-9767-cadfc8ba7c98/5e6e2723-ec8f-4968-8cbf-3fc039e497d1.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 39.5
+    },
+    "endImageUrl": "",
+    "htmlUrl": "https://mraid-proxy.dmint.dev/6/65/657/657a/657af/657afa/657afa1f-d13a-4c26-9767-cadfc8ba7c98/index.html",
+    "htmlScreenshot": "https://adint-assets.appmagic.rocks/6/65/657/657a/657af/657afa/657afa1f-d13a-4c26-9767-cadfc8ba7c98/9d097795-15db-41b2-944d-6ef5eb2339e9.jpg",
+    "isPlayable": false,
+    "createdDate": "2026-04-10",
+    "score": 1786,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": null
+  },
+  "history": [
+    {
+      "date": "2026-04-10",
+      "score": 46
+    },
+    {
+      "date": "2026-04-11",
+      "score": 243
+    },
+    {
+      "date": "2026-04-12",
+      "score": 198
+    },
+    {
+      "date": "2026-04-13",
+      "score": 108
+    },
+    {
+      "date": "2026-04-14",
+      "score": 21
+    },
+    {
+      "date": "2026-04-18",
+      "score": 261
+    },
+    {
+      "date": "2026-04-19",
+      "score": 222
+    },
+    {
+      "date": "2026-04-20",
+      "score": 131
+    },
+    {
+      "date": "2026-04-21",
+      "score": 27
+    },
+    {
+      "date": "2026-04-23",
+      "score": 216
+    },
+    {
+      "date": "2026-04-24",
+      "score": 183
+    },
+    {
+      "date": "2026-04-25",
+      "score": 108
+    },
+    {
+      "date": "2026-04-26",
+      "score": 22
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "com.deen.ayah.athan.muslim",
+      "score": 641
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.shikudo.sleep.hero.google",
+      "score": 529
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.bigblueclip.picstitch",
+      "score": 501
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "ai.generated.art.maker.image.picture.photo.generator.painting",
+      "score": 91
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.gametown.hotel.madness",
+      "score": 18
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tgmedia.wordhunt",
+      "score": 6
+    }
+  ],
+  "countries": [
+    {
+      "country": "FI",
+      "score": 529
+    },
+    {
+      "country": "GB",
+      "score": 1257
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "admob",
+      "score": 1786
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Admob",
+      "score": 1786
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 1786
+    }
+  ],
+  "childCount": 2
+}

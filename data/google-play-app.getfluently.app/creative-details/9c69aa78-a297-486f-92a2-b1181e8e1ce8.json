@@ -1,0 +1,642 @@
+{
+  "creative": {
+    "id": "9c69aa78-a297-486f-92a2-b1181e8e1ce8",
+    "store": 1,
+    "storeApplicationId": "app.getfluently.app",
+    "targetUrl": "https://play.google.com/store/apps/details?id=app.getfluently.app",
+    "type": "html",
+    "videoUrl": "",
+    "videoScreenshot": "",
+    "endImageUrl": "",
+    "htmlUrl": "https://mraid-proxy.dmint.dev/9/9c/9c6/9c69/9c69a/9c69aa/9c69aa78-a297-486f-92a2-b1181e8e1ce8/index.html",
+    "htmlScreenshot": "https://adint-assets.appmagic.rocks/9/9c/9c6/9c69/9c69a/9c69aa/9c69aa78-a297-486f-92a2-b1181e8e1ce8/dbfacc57-521c-46be-909e-0e46504f04ea.jpg",
+    "isPlayable": false,
+    "createdDate": "2026-04-29",
+    "score": 11609,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": null
+  },
+  "history": [
+    {
+      "date": "2026-04-29",
+      "score": 949
+    },
+    {
+      "date": "2026-04-30",
+      "score": 1019
+    },
+    {
+      "date": "2026-05-01",
+      "score": 657
+    },
+    {
+      "date": "2026-05-02",
+      "score": 204
+    },
+    {
+      "date": "2026-05-03",
+      "score": 22
+    },
+    {
+      "date": "2026-05-05",
+      "score": 318
+    },
+    {
+      "date": "2026-05-06",
+      "score": 2014
+    },
+    {
+      "date": "2026-05-07",
+      "score": 2550
+    },
+    {
+      "date": "2026-05-08",
+      "score": 2161
+    },
+    {
+      "date": "2026-05-09",
+      "score": 1188
+    },
+    {
+      "date": "2026-05-10",
+      "score": 527
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "com.dywx.larkplayer",
+      "score": 696
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tutotoons.app.pandalufriendstreehouse.free",
+      "score": 667
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "english.learn.learning.words.vocabulary.beginners.advanced.a1.c1.b2.b1.elementary.lessons.course.speak.level.practice.free.app",
+      "score": 631
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.forty.eliran.forum",
+      "score": 611
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "mytown.hauntedhouse.free",
+      "score": 561
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.testgames.psyhologytests",
+      "score": 521
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tutotoons.app.mybabyunicorn2.free",
+      "score": 499
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "mytown.airport.free",
+      "score": 499
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tutotoons.app.sweetbabygirlcleanup6.free",
+      "score": 499
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.nixgames.cognitive.training.memory",
+      "score": 439
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.ocoder.learn.english.free",
+      "score": 386
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "realappes.greetingscards",
+      "score": 294
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "idv.kuma.app.jumpr",
+      "score": 269
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.palmdev.german_books",
+      "score": 239
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.digitoygames.yuzbirextra",
+      "score": 238
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.hungdaovuong.sentencemaster.fi",
+      "score": 234
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "info.thana.dictionarychinese",
+      "score": 226
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.godhitech.summarize.quiz.mindmap",
+      "score": 211
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.arturagapov.phrasalverbs",
+      "score": 192
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.eup.heykorea",
+      "score": 185
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.goethe.ad",
+      "score": 175
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.wnativeslearn.wnativeslearn",
+      "score": 159
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "tr.com.alyaka.alper.professionalflute",
+      "score": 147
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.nbn23.germanapp",
+      "score": 145
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.project.kiranchavan.dinnerfree",
+      "score": 131
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.vin2reg",
+      "score": 131
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.kksal55.bebektakibi",
+      "score": 118
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tutotoons.app.kikififipetfriends.free",
+      "score": 104
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.porolingo.econversation",
+      "score": 98
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "wallpapers.hd.best.uhd.quality",
+      "score": 84
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.vngame.kingenglishkids",
+      "score": 78
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "palmreader.palmistry.palmscanner",
+      "score": 77
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "in.playsimple.wordsearch",
+      "score": 75
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.gonliapps.learnamericanenglish.forkidsandbeginners",
+      "score": 66
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.qyantistresspuzzledom.game",
+      "score": 64
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.nextwave.wcc2",
+      "score": 62
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.goreadnovel",
+      "score": 60
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tikamori.trickme",
+      "score": 47
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.aitutor.ai.language.tutor",
+      "score": 46
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.orangeannoe.englishdictionary",
+      "score": 44
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.nixstudios.notemaster",
+      "score": 44
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "balita.co.happykidsgame",
+      "score": 40
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.plus1s.neya",
+      "score": 40
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.longisland.chinesephrases",
+      "score": 35
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.qidafcl.sl054",
+      "score": 33
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.appsbergman.boiaouafunda",
+      "score": 33
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.numberloactor.track.number.location",
+      "score": 33
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.rucksack.pricecomparisonforamazonebay",
+      "score": 33
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.skollabs.tipcalc",
+      "score": 33
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.forefo.house_painting_ideas",
+      "score": 31
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.materano.costorecetas",
+      "score": 31
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.droid27.digitalclockweather",
+      "score": 30
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.fast.file",
+      "score": 29
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.devup.qcm.maker",
+      "score": 29
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.hungdaovuong.sentencemaster.en",
+      "score": 29
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.kr.yg.unse",
+      "score": 28
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "tz.co.checkers.online.offline",
+      "score": 28
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.maize.digitalClock",
+      "score": 28
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "loseweight.formen.homeworkouts",
+      "score": 28
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.AnimalSecrets",
+      "score": 28
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.aya.textsummarizer",
+      "score": 25
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.volcanodiscovery.allquakes",
+      "score": 25
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.palmdev.expressenglish",
+      "score": 24
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.optimumbrewlab.businesscardmaker",
+      "score": 24
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.asmaker.baptisminvitation",
+      "score": 23
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.colortime.mandala",
+      "score": 23
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.andi.alquran.en",
+      "score": 23
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.godlike.yahtzee",
+      "score": 23
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.asafeer.school",
+      "score": 22
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tohsoft.free.bubble.shooter.games",
+      "score": 18
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.berkekocaman13.dunyakupasi",
+      "score": 18
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.mobiteach.arab",
+      "score": 18
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.rababagames.hajwalah",
+      "score": 16
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.project.kiranchavan.detoxfree",
+      "score": 16
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.kolbapps.drumtiles",
+      "score": 15
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.mobiteach.turkish",
+      "score": 15
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.creations.runnergame",
+      "score": 15
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.xvideostudio.videodownload",
+      "score": 14
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.lyrebirdstudio.cartoon",
+      "score": 14
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.mojoegames.sentencemaster",
+      "score": 12
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.podcast.podcasts",
+      "score": 11
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.vietdev.english.practice.grammar.test",
+      "score": 10
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.gonliapps.italian.kids.learn.game",
+      "score": 10
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "word.riddles.guess.brain.test.tricky.puzzle.quiz.game.free",
+      "score": 9
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "fitnesscoach.workoutplanner.weightloss",
+      "score": 9
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.luckystars.hairstylesstepbystep",
+      "score": 9
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.duracodefactory.logiccircuitsimulatorpro",
+      "score": 9
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sprank.horror.beats.studio.battle",
+      "score": 9
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "increaseheightworkout.heightincreaseexercise.tallerexercise",
+      "score": 9
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "smart.todo.lists.tasks.schedule.planner",
+      "score": 9
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.goethe.f50languages",
+      "score": 9
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "batalsoft.piano.solo.hd",
+      "score": 8
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "ispeak.how.to.learn.korean.alphabet.hangul.words",
+      "score": 8
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "pl.lukok.draughts",
+      "score": 8
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.ticktalk.translatevoice",
+      "score": 8
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.perfectly.lightweather.advanced.weather",
+      "score": 8
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "babypics.baby.photoeditor.babymoths",
+      "score": 8
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.komspek.battleme",
+      "score": 7
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.theronrogers.vaultyfree",
+      "score": 6
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.bravolang.phrasebook",
+      "score": 6
+    }
+  ],
+  "countries": [
+    {
+      "country": "SG",
+      "score": 499
+    },
+    {
+      "country": "HK",
+      "score": 2231
+    },
+    {
+      "country": "CA",
+      "score": 551
+    },
+    {
+      "country": "FI",
+      "score": 234
+    },
+    {
+      "country": "IL",
+      "score": 1136
+    },
+    {
+      "country": "NL",
+      "score": 11
+    },
+    {
+      "country": "GB",
+      "score": 418
+    },
+    {
+      "country": "ID",
+      "score": 499
+    },
+    {
+      "country": "AE",
+      "score": 1412
+    },
+    {
+      "country": "SA",
+      "score": 2435
+    },
+    {
+      "country": "IN",
+      "score": 667
+    },
+    {
+      "country": "CH",
+      "score": 330
+    },
+    {
+      "country": "PK",
+      "score": 1186
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "admob",
+      "score": 11609
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Admob",
+      "score": 11609
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 11609
+    }
+  ],
+  "childCount": 1
+}

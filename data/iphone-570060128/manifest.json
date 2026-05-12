@@ -1,0 +1,1157 @@
+{
+  "sourceUrl": "https://appmagic.rocks/iphone/duolingo-language-lessons/570060128",
+  "crawledAt": "2026-05-12T09:00:40.943Z",
+  "productSlug": "duolingo-language-lessons",
+  "store": 2,
+  "storeApplicationId": "570060128",
+  "unitedApplicationId": 374625,
+  "appIds": [
+    "570060128",
+    "com.duolingo",
+    "570060151",
+    "6957685454452609502"
+  ],
+  "apiResponses": [
+    {
+      "name": "01-search-by-ids",
+      "url": "https://appmagic.rocks/api/v2/united-applications/search-by-ids",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/01-search-by-ids.json"
+    },
+    {
+      "name": "02-app-info",
+      "url": "https://appmagic.rocks/api/v2/applications/app-info",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/02-app-info.json"
+    },
+    {
+      "name": "03-similarity-app-info",
+      "url": "https://appmagic.rocks/api/v2/similarity/app-info",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/03-similarity-app-info.json"
+    },
+    {
+      "name": "04-data-countries",
+      "url": "https://appmagic.rocks/api/v2/united-applications/data-countries?united_application_id=374625",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/04-data-countries.json"
+    },
+    {
+      "name": "05-creative-infos",
+      "url": "https://appmagic.rocks/api/v2/dmint/tops/creativeInfos?aggregation=day&dateTo=2026-05-11&dateFrom=2026-02-10&country=WW&offset=0&scoreMetric=impression&count=50&sort=score&appIds=570060128&appIds=com.duolingo&appIds=570060151&appIds=6957685454452609502",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/05-creative-infos.json"
+    },
+    {
+      "name": "creative-a5fd054c-c49b-09b4-e7ec-62a16b2b70d2",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=a5fd054c-c49b-09b4-e7ec-62a16b2b70d2&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/a5fd054c-c49b-09b4-e7ec-62a16b2b70d2.json"
+    },
+    {
+      "name": "creative-ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d.json"
+    },
+    {
+      "name": "creative-10333389-0935-4599-8a21-51ce98877384",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=10333389-0935-4599-8a21-51ce98877384&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/10333389-0935-4599-8a21-51ce98877384.json"
+    },
+    {
+      "name": "creative-4c044672-4676-45b9-86b7-dc03505a4053",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=4c044672-4676-45b9-86b7-dc03505a4053&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/4c044672-4676-45b9-86b7-dc03505a4053.json"
+    },
+    {
+      "name": "creative-c8a35375-21d7-0555-f5c6-5dd6034ccdab",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c8a35375-21d7-0555-f5c6-5dd6034ccdab&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/c8a35375-21d7-0555-f5c6-5dd6034ccdab.json"
+    },
+    {
+      "name": "creative-36c80ccc-9857-45cc-89d7-412f4832c1e5",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=36c80ccc-9857-45cc-89d7-412f4832c1e5&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/36c80ccc-9857-45cc-89d7-412f4832c1e5.json"
+    },
+    {
+      "name": "creative-2bf31d60-5979-0453-ffbd-d117b3d9b9aa",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2bf31d60-5979-0453-ffbd-d117b3d9b9aa&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/2bf31d60-5979-0453-ffbd-d117b3d9b9aa.json"
+    },
+    {
+      "name": "creative-16326c70-2427-4cf5-a323-708bf32d8d5b",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=16326c70-2427-4cf5-a323-708bf32d8d5b&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/16326c70-2427-4cf5-a323-708bf32d8d5b.json"
+    },
+    {
+      "name": "creative-f1c6f32c-736c-4617-96a8-0802c9d030a9",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=f1c6f32c-736c-4617-96a8-0802c9d030a9&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/f1c6f32c-736c-4617-96a8-0802c9d030a9.json"
+    },
+    {
+      "name": "creative-2aa46ca8-a6fb-0cf0-fd4e-8505e50c2f0d",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2aa46ca8-a6fb-0cf0-fd4e-8505e50c2f0d&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/2aa46ca8-a6fb-0cf0-fd4e-8505e50c2f0d.json"
+    },
+    {
+      "name": "creative-d6572cef-8d2e-094c-e89a-a36ef3d0ece5",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d6572cef-8d2e-094c-e89a-a36ef3d0ece5&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/d6572cef-8d2e-094c-e89a-a36ef3d0ece5.json"
+    },
+    {
+      "name": "creative-b2d7075a-d349-0352-ea2f-5dcf59790fdc",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=b2d7075a-d349-0352-ea2f-5dcf59790fdc&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/b2d7075a-d349-0352-ea2f-5dcf59790fdc.json"
+    },
+    {
+      "name": "creative-c2e59659-2b70-43e7-b401-a002af66c246",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c2e59659-2b70-43e7-b401-a002af66c246&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/c2e59659-2b70-43e7-b401-a002af66c246.json"
+    },
+    {
+      "name": "creative-83ed6963-4957-0981-e6d5-d3b1af9b00bd",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=83ed6963-4957-0981-e6d5-d3b1af9b00bd&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/83ed6963-4957-0981-e6d5-d3b1af9b00bd.json"
+    },
+    {
+      "name": "creative-9be37c23-3946-01b0-fffe-cf11f116a449",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=9be37c23-3946-01b0-fffe-cf11f116a449&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/9be37c23-3946-01b0-fffe-cf11f116a449.json"
+    },
+    {
+      "name": "creative-16b6cf18-7d3a-4f63-9836-380a241f96a7",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=16b6cf18-7d3a-4f63-9836-380a241f96a7&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/16b6cf18-7d3a-4f63-9836-380a241f96a7.json"
+    },
+    {
+      "name": "creative-0816bf22-51a5-4100-af6d-dacb4628cddd",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=0816bf22-51a5-4100-af6d-dacb4628cddd&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/0816bf22-51a5-4100-af6d-dacb4628cddd.json"
+    },
+    {
+      "name": "creative-78e914f4-8ff6-4ca9-bf8e-1762c1f259dc",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=78e914f4-8ff6-4ca9-bf8e-1762c1f259dc&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/78e914f4-8ff6-4ca9-bf8e-1762c1f259dc.json"
+    },
+    {
+      "name": "creative-33166d36-cf33-0d9b-fe2e-2cdb9630cc28",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=33166d36-cf33-0d9b-fe2e-2cdb9630cc28&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/33166d36-cf33-0d9b-fe2e-2cdb9630cc28.json"
+    },
+    {
+      "name": "creative-2cdd1fe8-3c0f-449e-897f-ad7e8a8c2a5b",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2cdd1fe8-3c0f-449e-897f-ad7e8a8c2a5b&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 0,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/2cdd1fe8-3c0f-449e-897f-ad7e8a8c2a5b.error.json"
+    },
+    {
+      "name": "creative-f634815d-988b-077f-ea8b-98d3eaabbf4d",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=f634815d-988b-077f-ea8b-98d3eaabbf4d&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 0,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/f634815d-988b-077f-ea8b-98d3eaabbf4d.error.json"
+    },
+    {
+      "name": "creative-e204059d-0a76-0eb3-ef68-15eeba63e13c",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=e204059d-0a76-0eb3-ef68-15eeba63e13c&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/e204059d-0a76-0eb3-ef68-15eeba63e13c.json"
+    },
+    {
+      "name": "creative-5ec0af97-144d-4978-88b5-3dcb63f9389e",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=5ec0af97-144d-4978-88b5-3dcb63f9389e&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/5ec0af97-144d-4978-88b5-3dcb63f9389e.json"
+    },
+    {
+      "name": "creative-cefbd857-250e-0c26-f5bb-fbe057a00561",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=cefbd857-250e-0c26-f5bb-fbe057a00561&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/cefbd857-250e-0c26-f5bb-fbe057a00561.json"
+    },
+    {
+      "name": "creative-899e351e-1323-0b45-ef83-4ca46fc7a4ef",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=899e351e-1323-0b45-ef83-4ca46fc7a4ef&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/899e351e-1323-0b45-ef83-4ca46fc7a4ef.json"
+    },
+    {
+      "name": "creative-8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c.json"
+    },
+    {
+      "name": "creative-278cb2b9-213a-4e76-beb8-29907e540e59",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=278cb2b9-213a-4e76-beb8-29907e540e59&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/278cb2b9-213a-4e76-beb8-29907e540e59.json"
+    },
+    {
+      "name": "creative-2f9664de-0a87-4ebb-bf99-1003751cefa5",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2f9664de-0a87-4ebb-bf99-1003751cefa5&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/2f9664de-0a87-4ebb-bf99-1003751cefa5.json"
+    },
+    {
+      "name": "creative-d5c80dfe-2c2e-046d-e5e5-8906d106d3e8",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d5c80dfe-2c2e-046d-e5e5-8906d106d3e8&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/d5c80dfe-2c2e-046d-e5e5-8906d106d3e8.json"
+    },
+    {
+      "name": "creative-30cb2d23-1b12-0371-e74c-1f5ebe5c7007",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=30cb2d23-1b12-0371-e74c-1f5ebe5c7007&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/30cb2d23-1b12-0371-e74c-1f5ebe5c7007.json"
+    },
+    {
+      "name": "creative-e636ccf8-ec2a-0d04-f799-a09d21837c90",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=e636ccf8-ec2a-0d04-f799-a09d21837c90&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/e636ccf8-ec2a-0d04-f799-a09d21837c90.json"
+    },
+    {
+      "name": "creative-bec8f311-3ca9-417e-aa94-424012fb3ba4",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=bec8f311-3ca9-417e-aa94-424012fb3ba4&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/bec8f311-3ca9-417e-aa94-424012fb3ba4.json"
+    },
+    {
+      "name": "creative-3158e0a0-fc7f-4fdd-b5f2-5acd3b9b63ad",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=3158e0a0-fc7f-4fdd-b5f2-5acd3b9b63ad&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/3158e0a0-fc7f-4fdd-b5f2-5acd3b9b63ad.json"
+    },
+    {
+      "name": "creative-486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb.json"
+    },
+    {
+      "name": "creative-75867d00-1135-4900-83f1-0076790a38bf",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=75867d00-1135-4900-83f1-0076790a38bf&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/75867d00-1135-4900-83f1-0076790a38bf.json"
+    },
+    {
+      "name": "creative-3f7ab86d-d002-4b38-9891-12aa7d9b07b9",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=3f7ab86d-d002-4b38-9891-12aa7d9b07b9&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/3f7ab86d-d002-4b38-9891-12aa7d9b07b9.json"
+    },
+    {
+      "name": "creative-dfe25a3e-63e8-4494-933b-2a1d67016abe",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=dfe25a3e-63e8-4494-933b-2a1d67016abe&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/dfe25a3e-63e8-4494-933b-2a1d67016abe.json"
+    },
+    {
+      "name": "creative-d93623d8-ec6c-0119-fb66-b305632424c2",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d93623d8-ec6c-0119-fb66-b305632424c2&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/d93623d8-ec6c-0119-fb66-b305632424c2.json"
+    },
+    {
+      "name": "creative-2d361690-697d-4e07-8e28-6ba070ba740d",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2d361690-697d-4e07-8e28-6ba070ba740d&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/2d361690-697d-4e07-8e28-6ba070ba740d.json"
+    },
+    {
+      "name": "creative-8eae556c-556b-05ce-ffa4-128e6de44ce0",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=8eae556c-556b-05ce-ffa4-128e6de44ce0&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/8eae556c-556b-05ce-ffa4-128e6de44ce0.json"
+    },
+    {
+      "name": "creative-8d51a906-ba96-45ab-91c8-226e3d846085",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=8d51a906-ba96-45ab-91c8-226e3d846085&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/8d51a906-ba96-45ab-91c8-226e3d846085.json"
+    },
+    {
+      "name": "creative-979d0abc-2a47-0b6e-fb59-4eff1d53f09d",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=979d0abc-2a47-0b6e-fb59-4eff1d53f09d&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/979d0abc-2a47-0b6e-fb59-4eff1d53f09d.json"
+    },
+    {
+      "name": "creative-6ed65dff-d95d-49eb-8d0f-2673f89e477a",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=6ed65dff-d95d-49eb-8d0f-2673f89e477a&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/6ed65dff-d95d-49eb-8d0f-2673f89e477a.json"
+    },
+    {
+      "name": "creative-947d0381-e72c-08b9-f4fe-5726a3ad5217",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=947d0381-e72c-08b9-f4fe-5726a3ad5217&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/947d0381-e72c-08b9-f4fe-5726a3ad5217.json"
+    },
+    {
+      "name": "creative-c4acd20a-278e-08cb-e301-cec120795328",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c4acd20a-278e-08cb-e301-cec120795328&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/c4acd20a-278e-08cb-e301-cec120795328.json"
+    },
+    {
+      "name": "creative-179b7370-8a8f-4116-9daf-2c9f4331c5e9",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=179b7370-8a8f-4116-9daf-2c9f4331c5e9&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/179b7370-8a8f-4116-9daf-2c9f4331c5e9.json"
+    },
+    {
+      "name": "creative-5e44421d-2349-48cb-8e96-9ddcbca14961",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=5e44421d-2349-48cb-8e96-9ddcbca14961&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/5e44421d-2349-48cb-8e96-9ddcbca14961.json"
+    },
+    {
+      "name": "creative-2cc00ece-e196-49c1-9748-57708017b43b",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2cc00ece-e196-49c1-9748-57708017b43b&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/2cc00ece-e196-49c1-9748-57708017b43b.json"
+    },
+    {
+      "name": "creative-e05f04c8-6523-4f1d-8f2f-b36a329fcdb2",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=e05f04c8-6523-4f1d-8f2f-b36a329fcdb2&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/e05f04c8-6523-4f1d-8f2f-b36a329fcdb2.json"
+    },
+    {
+      "name": "creative-53a7d2db-612e-4134-a229-0cbb193b1ae1",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=53a7d2db-612e-4134-a229-0cbb193b1ae1&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/creative-details/53a7d2db-612e-4134-a229-0cbb193b1ae1.json"
+    }
+  ],
+  "downloadedAssets": [
+    {
+      "creativeId": "10333389-0935-4599-8a21-51ce98877384",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/1/10/103/1033/10333/103333/10333389-0935-4599-8a21-51ce98877384/27bae7af-3e3b-4337-a365-326258ccab59.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/10333389-0935-4599-8a21-51ce98877384.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43251
+    },
+    {
+      "creativeId": "4c044672-4676-45b9-86b7-dc03505a4053",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/q/qy/qyv/qyvO/qyvOz/qyvOzi/qyvOziPtxtQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/4c044672-4676-45b9-86b7-dc03505a4053-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 220192
+    },
+    {
+      "creativeId": "4c044672-4676-45b9-86b7-dc03505a4053",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a3/a3f/a3fd/a3fda/a3fdab/a3fdab52-06dd-0776-f7d0-0bf1340cba2b/qyvOziPtxtQ.mp4.frame.1.51.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/4c044672-4676-45b9-86b7-dc03505a4053-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 35073
+    },
+    {
+      "creativeId": "a5fd054c-c49b-09b4-e7ec-62a16b2b70d2",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/Q/Qc/Qc7/Qc7n/Qc7nd/Qc7ndT/Qc7ndTUK_tE.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/a5fd054c-c49b-09b4-e7ec-62a16b2b70d2-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1890535
+    },
+    {
+      "creativeId": "a5fd054c-c49b-09b4-e7ec-62a16b2b70d2",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a5/a5f/a5fd/a5fd0/a5fd05/a5fd054c-c49b-09b4-e7ec-62a16b2b70d2/Qc7ndTUK_tE.mp4.frame.7.49.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/a5fd054c-c49b-09b4-e7ec-62a16b2b70d2-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 49328
+    },
+    {
+      "creativeId": "36c80ccc-9857-45cc-89d7-412f4832c1e5",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/Y/YA/YAB/YABX/YABXL/YABXLz/YABXLzHmBuY.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/36c80ccc-9857-45cc-89d7-412f4832c1e5-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1804606
+    },
+    {
+      "creativeId": "36c80ccc-9857-45cc-89d7-412f4832c1e5",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/87/871/871b/871b1/871b1d/871b1d06-0894-07c2-f4ea-4f23c64a26ce/YABXLzHmBuY.mp4.frame.7.52.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/36c80ccc-9857-45cc-89d7-412f4832c1e5-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 15119
+    },
+    {
+      "creativeId": "2bf31d60-5979-0453-ffbd-d117b3d9b9aa",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/z/zR/zRS/zRSW/zRSWG/zRSWGq/zRSWGqZg32o.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2bf31d60-5979-0453-ffbd-d117b3d9b9aa-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 715626
+    },
+    {
+      "creativeId": "2bf31d60-5979-0453-ffbd-d117b3d9b9aa",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2b/2bf/2bf3/2bf31/2bf31d/2bf31d60-5979-0453-ffbd-d117b3d9b9aa/zRSWGqZg32o.mp4.frame.5.36.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2bf31d60-5979-0453-ffbd-d117b3d9b9aa-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 35822
+    },
+    {
+      "creativeId": "16326c70-2427-4cf5-a323-708bf32d8d5b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/V/VS/VSA/VSAB/VSABr/VSABrB/VSABrBEsjZ0.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/16326c70-2427-4cf5-a323-708bf32d8d5b-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1321850
+    },
+    {
+      "creativeId": "16326c70-2427-4cf5-a323-708bf32d8d5b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2b/2b5/2b59/2b599/2b5991/2b5991b3-593a-016d-f36c-4d139827074b/VSABrBEsjZ0.mp4.frame.7.50.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/16326c70-2427-4cf5-a323-708bf32d8d5b-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 39973
+    },
+    {
+      "creativeId": "2aa46ca8-a6fb-0cf0-fd4e-8505e50c2f0d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/q/qy/qyv/qyvO/qyvOz/qyvOzi/qyvOziPtxtQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2aa46ca8-a6fb-0cf0-fd4e-8505e50c2f0d-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 220192
+    },
+    {
+      "creativeId": "2aa46ca8-a6fb-0cf0-fd4e-8505e50c2f0d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2a/2aa/2aa4/2aa46/2aa46c/2aa46ca8-a6fb-0cf0-fd4e-8505e50c2f0d/qyvOziPtxtQ.mp4.frame.1.50.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2aa46ca8-a6fb-0cf0-fd4e-8505e50c2f0d-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 34203
+    },
+    {
+      "creativeId": "c8a35375-21d7-0555-f5c6-5dd6034ccdab",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/4e/4e2/4e25/4e25d/4e25de/4e25de34-9f2d-461f-b894-185865924e7c/6a950782-6938-4e88-a251-35698607ddc2",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/c8a35375-21d7-0555-f5c6-5dd6034ccdab-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 1433908
+    },
+    {
+      "creativeId": "c8a35375-21d7-0555-f5c6-5dd6034ccdab",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/4e/4e2/4e25/4e25d/4e25de/4e25de34-9f2d-461f-b894-185865924e7c/6a950782-6938-4e88-a251-35698607ddc2.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/c8a35375-21d7-0555-f5c6-5dd6034ccdab-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 11216
+    },
+    {
+      "creativeId": "c8a35375-21d7-0555-f5c6-5dd6034ccdab",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/4e/4e2/4e25/4e25d/4e25de/4e25de34-9f2d-461f-b894-185865924e7c/886f8d59-600f-4ccb-8fbd-4373a4cf53cb.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/c8a35375-21d7-0555-f5c6-5dd6034ccdab-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 83075
+    },
+    {
+      "creativeId": "f1c6f32c-736c-4617-96a8-0802c9d030a9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/N/NK/NKf/NKfM/NKfMi/NKfMi3/NKfMi3Tjejo.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/f1c6f32c-736c-4617-96a8-0802c9d030a9-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1933738
+    },
+    {
+      "creativeId": "f1c6f32c-736c-4617-96a8-0802c9d030a9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8b/8b4/8b4a/8b4a0/8b4a08/8b4a087c-fc18-0103-f1e7-78e1615a540e/NKfMi3Tjejo.mp4.frame.8.96.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/f1c6f32c-736c-4617-96a8-0802c9d030a9-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 39303
+    },
+    {
+      "creativeId": "d6572cef-8d2e-094c-e89a-a36ef3d0ece5",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/Y/YT/YTK/YTKv/YTKvB/YTKvBJ/YTKvBJzJU3k.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/d6572cef-8d2e-094c-e89a-a36ef3d0ece5-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1285398
+    },
+    {
+      "creativeId": "d6572cef-8d2e-094c-e89a-a36ef3d0ece5",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d6/d65/d657/d6572/d6572c/d6572cef-8d2e-094c-e89a-a36ef3d0ece5/YTKvBJzJU3k.mp4.frame.7.50.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/d6572cef-8d2e-094c-e89a-a36ef3d0ece5-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 32819
+    },
+    {
+      "creativeId": "83ed6963-4957-0981-e6d5-d3b1af9b00bd",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/d/dH/dH8/dH81/dH81y/dH81yf/dH81yf6mUj8.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/83ed6963-4957-0981-e6d5-d3b1af9b00bd-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 349919
+    },
+    {
+      "creativeId": "83ed6963-4957-0981-e6d5-d3b1af9b00bd",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/23/23c/23cd/23cdc/23cdc9/23cdc921-5abc-05d3-fd82-a273b78b04d4/dH81yf6mUj8.mp4.frame.1.51.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/83ed6963-4957-0981-e6d5-d3b1af9b00bd-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 34282
+    },
+    {
+      "creativeId": "9be37c23-3946-01b0-fffe-cf11f116a449",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/67/679/6798/67984/67984c/67984c14-9e69-4864-b91d-0f35b9c87c4a/9450427a-1e66-4d35-9c9d-301084c06f8a",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/9be37c23-3946-01b0-fffe-cf11f116a449-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 2244821
+    },
+    {
+      "creativeId": "9be37c23-3946-01b0-fffe-cf11f116a449",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/67/679/6798/67984/67984c/67984c14-9e69-4864-b91d-0f35b9c87c4a/9450427a-1e66-4d35-9c9d-301084c06f8a.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/9be37c23-3946-01b0-fffe-cf11f116a449-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 7387
+    },
+    {
+      "creativeId": "9be37c23-3946-01b0-fffe-cf11f116a449",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/67/679/6798/67984/67984c/67984c14-9e69-4864-b91d-0f35b9c87c4a/e2e09b56-e721-4ade-a772-4aa10713d70e.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/9be37c23-3946-01b0-fffe-cf11f116a449-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 91053
+    },
+    {
+      "creativeId": "b2d7075a-d349-0352-ea2f-5dcf59790fdc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/E/ER/ER2/ER27/ER274/ER274s/ER274sb2kr8.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/b2d7075a-d349-0352-ea2f-5dcf59790fdc-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1710414
+    },
+    {
+      "creativeId": "b2d7075a-d349-0352-ea2f-5dcf59790fdc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/b/b2/b2d/b2d7/b2d70/b2d707/b2d7075a-d349-0352-ea2f-5dcf59790fdc/ER274sb2kr8.mp4.frame.7.51.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/b2d7075a-d349-0352-ea2f-5dcf59790fdc-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 30783
+    },
+    {
+      "creativeId": "0816bf22-51a5-4100-af6d-dacb4628cddd",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/t/t8/t89/t89F/t89FC/t89FCq/t89FCqOx0gA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/0816bf22-51a5-4100-af6d-dacb4628cddd-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 282353
+    },
+    {
+      "creativeId": "0816bf22-51a5-4100-af6d-dacb4628cddd",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/39/399/3999/3999a/3999ae/3999ae07-7bfd-00a9-f02e-e4fff568831e/t89FCqOx0gA.mp4.frame.1.51.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/0816bf22-51a5-4100-af6d-dacb4628cddd-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 24196
+    },
+    {
+      "creativeId": "16b6cf18-7d3a-4f63-9836-380a241f96a7",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/f/f0/f08/f084/f0844/f08441/f08441e3-aec5-4514-b7a7-075f40d21721/2c12c11e-6290-4e64-a7f3-5dfb43a7220b.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/16b6cf18-7d3a-4f63-9836-380a241f96a7-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 6154140
+    },
+    {
+      "creativeId": "16b6cf18-7d3a-4f63-9836-380a241f96a7",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/f/f0/f08/f084/f0844/f08441/f08441e3-aec5-4514-b7a7-075f40d21721/2c12c11e-6290-4e64-a7f3-5dfb43a7220b.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/16b6cf18-7d3a-4f63-9836-380a241f96a7-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 5605
+    },
+    {
+      "creativeId": "16b6cf18-7d3a-4f63-9836-380a241f96a7",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/f/f0/f08/f084/f0844/f08441/f08441e3-aec5-4514-b7a7-075f40d21721/249d0f16-a857-4c73-b5f8-0fd09c69034e.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/16b6cf18-7d3a-4f63-9836-380a241f96a7-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40426
+    },
+    {
+      "creativeId": "78e914f4-8ff6-4ca9-bf8e-1762c1f259dc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/78/78e/78e9/78e91/78e914/78e914f4-8ff6-4ca9-bf8e-1762c1f259dc/28eaf78b-e007-4e25-8a6e-60b5b62bf816.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/78e914f4-8ff6-4ca9-bf8e-1762c1f259dc-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 6336609
+    },
+    {
+      "creativeId": "78e914f4-8ff6-4ca9-bf8e-1762c1f259dc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/78/78e/78e9/78e91/78e914/78e914f4-8ff6-4ca9-bf8e-1762c1f259dc/28eaf78b-e007-4e25-8a6e-60b5b62bf816.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/78e914f4-8ff6-4ca9-bf8e-1762c1f259dc-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 5928
+    },
+    {
+      "creativeId": "78e914f4-8ff6-4ca9-bf8e-1762c1f259dc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/78/78e/78e9/78e91/78e914/78e914f4-8ff6-4ca9-bf8e-1762c1f259dc/7255d5fb-2da8-4ed3-bd2f-0492b9483c48.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/78e914f4-8ff6-4ca9-bf8e-1762c1f259dc-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40426
+    },
+    {
+      "creativeId": "ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/eb/ebf/ebf2/ebf2f/ebf2f7/ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d/1e49ab4d-7487-4103-9ebe-f6e319bfe85c.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 5935
+    },
+    {
+      "creativeId": "ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/eb/ebf/ebf2/ebf2f/ebf2f7/ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d/5a78bd23-9c12-4646-a3bb-2d81cf9a7698.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/ebf2f7c7-ce95-454c-a97d-5fb5dca9e26d-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 8845
+    },
+    {
+      "creativeId": "c2e59659-2b70-43e7-b401-a002af66c246",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/40/403/403d/403d5/403d58/403d587e-5005-052c-f604-db6555cfd23c/gLrAupgfvuk.mp4.frame.9.41.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/c2e59659-2b70-43e7-b401-a002af66c246-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 63836
+    },
+    {
+      "creativeId": "e204059d-0a76-0eb3-ef68-15eeba63e13c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/7d/7db/7db9/7db9d/7db9de/7db9deba-c23b-4ca7-9998-ed3f22164127/5d214188-97f1-4925-80b2-464b74a0166e",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/e204059d-0a76-0eb3-ef68-15eeba63e13c-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 1144889
+    },
+    {
+      "creativeId": "e204059d-0a76-0eb3-ef68-15eeba63e13c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/7d/7db/7db9/7db9d/7db9de/7db9deba-c23b-4ca7-9998-ed3f22164127/5d214188-97f1-4925-80b2-464b74a0166e.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/e204059d-0a76-0eb3-ef68-15eeba63e13c-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 9315
+    },
+    {
+      "creativeId": "e204059d-0a76-0eb3-ef68-15eeba63e13c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/7d/7db/7db9/7db9d/7db9de/7db9deba-c23b-4ca7-9998-ed3f22164127/6c015b41-3755-4fc7-a724-dac6a78b9fec.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/e204059d-0a76-0eb3-ef68-15eeba63e13c-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 117608
+    },
+    {
+      "creativeId": "5ec0af97-144d-4978-88b5-3dcb63f9389e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/35/358/358c/358c2/358c28/358c28e0-d7da-4f81-8b29-afabc7bad9b4/036b047d-9d07-4514-9c1b-5ac8959e1de6",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/5ec0af97-144d-4978-88b5-3dcb63f9389e-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 334459
+    },
+    {
+      "creativeId": "5ec0af97-144d-4978-88b5-3dcb63f9389e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/35/358/358c/358c2/358c28/358c28e0-d7da-4f81-8b29-afabc7bad9b4/036b047d-9d07-4514-9c1b-5ac8959e1de6.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/5ec0af97-144d-4978-88b5-3dcb63f9389e-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 32773
+    },
+    {
+      "creativeId": "5ec0af97-144d-4978-88b5-3dcb63f9389e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/35/358/358c/358c2/358c28/358c28e0-d7da-4f81-8b29-afabc7bad9b4/ec2dc4a1-1322-4458-b3e1-0e1b6ae90b99.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/5ec0af97-144d-4978-88b5-3dcb63f9389e-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 137686
+    },
+    {
+      "creativeId": "cefbd857-250e-0c26-f5bb-fbe057a00561",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/v/v3/v3p/v3pE/v3pE1/v3pE1Z/v3pE1ZCLZYo.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/cefbd857-250e-0c26-f5bb-fbe057a00561-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1483418
+    },
+    {
+      "creativeId": "cefbd857-250e-0c26-f5bb-fbe057a00561",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/ce/cef/cefb/cefbd/cefbd8/cefbd857-250e-0c26-f5bb-fbe057a00561/v3pE1ZCLZYo.mp4.frame.7.50.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/cefbd857-250e-0c26-f5bb-fbe057a00561-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 48241
+    },
+    {
+      "creativeId": "8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/l/lr/lrH/lrH7/lrH7C/lrH7Ck/lrH7CkZxr3o.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1093358
+    },
+    {
+      "creativeId": "8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/84/842/8426/8426c/8426c0/8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c/lrH7CkZxr3o.mp4.frame.7.49.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 33106
+    },
+    {
+      "creativeId": "278cb2b9-213a-4e76-beb8-29907e540e59",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/U/Ug/UgX/UgXG/UgXGV/UgXGVU/UgXGVUWzhc4.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/278cb2b9-213a-4e76-beb8-29907e540e59-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1132325
+    },
+    {
+      "creativeId": "278cb2b9-213a-4e76-beb8-29907e540e59",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/0f/0fa/0fa2/0fa2c/0fa2cb/0fa2cba1-095a-0327-ef0a-7a298f2012ef/UgXGVUWzhc4.mp4.frame.4.58.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/278cb2b9-213a-4e76-beb8-29907e540e59-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 21060
+    },
+    {
+      "creativeId": "899e351e-1323-0b45-ef83-4ca46fc7a4ef",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/e5/e59/e59a/e59a6/e59a63/e59a63eb-4e9d-4dfa-b290-0540a1c65ab7/b7a9c0a2-c524-4379-a091-e654bf7d198a",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/899e351e-1323-0b45-ef83-4ca46fc7a4ef-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 1538711
+    },
+    {
+      "creativeId": "899e351e-1323-0b45-ef83-4ca46fc7a4ef",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/e5/e59/e59a/e59a6/e59a63/e59a63eb-4e9d-4dfa-b290-0540a1c65ab7/b7a9c0a2-c524-4379-a091-e654bf7d198a.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/899e351e-1323-0b45-ef83-4ca46fc7a4ef-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 11499
+    },
+    {
+      "creativeId": "899e351e-1323-0b45-ef83-4ca46fc7a4ef",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/e5/e59/e59a/e59a6/e59a63/e59a63eb-4e9d-4dfa-b290-0540a1c65ab7/2156068f-0d32-444f-bdd7-a50b472b07f6.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/899e351e-1323-0b45-ef83-4ca46fc7a4ef-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 108807
+    },
+    {
+      "creativeId": "33166d36-cf33-0d9b-fe2e-2cdb9630cc28",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/eb/eb0/eb0b/eb0b7/eb0b7b/eb0b7bc8-18e5-0f3a-eb4e-92de6637f551/oNEXKFIcnpU.mp4.frame.15.64.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/33166d36-cf33-0d9b-fe2e-2cdb9630cc28-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 37377
+    },
+    {
+      "creativeId": "2f9664de-0a87-4ebb-bf99-1003751cefa5",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/3/37/37c/37cS/37cSk/37cSkd/37cSkdnq9Lo.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2f9664de-0a87-4ebb-bf99-1003751cefa5-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 924744
+    },
+    {
+      "creativeId": "2f9664de-0a87-4ebb-bf99-1003751cefa5",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d4/d4a/d4ad/d4ad4/d4ad4f/d4ad4f7b-5a9b-0aef-fda8-e9f79e4d847a/37cSkdnq9Lo.mp4.frame.6.25.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2f9664de-0a87-4ebb-bf99-1003751cefa5-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 20485
+    },
+    {
+      "creativeId": "d5c80dfe-2c2e-046d-e5e5-8906d106d3e8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/V/VS/VSA/VSAB/VSABr/VSABrB/VSABrBEsjZ0.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/d5c80dfe-2c2e-046d-e5e5-8906d106d3e8-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1321850
+    },
+    {
+      "creativeId": "d5c80dfe-2c2e-046d-e5e5-8906d106d3e8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d5/d5c/d5c8/d5c80/d5c80d/d5c80dfe-2c2e-046d-e5e5-8906d106d3e8/VSABrBEsjZ0.mp4.frame.7.50.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/d5c80dfe-2c2e-046d-e5e5-8906d106d3e8-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43640
+    },
+    {
+      "creativeId": "e636ccf8-ec2a-0d04-f799-a09d21837c90",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/4/4y/4yf/4yfQ/4yfQf/4yfQfG/4yfQfG4EKJU.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/e636ccf8-ec2a-0d04-f799-a09d21837c90-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 375861
+    },
+    {
+      "creativeId": "e636ccf8-ec2a-0d04-f799-a09d21837c90",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/e/e6/e63/e636/e636c/e636cc/e636ccf8-ec2a-0d04-f799-a09d21837c90/4yfQfG4EKJU.mp4.frame.1.26.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/e636ccf8-ec2a-0d04-f799-a09d21837c90-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 37936
+    },
+    {
+      "creativeId": "3158e0a0-fc7f-4fdd-b5f2-5acd3b9b63ad",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a7/a74/a747/a747d/a747d6/a747d67d-3920-4d8e-aeb8-583bbf10ad88/c139576c-9afc-49e9-8e20-6edad90df4c9.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/3158e0a0-fc7f-4fdd-b5f2-5acd3b9b63ad.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 44293
+    },
+    {
+      "creativeId": "bec8f311-3ca9-417e-aa94-424012fb3ba4",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/0/0I/0Io/0Io2/0Io2u/0Io2u4/0Io2u4UrSZo.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/bec8f311-3ca9-417e-aa94-424012fb3ba4-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 970417
+    },
+    {
+      "creativeId": "bec8f311-3ca9-417e-aa94-424012fb3ba4",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/aa/aa2/aa2f/aa2ff/aa2fff/aa2fff1f-3b05-032f-fb14-251d3eeb0d4d/0Io2u4UrSZo.mp4.frame.7.02.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/bec8f311-3ca9-417e-aa94-424012fb3ba4-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 17433
+    },
+    {
+      "creativeId": "75867d00-1135-4900-83f1-0076790a38bf",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/t/tP/tPM/tPMb/tPMbK/tPMbKu/tPMbKuHJ_2s.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/75867d00-1135-4900-83f1-0076790a38bf-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2252774
+    },
+    {
+      "creativeId": "75867d00-1135-4900-83f1-0076790a38bf",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a1/a19/a191/a1913/a19136/a1913696-d8e6-0643-e7c9-daf41f50321a/tPMbKuHJ_2s.mp4.frame.3.76.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/75867d00-1135-4900-83f1-0076790a38bf-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 47903
+    },
+    {
+      "creativeId": "486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/48/486/486b/486bb/486bb8/486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb/9d066774-7d88-4265-952c-feb419969c84.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5675106
+    },
+    {
+      "creativeId": "486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/48/486/486b/486bb/486bb8/486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb/9d066774-7d88-4265-952c-feb419969c84.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 5948
+    },
+    {
+      "creativeId": "486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/48/486/486b/486bb/486bb8/486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb/7b69f373-acd1-4c3c-94a1-df69e9929edb.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/486bb8cd-7287-4ec1-bab9-dfb5a6dce2cb-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 38472
+    },
+    {
+      "creativeId": "d93623d8-ec6c-0119-fb66-b305632424c2",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/b/b-/b-H/b-HF/b-HFi/b-HFid/b-HFidSs8Q4.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/d93623d8-ec6c-0119-fb66-b305632424c2-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1092677
+    },
+    {
+      "creativeId": "d93623d8-ec6c-0119-fb66-b305632424c2",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d9/d93/d936/d9362/d93623/d93623d8-ec6c-0119-fb66-b305632424c2/b-HFidSs8Q4.mp4.frame.7.50.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/d93623d8-ec6c-0119-fb66-b305632424c2-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 36739
+    },
+    {
+      "creativeId": "8eae556c-556b-05ce-ffa4-128e6de44ce0",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/5/5n/5nf/5nf4/5nf41/5nf41I/5nf41IWUlYY.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/8eae556c-556b-05ce-ffa4-128e6de44ce0-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2041774
+    },
+    {
+      "creativeId": "8eae556c-556b-05ce-ffa4-128e6de44ce0",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8e/8ea/8eae/8eae5/8eae55/8eae556c-556b-05ce-ffa4-128e6de44ce0/5nf41IWUlYY.mp4.frame.14.96.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/8eae556c-556b-05ce-ffa4-128e6de44ce0-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 25532
+    },
+    {
+      "creativeId": "8d51a906-ba96-45ab-91c8-226e3d846085",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/H/H2/H22/H22Q/H22Q1/H22Q14/H22Q14Mb_M8.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/8d51a906-ba96-45ab-91c8-226e3d846085-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1096405
+    },
+    {
+      "creativeId": "8d51a906-ba96-45ab-91c8-226e3d846085",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/0c/0c8/0c8c/0c8cb/0c8cb8/0c8cb8a1-243d-07c6-f516-bb8dcf9a8309/H22Q14Mb_M8.mp4.frame.7.59.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/8d51a906-ba96-45ab-91c8-226e3d846085-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 30786
+    },
+    {
+      "creativeId": "979d0abc-2a47-0b6e-fb59-4eff1d53f09d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/Y/YT/YTK/YTKv/YTKvB/YTKvBJ/YTKvBJzJU3k.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/979d0abc-2a47-0b6e-fb59-4eff1d53f09d-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1285398
+    },
+    {
+      "creativeId": "979d0abc-2a47-0b6e-fb59-4eff1d53f09d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/97/979/979d/979d0/979d0a/979d0abc-2a47-0b6e-fb59-4eff1d53f09d/YTKvBJzJU3k.mp4.frame.7.50.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/979d0abc-2a47-0b6e-fb59-4eff1d53f09d-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 37606
+    },
+    {
+      "creativeId": "dfe25a3e-63e8-4494-933b-2a1d67016abe",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/0a/0a1/0a1b/0a1ba/0a1ba2/0a1ba259-2723-4999-9ab8-5504e39f0b7d/967c664c-8559-4f2a-95b5-7d079eaabd6f.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/dfe25a3e-63e8-4494-933b-2a1d67016abe-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3251122
+    },
+    {
+      "creativeId": "dfe25a3e-63e8-4494-933b-2a1d67016abe",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/0a/0a1/0a1b/0a1ba/0a1ba2/0a1ba259-2723-4999-9ab8-5504e39f0b7d/967c664c-8559-4f2a-95b5-7d079eaabd6f.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/dfe25a3e-63e8-4494-933b-2a1d67016abe-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 39421
+    },
+    {
+      "creativeId": "dfe25a3e-63e8-4494-933b-2a1d67016abe",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/0a/0a1/0a1b/0a1ba/0a1ba2/0a1ba259-2723-4999-9ab8-5504e39f0b7d/a646786e-2013-4403-8d48-bc7c42c5d2ef.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/dfe25a3e-63e8-4494-933b-2a1d67016abe-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 13740
+    },
+    {
+      "creativeId": "2d361690-697d-4e07-8e28-6ba070ba740d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/z/zb/zb5/zb51/zb51V/zb51VA/zb51VA1SouA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2d361690-697d-4e07-8e28-6ba070ba740d-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4056429
+    },
+    {
+      "creativeId": "2d361690-697d-4e07-8e28-6ba070ba740d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a7/a77/a778/a778c/a778cc/a778cc36-8246-0afd-f667-57e1f3eb999d/zb51VA1SouA.mp4.frame.8.26.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2d361690-697d-4e07-8e28-6ba070ba740d-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 62068
+    },
+    {
+      "creativeId": "30cb2d23-1b12-0371-e74c-1f5ebe5c7007",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/l/la/laH/laHE/laHE8/laHE8Q/laHE8Qe4tXw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/30cb2d23-1b12-0371-e74c-1f5ebe5c7007-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 10073229
+    },
+    {
+      "creativeId": "30cb2d23-1b12-0371-e74c-1f5ebe5c7007",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/30/30c/30cb/30cb2/30cb2d/30cb2d23-1b12-0371-e74c-1f5ebe5c7007/laHE8Qe4tXw.mp4.frame.6.91.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/30cb2d23-1b12-0371-e74c-1f5ebe5c7007-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 62126
+    },
+    {
+      "creativeId": "3f7ab86d-d002-4b38-9891-12aa7d9b07b9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/3f/3f7/3f7a/3f7ab/3f7ab8/3f7ab86d-d002-4b38-9891-12aa7d9b07b9/a350785f-b4a6-41ae-ad2d-a098167c67f8.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/3f7ab86d-d002-4b38-9891-12aa7d9b07b9-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 6112852
+    },
+    {
+      "creativeId": "3f7ab86d-d002-4b38-9891-12aa7d9b07b9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/3f/3f7/3f7a/3f7ab/3f7ab8/3f7ab86d-d002-4b38-9891-12aa7d9b07b9/a350785f-b4a6-41ae-ad2d-a098167c67f8.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/3f7ab86d-d002-4b38-9891-12aa7d9b07b9-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 27991
+    },
+    {
+      "creativeId": "3f7ab86d-d002-4b38-9891-12aa7d9b07b9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/3f/3f7/3f7a/3f7ab/3f7ab8/3f7ab86d-d002-4b38-9891-12aa7d9b07b9/f3a3afd3-b389-47e9-bc5b-71b158ad3c49.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/3f7ab86d-d002-4b38-9891-12aa7d9b07b9-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 44989
+    },
+    {
+      "creativeId": "c4acd20a-278e-08cb-e301-cec120795328",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/g/gN/gNy/gNyN/gNyNF/gNyNF7/gNyNF75CxpQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/c4acd20a-278e-08cb-e301-cec120795328-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2271244
+    },
+    {
+      "creativeId": "c4acd20a-278e-08cb-e301-cec120795328",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8b/8b7/8b78/8b789/8b7890/8b789056-2b77-0af1-f7a9-00b2f04c7895/gNyNF75CxpQ.mp4.frame.4.19.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/c4acd20a-278e-08cb-e301-cec120795328-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 37794
+    },
+    {
+      "creativeId": "179b7370-8a8f-4116-9daf-2c9f4331c5e9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/73/73c/73c2/73c2c/73c2c7/73c2c793-b54e-4c71-bf16-4924b43b4558/76adff22-7221-4168-99ed-3902ae6b287f",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/179b7370-8a8f-4116-9daf-2c9f4331c5e9-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 328505
+    },
+    {
+      "creativeId": "179b7370-8a8f-4116-9daf-2c9f4331c5e9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/73/73c/73c2/73c2c/73c2c7/73c2c793-b54e-4c71-bf16-4924b43b4558/76adff22-7221-4168-99ed-3902ae6b287f.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/179b7370-8a8f-4116-9daf-2c9f4331c5e9-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 34802
+    },
+    {
+      "creativeId": "179b7370-8a8f-4116-9daf-2c9f4331c5e9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/73/73c/73c2/73c2c/73c2c7/73c2c793-b54e-4c71-bf16-4924b43b4558/cc816d0d-e6b1-404a-bebb-dd58e5beaade.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/179b7370-8a8f-4116-9daf-2c9f4331c5e9-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 78108
+    },
+    {
+      "creativeId": "6ed65dff-d95d-49eb-8d0f-2673f89e477a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/6e/6ed/6ed6/6ed65/6ed65d/6ed65dff-d95d-49eb-8d0f-2673f89e477a/f21d2b07-deba-416a-8faa-7f19d96fb694.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/6ed65dff-d95d-49eb-8d0f-2673f89e477a-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 6343549
+    },
+    {
+      "creativeId": "6ed65dff-d95d-49eb-8d0f-2673f89e477a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/6e/6ed/6ed6/6ed65/6ed65d/6ed65dff-d95d-49eb-8d0f-2673f89e477a/f21d2b07-deba-416a-8faa-7f19d96fb694.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/6ed65dff-d95d-49eb-8d0f-2673f89e477a-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 37744
+    },
+    {
+      "creativeId": "6ed65dff-d95d-49eb-8d0f-2673f89e477a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/6e/6ed/6ed6/6ed65/6ed65d/6ed65dff-d95d-49eb-8d0f-2673f89e477a/4b452242-9852-4309-bda4-0e1b6f8702b0.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/6ed65dff-d95d-49eb-8d0f-2673f89e477a-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40385
+    },
+    {
+      "creativeId": "e05f04c8-6523-4f1d-8f2f-b36a329fcdb2",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/v/vn/vn3/vn30/vn30e/vn30eX/vn30eX3doZg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/e05f04c8-6523-4f1d-8f2f-b36a329fcdb2-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 697526
+    },
+    {
+      "creativeId": "e05f04c8-6523-4f1d-8f2f-b36a329fcdb2",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/59/597/597b/597bc/597bce/597bce6f-7960-0f2d-e57d-03834b595959/vn30eX3doZg.mp4.frame.6.49.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/e05f04c8-6523-4f1d-8f2f-b36a329fcdb2-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 26464
+    },
+    {
+      "creativeId": "947d0381-e72c-08b9-f4fe-5726a3ad5217",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/yt/i/id/idq/idqv/idqvn/idqvn2/idqvn2dE0Jk.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/947d0381-e72c-08b9-f4fe-5726a3ad5217-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 1092759
+    },
+    {
+      "creativeId": "947d0381-e72c-08b9-f4fe-5726a3ad5217",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/94/947/947d/947d0/947d03/947d0381-e72c-08b9-f4fe-5726a3ad5217/idqvn2dE0Jk.mp4.frame.7.49.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/947d0381-e72c-08b9-f4fe-5726a3ad5217-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 36543
+    },
+    {
+      "creativeId": "2cc00ece-e196-49c1-9748-57708017b43b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2c/2cc/2cc0/2cc00/2cc00e/2cc00ece-e196-49c1-9748-57708017b43b/93a47c54-6274-479d-a52c-c59e79049a04.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2cc00ece-e196-49c1-9748-57708017b43b-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5742271
+    },
+    {
+      "creativeId": "2cc00ece-e196-49c1-9748-57708017b43b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2c/2cc/2cc0/2cc00/2cc00e/2cc00ece-e196-49c1-9748-57708017b43b/93a47c54-6274-479d-a52c-c59e79049a04.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2cc00ece-e196-49c1-9748-57708017b43b-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 5925
+    },
+    {
+      "creativeId": "2cc00ece-e196-49c1-9748-57708017b43b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2c/2cc/2cc0/2cc00/2cc00e/2cc00ece-e196-49c1-9748-57708017b43b/de883289-9876-462f-a280-09a94d802450.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/2cc00ece-e196-49c1-9748-57708017b43b-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 14539
+    },
+    {
+      "creativeId": "5e44421d-2349-48cb-8e96-9ddcbca14961",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8d/8d4/8d48/8d487/8d4879/8d487950-4de3-44d7-93af-eae44f5a50c1/4c539cda-9be0-4c2b-8dc2-745f1fc67a02.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/5e44421d-2349-48cb-8e96-9ddcbca14961-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3869774
+    },
+    {
+      "creativeId": "5e44421d-2349-48cb-8e96-9ddcbca14961",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8d/8d4/8d48/8d487/8d4879/8d487950-4de3-44d7-93af-eae44f5a50c1/4c539cda-9be0-4c2b-8dc2-745f1fc67a02.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/5e44421d-2349-48cb-8e96-9ddcbca14961-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 39338
+    },
+    {
+      "creativeId": "5e44421d-2349-48cb-8e96-9ddcbca14961",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8d/8d4/8d48/8d487/8d4879/8d487950-4de3-44d7-93af-eae44f5a50c1/8b64916a-381c-4277-b1c4-e735bdc21965.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/5e44421d-2349-48cb-8e96-9ddcbca14961-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40685
+    },
+    {
+      "creativeId": "53a7d2db-612e-4134-a229-0cbb193b1ae1",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/53/53a/53a7/53a7d/53a7d2/53a7d2db-612e-4134-a229-0cbb193b1ae1/b023468b-c009-48ed-8f08-90f1ee3098b8.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/53a7d2db-612e-4134-a229-0cbb193b1ae1-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5481943
+    },
+    {
+      "creativeId": "53a7d2db-612e-4134-a229-0cbb193b1ae1",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/53/53a/53a7/53a7d/53a7d2/53a7d2db-612e-4134-a229-0cbb193b1ae1/b023468b-c009-48ed-8f08-90f1ee3098b8.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/53a7d2db-612e-4134-a229-0cbb193b1ae1-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 51150
+    },
+    {
+      "creativeId": "53a7d2db-612e-4134-a229-0cbb193b1ae1",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/53/53a/53a7/53a7d/53a7d2/53a7d2db-612e-4134-a229-0cbb193b1ae1/8d00e112-6818-4d83-a421-6f40c5bf36b9.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media/53a7d2db-612e-4134-a229-0cbb193b1ae1-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 40449
+    }
+  ],
+  "artifacts": {
+    "directory": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128",
+    "mediaDirectory": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/media",
+    "manifestPath": "/Users/maiducgiang/Documents/New project 2/data/iphone-570060128/manifest.json"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "creative": {
+    "id": "e4e71c33-1f32-09b4-ef06-9c3092a8ea68",
+    "store": 2,
+    "storeApplicationId": "1405735469",
+    "targetUrl": "https://apps.apple.com/app/id1405735469",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNaJhiiWRmVpDmlxBy7u8qxngToQ2nYcG5fuYIeATLUbG37cRU_xQVvnTerfE1NC3M0cfxIQxCfYADER2S75V_V4dbg8XAOK1yTLscxnbj9bA.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/e/e4/e4e/e4e7/e4e71/e4e71c/e4e71c33-1f32-09b4-ef06-9c3092a8ea68/AQNaJhiiWRmVpDmlxBy7u8qxngToQ2nYcG5fuYIeATLUbG37cRU_xQVvnTerfE1NC3M0cfxIQxCfYADER2S75V_V4dbg8XAOK1yTLscxnbj9bA.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 33.733333
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-04-08",
+    "score": 38435,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      906085215763701,
+      3075815332627676,
+      914451648062444,
+      1515463853628594,
+      1584473785997820
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-04-08",
+      "score": 339
+    },
+    {
+      "date": "2026-04-09",
+      "score": 195
+    },
+    {
+      "date": "2026-04-10",
+      "score": 166
+    },
+    {
+      "date": "2026-04-11",
+      "score": 225
+    },
+    {
+      "date": "2026-04-12",
+      "score": 294
+    },
+    {
+      "date": "2026-04-13",
+      "score": 482
+    },
+    {
+      "date": "2026-04-14",
+      "score": 730
+    },
+    {
+      "date": "2026-04-15",
+      "score": 2843
+    },
+    {
+      "date": "2026-04-16",
+      "score": 2265
+    },
+    {
+      "date": "2026-04-17",
+      "score": 2509
+    },
+    {
+      "date": "2026-04-18",
+      "score": 2553
+    },
+    {
+      "date": "2026-04-19",
+      "score": 2389
+    },
+    {
+      "date": "2026-04-20",
+      "score": 2217
+    },
+    {
+      "date": "2026-04-21",
+      "score": 1787
+    },
+    {
+      "date": "2026-04-22",
+      "score": 897
+    },
+    {
+      "date": "2026-04-23",
+      "score": 814
+    },
+    {
+      "date": "2026-04-24",
+      "score": 730
+    },
+    {
+      "date": "2026-04-25",
+      "score": 909
+    },
+    {
+      "date": "2026-04-26",
+      "score": 817
+    },
+    {
+      "date": "2026-04-27",
+      "score": 654
+    },
+    {
+      "date": "2026-04-28",
+      "score": 608
+    },
+    {
+      "date": "2026-04-29",
+      "score": 1196
+    },
+    {
+      "date": "2026-04-30",
+      "score": 425
+    },
+    {
+      "date": "2026-05-01",
+      "score": 1828
+    },
+    {
+      "date": "2026-05-02",
+      "score": 2290
+    },
+    {
+      "date": "2026-05-03",
+      "score": 1148
+    },
+    {
+      "date": "2026-05-04",
+      "score": 1422
+    },
+    {
+      "date": "2026-05-05",
+      "score": 1046
+    },
+    {
+      "date": "2026-05-06",
+      "score": 1099
+    },
+    {
+      "date": "2026-05-07",
+      "score": 1429
+    },
+    {
+      "date": "2026-05-08",
+      "score": 967
+    },
+    {
+      "date": "2026-05-09",
+      "score": 1151
+    },
+    {
+      "date": "2026-05-10",
+      "score": 11
+    }
+  ],
+  "apps": [
+    {
+      "store": 2,
+      "storeApplicationId": "284882215",
+      "score": 38435
+    }
+  ],
+  "countries": [
+    {
+      "country": "ID",
+      "score": 168
+    },
+    {
+      "country": "GB",
+      "score": 30477
+    },
+    {
+      "country": "IN",
+      "score": 266
+    },
+    {
+      "country": "CA",
+      "score": 2760
+    },
+    {
+      "country": "IT",
+      "score": 221
+    },
+    {
+      "country": "NL",
+      "score": 230
+    },
+    {
+      "country": "ES",
+      "score": 283
+    },
+    {
+      "country": "MX",
+      "score": 72
+    },
+    {
+      "country": "PT",
+      "score": 260
+    },
+    {
+      "country": "CH",
+      "score": 240
+    },
+    {
+      "country": "FR",
+      "score": 229
+    },
+    {
+      "country": "BR",
+      "score": 108
+    },
+    {
+      "country": "AU",
+      "score": 136
+    },
+    {
+      "country": "PL",
+      "score": 152
+    },
+    {
+      "country": "DE",
+      "score": 365
+    },
+    {
+      "country": "FI",
+      "score": 86
+    },
+    {
+      "country": "US",
+      "score": 2327
+    },
+    {
+      "country": "PK",
+      "score": 55
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 38435
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 38435
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "ios",
+      "score": 38435
+    }
+  ],
+  "childCount": 1
+}

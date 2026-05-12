@@ -1,0 +1,1236 @@
+{
+  "creative": {
+    "id": "2f9664de-0a87-4ebb-bf99-1003751cefa5",
+    "store": 1,
+    "storeApplicationId": "com.duolingo",
+    "targetUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/yt/3/37/37c/37cS/37cSk/37cSkd/37cSkdnq9Lo.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/d/d4/d4a/d4ad/d4ad4/d4ad4f/d4ad4f7b-5a9b-0aef-fda8-e9f79e4d847a/37cSkdnq9Lo.mp4.frame.6.25.jpg",
+    "videoInfo": {
+      "duration": 25
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2025-10-08",
+    "score": 4474714,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      1203445014921779,
+      1476269883853125,
+      1517712625970109,
+      1505553690956441,
+      900482309005282,
+      1234848641642129
+    ]
+  },
+  "history": [
+    {
+      "date": "2025-10-08",
+      "score": 1
+    },
+    {
+      "date": "2025-10-09",
+      "score": 2
+    },
+    {
+      "date": "2025-10-10",
+      "score": 3
+    },
+    {
+      "date": "2025-10-11",
+      "score": 3
+    },
+    {
+      "date": "2025-10-12",
+      "score": 2
+    },
+    {
+      "date": "2025-10-13",
+      "score": 74
+    },
+    {
+      "date": "2025-10-14",
+      "score": 417
+    },
+    {
+      "date": "2025-10-15",
+      "score": 623
+    },
+    {
+      "date": "2025-10-16",
+      "score": 479
+    },
+    {
+      "date": "2025-10-17",
+      "score": 501
+    },
+    {
+      "date": "2025-10-18",
+      "score": 402
+    },
+    {
+      "date": "2025-10-19",
+      "score": 342
+    },
+    {
+      "date": "2025-10-20",
+      "score": 761
+    },
+    {
+      "date": "2025-10-21",
+      "score": 1091
+    },
+    {
+      "date": "2025-10-22",
+      "score": 841
+    },
+    {
+      "date": "2025-10-23",
+      "score": 716
+    },
+    {
+      "date": "2025-10-24",
+      "score": 455
+    },
+    {
+      "date": "2025-10-25",
+      "score": 335
+    },
+    {
+      "date": "2025-10-26",
+      "score": 237
+    },
+    {
+      "date": "2025-10-27",
+      "score": 191
+    },
+    {
+      "date": "2025-10-28",
+      "score": 128
+    },
+    {
+      "date": "2025-10-29",
+      "score": 75
+    },
+    {
+      "date": "2025-10-30",
+      "score": 106
+    },
+    {
+      "date": "2025-10-31",
+      "score": 76
+    },
+    {
+      "date": "2025-11-01",
+      "score": 43
+    },
+    {
+      "date": "2025-11-02",
+      "score": 10
+    },
+    {
+      "date": "2026-01-23",
+      "score": 4
+    },
+    {
+      "date": "2026-01-24",
+      "score": 4
+    },
+    {
+      "date": "2026-01-25",
+      "score": 16
+    },
+    {
+      "date": "2026-01-26",
+      "score": 34
+    },
+    {
+      "date": "2026-01-27",
+      "score": 56
+    },
+    {
+      "date": "2026-01-28",
+      "score": 194
+    },
+    {
+      "date": "2026-01-29",
+      "score": 276
+    },
+    {
+      "date": "2026-01-30",
+      "score": 1572
+    },
+    {
+      "date": "2026-01-31",
+      "score": 1592
+    },
+    {
+      "date": "2026-02-01",
+      "score": 1121
+    },
+    {
+      "date": "2026-02-02",
+      "score": 588
+    },
+    {
+      "date": "2026-02-03",
+      "score": 491
+    },
+    {
+      "date": "2026-02-04",
+      "score": 517
+    },
+    {
+      "date": "2026-02-05",
+      "score": 560
+    },
+    {
+      "date": "2026-02-06",
+      "score": 570
+    },
+    {
+      "date": "2026-02-07",
+      "score": 552
+    },
+    {
+      "date": "2026-02-08",
+      "score": 613
+    },
+    {
+      "date": "2026-02-09",
+      "score": 747
+    },
+    {
+      "date": "2026-02-10",
+      "score": 214
+    },
+    {
+      "date": "2026-02-11",
+      "score": 144
+    },
+    {
+      "date": "2026-02-12",
+      "score": 107
+    },
+    {
+      "date": "2026-02-13",
+      "score": 101
+    },
+    {
+      "date": "2026-02-14",
+      "score": 155
+    },
+    {
+      "date": "2026-02-15",
+      "score": 165
+    },
+    {
+      "date": "2026-02-16",
+      "score": 183
+    },
+    {
+      "date": "2026-02-17",
+      "score": 184
+    },
+    {
+      "date": "2026-02-18",
+      "score": 173
+    },
+    {
+      "date": "2026-02-19",
+      "score": 223
+    },
+    {
+      "date": "2026-02-20",
+      "score": 222
+    },
+    {
+      "date": "2026-02-21",
+      "score": 223
+    },
+    {
+      "date": "2026-02-22",
+      "score": 196
+    },
+    {
+      "date": "2026-02-23",
+      "score": 175
+    },
+    {
+      "date": "2026-02-24",
+      "score": 151
+    },
+    {
+      "date": "2026-02-25",
+      "score": 114
+    },
+    {
+      "date": "2026-02-26",
+      "score": 148
+    },
+    {
+      "date": "2026-02-27",
+      "score": 145
+    },
+    {
+      "date": "2026-02-28",
+      "score": 118
+    },
+    {
+      "date": "2026-03-01",
+      "score": 221480
+    },
+    {
+      "date": "2026-03-02",
+      "score": 395169
+    },
+    {
+      "date": "2026-03-03",
+      "score": 428586
+    },
+    {
+      "date": "2026-03-04",
+      "score": 324272
+    },
+    {
+      "date": "2026-03-05",
+      "score": 121822
+    },
+    {
+      "date": "2026-03-06",
+      "score": 134884
+    },
+    {
+      "date": "2026-03-07",
+      "score": 137595
+    },
+    {
+      "date": "2026-03-08",
+      "score": 124621
+    },
+    {
+      "date": "2026-03-09",
+      "score": 114101
+    },
+    {
+      "date": "2026-03-10",
+      "score": 84015
+    },
+    {
+      "date": "2026-03-11",
+      "score": 65450
+    },
+    {
+      "date": "2026-03-12",
+      "score": 40030
+    },
+    {
+      "date": "2026-03-13",
+      "score": 29622
+    },
+    {
+      "date": "2026-03-14",
+      "score": 24246
+    },
+    {
+      "date": "2026-03-15",
+      "score": 22338
+    },
+    {
+      "date": "2026-03-16",
+      "score": 25073
+    },
+    {
+      "date": "2026-03-17",
+      "score": 25936
+    },
+    {
+      "date": "2026-03-18",
+      "score": 27316
+    },
+    {
+      "date": "2026-03-19",
+      "score": 32181
+    },
+    {
+      "date": "2026-03-20",
+      "score": 37548
+    },
+    {
+      "date": "2026-03-21",
+      "score": 47649
+    },
+    {
+      "date": "2026-03-22",
+      "score": 52148
+    },
+    {
+      "date": "2026-03-23",
+      "score": 43987
+    },
+    {
+      "date": "2026-03-24",
+      "score": 28434
+    },
+    {
+      "date": "2026-03-25",
+      "score": 15698
+    },
+    {
+      "date": "2026-03-26",
+      "score": 31569
+    },
+    {
+      "date": "2026-03-27",
+      "score": 51171
+    },
+    {
+      "date": "2026-03-28",
+      "score": 79633
+    },
+    {
+      "date": "2026-03-29",
+      "score": 87209
+    },
+    {
+      "date": "2026-03-30",
+      "score": 90652
+    },
+    {
+      "date": "2026-03-31",
+      "score": 84487
+    },
+    {
+      "date": "2026-04-01",
+      "score": 80905
+    },
+    {
+      "date": "2026-04-02",
+      "score": 90595
+    },
+    {
+      "date": "2026-04-03",
+      "score": 109707
+    },
+    {
+      "date": "2026-04-04",
+      "score": 125861
+    },
+    {
+      "date": "2026-04-05",
+      "score": 131483
+    },
+    {
+      "date": "2026-04-06",
+      "score": 117555
+    },
+    {
+      "date": "2026-04-07",
+      "score": 102617
+    },
+    {
+      "date": "2026-04-08",
+      "score": 75286
+    },
+    {
+      "date": "2026-04-09",
+      "score": 41349
+    },
+    {
+      "date": "2026-04-10",
+      "score": 16316
+    },
+    {
+      "date": "2026-04-11",
+      "score": 2959
+    },
+    {
+      "date": "2026-04-12",
+      "score": 3410
+    },
+    {
+      "date": "2026-04-13",
+      "score": 4680
+    },
+    {
+      "date": "2026-04-14",
+      "score": 5660
+    },
+    {
+      "date": "2026-04-15",
+      "score": 5490
+    },
+    {
+      "date": "2026-04-16",
+      "score": 4620
+    },
+    {
+      "date": "2026-04-17",
+      "score": 5022
+    },
+    {
+      "date": "2026-04-18",
+      "score": 4439
+    },
+    {
+      "date": "2026-04-19",
+      "score": 3865
+    },
+    {
+      "date": "2026-04-20",
+      "score": 2913
+    },
+    {
+      "date": "2026-04-21",
+      "score": 2113
+    },
+    {
+      "date": "2026-04-22",
+      "score": 1987
+    },
+    {
+      "date": "2026-04-23",
+      "score": 3091
+    },
+    {
+      "date": "2026-04-24",
+      "score": 4625
+    },
+    {
+      "date": "2026-04-25",
+      "score": 7021
+    },
+    {
+      "date": "2026-04-26",
+      "score": 9167
+    },
+    {
+      "date": "2026-04-27",
+      "score": 11634
+    },
+    {
+      "date": "2026-04-28",
+      "score": 14397
+    },
+    {
+      "date": "2026-04-29",
+      "score": 21987
+    },
+    {
+      "date": "2026-04-30",
+      "score": 35455
+    },
+    {
+      "date": "2026-05-01",
+      "score": 49560
+    },
+    {
+      "date": "2026-05-02",
+      "score": 61693
+    },
+    {
+      "date": "2026-05-03",
+      "score": 60592
+    },
+    {
+      "date": "2026-05-04",
+      "score": 56112
+    },
+    {
+      "date": "2026-05-05",
+      "score": 44672
+    },
+    {
+      "date": "2026-05-06",
+      "score": 32551
+    },
+    {
+      "date": "2026-05-07",
+      "score": 21400
+    },
+    {
+      "date": "2026-05-08",
+      "score": 15772
+    },
+    {
+      "date": "2026-05-09",
+      "score": 17616
+    },
+    {
+      "date": "2026-05-10",
+      "score": 19053
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "com.google.android.youtube",
+      "score": 4062588
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.learnlangs.learnenglishforbeginnersus",
+      "score": 20269
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "jp.konami.pesam",
+      "score": 15632
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.crazylabs.monster.high",
+      "score": 13022
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.langkids.italianforkids",
+      "score": 9502
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.matteljv.uno",
+      "score": 8758
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "site.quizovo.quizovo",
+      "score": 8399
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.lemon.lvoverseas",
+      "score": 7878
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tutotoons.app.fluvsies.free",
+      "score": 7121
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.Neurononfire.SupremeDuelist",
+      "score": 5562
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.dramaton.slimepet",
+      "score": 5157
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.jurassic.world3.dinosaurs.for.kids",
+      "score": 4719
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.greengold.ShootLayeks",
+      "score": 4587
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "free.vpn.unblock.proxy.vpn.master.pro",
+      "score": 4195
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.facebook.katana",
+      "score": 4002
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.kigle.cocobi.colortoycraft",
+      "score": 3839
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.ffgames.racingincar2",
+      "score": 3216
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.skgames.trafficrider",
+      "score": 3174
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.works.tt.fightingox.ww",
+      "score": 3071
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.zeroum.luccastoon",
+      "score": 2892
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.olzhas.carparking.multyplayer",
+      "score": 2672
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.goodsofttech.kidscoloring",
+      "score": 2574
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.pepiplay.pepihome",
+      "score": 2558
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tutotoons.app.sweetbabygirlcleanup5.free",
+      "score": 2514
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.world",
+      "score": 2238
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.kitkagames.fallbuddies",
+      "score": 1974
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.wobblemonkey.speedygram",
+      "score": 1951
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.avocards",
+      "score": 1617
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.refuelgames.rally",
+      "score": 1575
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.marketII",
+      "score": 1542
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.rud.twelvelocksvn",
+      "score": 1500
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.ibuzz.apk.puzzle4kidsForest",
+      "score": 1486
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.creations.runnergame",
+      "score": 1477
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.vertexfox.furgals",
+      "score": 1351
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.rud.twelvelocks2",
+      "score": 1350
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.eruditoplus.acad.funnyfood",
+      "score": 1345
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.pepiplay.pepiride",
+      "score": 1339
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.unicostudio.braintest",
+      "score": 1286
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.marketIII",
+      "score": 1276
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.pepiplay.pepihospital2",
+      "score": 1207
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.abi.cook.chill",
+      "score": 1183
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.village",
+      "score": 1172
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.pawziiworld.game",
+      "score": 1096
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.kigle.cocobi.lifeworld",
+      "score": 1077
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.ambulance",
+      "score": 1071
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.colorweddinggames.apps.bobocastle",
+      "score": 1067
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.yashlan.pianika_lite",
+      "score": 1052
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.PepiPlay.PepiShopping",
+      "score": 1051
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.PepiPlay.PepiHospital",
+      "score": 1018
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.oakever.tiletrip",
+      "score": 1015
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.SixtyFiveProductions.ShootTheBox",
+      "score": 991
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.frojo.moy7",
+      "score": 985
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "co.tinybit.dino.world.forkids",
+      "score": 969
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sologames.GrowYourDino",
+      "score": 953
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.FDGEntertainment.redball4.gp",
+      "score": 945
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.genius.unicorn.girls.games.Preschool.Kids.Auto.Car.Wash.Workshop",
+      "score": 935
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.nixgames.cognitive.training.memory",
+      "score": 926
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.cat",
+      "score": 925
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.baklabs.taxi.two",
+      "score": 920
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.syubestgames.teachersimulator",
+      "score": 916
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.isharing.isharing",
+      "score": 903
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "cz.gdmt.AnnelidsDemo",
+      "score": 900
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.eruditoplus.funny.food5.kids.toddlers.learning.games",
+      "score": 892
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.talking.pony.dash",
+      "score": 885
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.papoworld.apps.magicworld",
+      "score": 884
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.icecream",
+      "score": 872
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.dressup.avatar.vlinder.doll.gacha",
+      "score": 868
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.langkids.spanishforkids",
+      "score": 867
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.care",
+      "score": 862
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.binibambini.MiniLite",
+      "score": 831
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.dingogames.tastyplanet4",
+      "score": 828
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.dogbytegames.blockyrush",
+      "score": 809
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.appsbergman.boiaouafunda",
+      "score": 793
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.miaworld.life.avatar.doll.dressup.design.makeover",
+      "score": 782
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.boboworld.apps.mermaidworld",
+      "score": 765
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.letterboxd.letterboxd",
+      "score": 764
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.trizoid.animalquiz",
+      "score": 744
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.frecre.englishstory",
+      "score": 734
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.football.soccer.league",
+      "score": 728
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.tutotoons.app.kikififipetbeautysalon.free",
+      "score": 726
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.lordix.masterforminecraft",
+      "score": 726
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.fgol.HungrySharkEvolution",
+      "score": 716
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.market",
+      "score": 716
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "slide.widgetFrenzy",
+      "score": 710
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.fitnessapps.yogakidsworkouts",
+      "score": 706
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.BanhmiStudio.ItalianBrainrotIQMystery",
+      "score": 699
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "ai.fantasy.art.generator",
+      "score": 696
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "vpn.fast.unlimited.free",
+      "score": 693
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "biz.arrowstar.funnyfood2",
+      "score": 673
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.food",
+      "score": 666
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.ProcessGames.i8DriftSimulator2",
+      "score": 662
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.rud.twelvelocks",
+      "score": 662
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.epiphany.lunadiary",
+      "score": 656
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "biz.arrowstar.funnyfood3",
+      "score": 628
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "kr.co.smartstudy.babysharkup.googlemarket",
+      "score": 622
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.pepiplay.bath2",
+      "score": 617
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.vblast.flipaclip",
+      "score": 616
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "by.green.tuber",
+      "score": 614
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.sinyee.babybus.garden",
+      "score": 606
+    },
+    {
+      "store": 1,
+      "storeApplicationId": "com.beansprites.princesscakemakerFREE",
+      "score": 606
+    }
+  ],
+  "countries": [
+    {
+      "country": "IN",
+      "score": 23892
+    },
+    {
+      "country": "FR",
+      "score": 498151
+    },
+    {
+      "country": "NL",
+      "score": 112643
+    },
+    {
+      "country": "JP",
+      "score": 253800
+    },
+    {
+      "country": "AE",
+      "score": 104
+    },
+    {
+      "country": "ID",
+      "score": 5638
+    },
+    {
+      "country": "PK",
+      "score": 3193
+    },
+    {
+      "country": "SA",
+      "score": 216
+    },
+    {
+      "country": "PT",
+      "score": 109910
+    },
+    {
+      "country": "CA",
+      "score": 33297
+    },
+    {
+      "country": "ES",
+      "score": 900872
+    },
+    {
+      "country": "TR",
+      "score": 11355
+    },
+    {
+      "country": "IL",
+      "score": 40497
+    },
+    {
+      "country": "DE",
+      "score": 53601
+    },
+    {
+      "country": "AU",
+      "score": 7163
+    },
+    {
+      "country": "CH",
+      "score": 23658
+    },
+    {
+      "country": "MX",
+      "score": 39004
+    },
+    {
+      "country": "PL",
+      "score": 1517009
+    },
+    {
+      "country": "IT",
+      "score": 436586
+    },
+    {
+      "country": "TW",
+      "score": 21
+    },
+    {
+      "country": "US",
+      "score": 12979
+    },
+    {
+      "country": "FI",
+      "score": 23778
+    },
+    {
+      "country": "KR",
+      "score": 7101
+    },
+    {
+      "country": "KZ",
+      "score": 12854
+    },
+    {
+      "country": "BR",
+      "score": 40295
+    },
+    {
+      "country": "UA",
+      "score": 296533
+    },
+    {
+      "country": "HK",
+      "score": 105
+    },
+    {
+      "country": "CL",
+      "score": 2647
+    },
+    {
+      "country": "GB",
+      "score": 7652
+    },
+    {
+      "country": "SG",
+      "score": 160
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "youtube",
+      "score": 4062588
+    },
+    {
+      "adNetwork": "facebook",
+      "score": 4002
+    },
+    {
+      "adNetwork": "admob",
+      "score": 385667
+    },
+    {
+      "adNetwork": "applovin",
+      "score": 22457
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Youtube",
+      "score": 4062588
+    },
+    {
+      "adSource": "Facebook",
+      "score": 4002
+    },
+    {
+      "adSource": "Admob",
+      "score": 385667
+    },
+    {
+      "adSource": "Applovin",
+      "score": 22457
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 4474714
+    }
+  ],
+  "childCount": 33
+}

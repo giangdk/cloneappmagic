@@ -1,0 +1,133 @@
+{
+  "creative": {
+    "id": "69e8d86f-effc-036c-f44f-b6fb790a77ec",
+    "store": 1,
+    "storeApplicationId": "app.getfluently.app",
+    "targetUrl": "https://play.google.com/store/apps/details?id=app.getfluently.app",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPz8veKDAiN9G0hy26oPlJ2M-ZL5pqFJNUqDDEqUYYKXrZqug6V0M-eegWrCTT64wunV76mS2_34PBsE3AduXj-a3hNBvW_gNxIIBs1qkHIFA.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/6/69/69e/69e8/69e8d/69e8d8/69e8d86f-effc-036c-f44f-b6fb790a77ec/AQPz8veKDAiN9G0hy26oPlJ2M-ZL5pqFJNUqDDEqUYYKXrZqug6V0M-eegWrCTT64wunV76mS2_34PBsE3AduXj-a3hNBvW_gNxIIBs1qkHIFA.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 47
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-03-31",
+    "score": 6163,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      1268005154752640,
+      1450323550125066
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-03-31",
+      "score": 325
+    },
+    {
+      "date": "2026-04-01",
+      "score": 475
+    },
+    {
+      "date": "2026-04-02",
+      "score": 328
+    },
+    {
+      "date": "2026-04-03",
+      "score": 541
+    },
+    {
+      "date": "2026-04-04",
+      "score": 487
+    },
+    {
+      "date": "2026-04-05",
+      "score": 1168
+    },
+    {
+      "date": "2026-04-06",
+      "score": 723
+    },
+    {
+      "date": "2026-04-07",
+      "score": 752
+    },
+    {
+      "date": "2026-04-08",
+      "score": 1364
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "com.facebook.katana",
+      "score": 6163
+    }
+  ],
+  "countries": [
+    {
+      "country": "FI",
+      "score": 44
+    },
+    {
+      "country": "GB",
+      "score": 4422
+    },
+    {
+      "country": "NL",
+      "score": 57
+    },
+    {
+      "country": "IT",
+      "score": 385
+    },
+    {
+      "country": "US",
+      "score": 20
+    },
+    {
+      "country": "FR",
+      "score": 342
+    },
+    {
+      "country": "ES",
+      "score": 169
+    },
+    {
+      "country": "PL",
+      "score": 521
+    },
+    {
+      "country": "DE",
+      "score": 91
+    },
+    {
+      "country": "PT",
+      "score": 112
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 6163
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 6163
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 6163
+    }
+  ],
+  "childCount": 1
+}

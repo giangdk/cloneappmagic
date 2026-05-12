@@ -1,0 +1,1030 @@
+{
+  "creative": {
+    "id": "7cf30aed-949e-41c8-b15b-af775cdd9a0a",
+    "store": 2,
+    "storeApplicationId": "6478287397",
+    "targetUrl": "https://apps.apple.com/app/id6478287397",
+    "type": "html",
+    "videoUrl": "",
+    "videoScreenshot": "",
+    "endImageUrl": "",
+    "htmlUrl": "https://mraid-proxy.dmint.dev/d/dc/dc2/dc20/dc206/dc206a/dc206aa8-be64-42c9-9f87-c98d4ec0d48f/index.html",
+    "htmlScreenshot": "https://adint-assets.appmagic.rocks/d/dc/dc2/dc20/dc206/dc206a/dc206aa8-be64-42c9-9f87-c98d4ec0d48f/05a99cb8-8f8d-44a7-a36f-42ca34468b0b.jpg",
+    "isPlayable": true,
+    "createdDate": "2025-08-18",
+    "score": 87115,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": null
+  },
+  "history": [
+    {
+      "date": "2025-08-18",
+      "score": 18
+    },
+    {
+      "date": "2025-08-19",
+      "score": 15
+    },
+    {
+      "date": "2025-08-20",
+      "score": 9
+    },
+    {
+      "date": "2025-08-21",
+      "score": 2
+    },
+    {
+      "date": "2025-09-02",
+      "score": 108
+    },
+    {
+      "date": "2025-09-03",
+      "score": 92
+    },
+    {
+      "date": "2025-09-04",
+      "score": 54
+    },
+    {
+      "date": "2025-09-05",
+      "score": 11
+    },
+    {
+      "date": "2026-01-26",
+      "score": 3
+    },
+    {
+      "date": "2026-01-27",
+      "score": 73
+    },
+    {
+      "date": "2026-01-28",
+      "score": 352
+    },
+    {
+      "date": "2026-01-29",
+      "score": 338
+    },
+    {
+      "date": "2026-01-30",
+      "score": 689
+    },
+    {
+      "date": "2026-01-31",
+      "score": 648
+    },
+    {
+      "date": "2026-02-01",
+      "score": 664
+    },
+    {
+      "date": "2026-02-02",
+      "score": 468
+    },
+    {
+      "date": "2026-02-03",
+      "score": 486
+    },
+    {
+      "date": "2026-02-04",
+      "score": 476
+    },
+    {
+      "date": "2026-02-05",
+      "score": 424
+    },
+    {
+      "date": "2026-02-06",
+      "score": 303
+    },
+    {
+      "date": "2026-02-07",
+      "score": 230
+    },
+    {
+      "date": "2026-02-08",
+      "score": 284
+    },
+    {
+      "date": "2026-02-09",
+      "score": 235
+    },
+    {
+      "date": "2026-02-10",
+      "score": 250
+    },
+    {
+      "date": "2026-02-11",
+      "score": 1720
+    },
+    {
+      "date": "2026-02-12",
+      "score": 3421
+    },
+    {
+      "date": "2026-02-13",
+      "score": 2824
+    },
+    {
+      "date": "2026-02-14",
+      "score": 1657
+    },
+    {
+      "date": "2026-02-15",
+      "score": 1174
+    },
+    {
+      "date": "2026-02-16",
+      "score": 3238
+    },
+    {
+      "date": "2026-02-17",
+      "score": 3529
+    },
+    {
+      "date": "2026-02-18",
+      "score": 5676
+    },
+    {
+      "date": "2026-02-19",
+      "score": 7821
+    },
+    {
+      "date": "2026-02-20",
+      "score": 6490
+    },
+    {
+      "date": "2026-02-21",
+      "score": 3683
+    },
+    {
+      "date": "2026-02-22",
+      "score": 2266
+    },
+    {
+      "date": "2026-02-23",
+      "score": 1901
+    },
+    {
+      "date": "2026-02-24",
+      "score": 2350
+    },
+    {
+      "date": "2026-02-25",
+      "score": 1706
+    },
+    {
+      "date": "2026-02-26",
+      "score": 1589
+    },
+    {
+      "date": "2026-02-27",
+      "score": 887
+    },
+    {
+      "date": "2026-02-28",
+      "score": 455
+    },
+    {
+      "date": "2026-03-01",
+      "score": 402
+    },
+    {
+      "date": "2026-03-02",
+      "score": 269
+    },
+    {
+      "date": "2026-03-03",
+      "score": 173
+    },
+    {
+      "date": "2026-03-04",
+      "score": 124
+    },
+    {
+      "date": "2026-03-05",
+      "score": 79
+    },
+    {
+      "date": "2026-03-06",
+      "score": 49
+    },
+    {
+      "date": "2026-03-07",
+      "score": 16
+    },
+    {
+      "date": "2026-03-08",
+      "score": 2
+    },
+    {
+      "date": "2026-03-17",
+      "score": 203
+    },
+    {
+      "date": "2026-03-18",
+      "score": 173
+    },
+    {
+      "date": "2026-03-19",
+      "score": 102
+    },
+    {
+      "date": "2026-03-20",
+      "score": 21
+    },
+    {
+      "date": "2026-03-21",
+      "score": 21
+    },
+    {
+      "date": "2026-03-22",
+      "score": 105
+    },
+    {
+      "date": "2026-03-23",
+      "score": 179
+    },
+    {
+      "date": "2026-03-24",
+      "score": 210
+    },
+    {
+      "date": "2026-03-25",
+      "score": 382
+    },
+    {
+      "date": "2026-03-26",
+      "score": 278
+    },
+    {
+      "date": "2026-03-27",
+      "score": 123
+    },
+    {
+      "date": "2026-03-28",
+      "score": 21
+    },
+    {
+      "date": "2026-04-02",
+      "score": 409
+    },
+    {
+      "date": "2026-04-03",
+      "score": 551
+    },
+    {
+      "date": "2026-04-04",
+      "score": 407
+    },
+    {
+      "date": "2026-04-05",
+      "score": 588
+    },
+    {
+      "date": "2026-04-06",
+      "score": 595
+    },
+    {
+      "date": "2026-04-07",
+      "score": 591
+    },
+    {
+      "date": "2026-04-08",
+      "score": 522
+    },
+    {
+      "date": "2026-04-09",
+      "score": 298
+    },
+    {
+      "date": "2026-04-10",
+      "score": 500
+    },
+    {
+      "date": "2026-04-11",
+      "score": 544
+    },
+    {
+      "date": "2026-04-12",
+      "score": 1058
+    },
+    {
+      "date": "2026-04-13",
+      "score": 1294
+    },
+    {
+      "date": "2026-04-14",
+      "score": 1179
+    },
+    {
+      "date": "2026-04-15",
+      "score": 1214
+    },
+    {
+      "date": "2026-04-16",
+      "score": 1346
+    },
+    {
+      "date": "2026-04-17",
+      "score": 1091
+    },
+    {
+      "date": "2026-04-18",
+      "score": 1513
+    },
+    {
+      "date": "2026-04-19",
+      "score": 1240
+    },
+    {
+      "date": "2026-04-20",
+      "score": 977
+    },
+    {
+      "date": "2026-04-21",
+      "score": 1113
+    },
+    {
+      "date": "2026-04-22",
+      "score": 1543
+    },
+    {
+      "date": "2026-04-23",
+      "score": 1336
+    },
+    {
+      "date": "2026-04-24",
+      "score": 718
+    },
+    {
+      "date": "2026-04-25",
+      "score": 531
+    },
+    {
+      "date": "2026-04-26",
+      "score": 629
+    },
+    {
+      "date": "2026-04-27",
+      "score": 648
+    },
+    {
+      "date": "2026-04-28",
+      "score": 379
+    },
+    {
+      "date": "2026-04-29",
+      "score": 138
+    },
+    {
+      "date": "2026-04-30",
+      "score": 128
+    },
+    {
+      "date": "2026-05-01",
+      "score": 154
+    },
+    {
+      "date": "2026-05-02",
+      "score": 131
+    },
+    {
+      "date": "2026-05-03",
+      "score": 71
+    },
+    {
+      "date": "2026-05-04",
+      "score": 145
+    },
+    {
+      "date": "2026-05-05",
+      "score": 362
+    },
+    {
+      "date": "2026-05-06",
+      "score": 338
+    },
+    {
+      "date": "2026-05-07",
+      "score": 364
+    },
+    {
+      "date": "2026-05-08",
+      "score": 335
+    },
+    {
+      "date": "2026-05-09",
+      "score": 308
+    },
+    {
+      "date": "2026-05-10",
+      "score": 276
+    }
+  ],
+  "apps": [
+    {
+      "store": 2,
+      "storeApplicationId": "1466197423",
+      "score": 11839
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1579356887",
+      "score": 7678
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1509453185",
+      "score": 4401
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1369521645",
+      "score": 3671
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1591188795",
+      "score": 2938
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1421091911",
+      "score": 1619
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1491074310",
+      "score": 1601
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6443709181",
+      "score": 1372
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1269540854",
+      "score": 1165
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1101848914",
+      "score": 1052
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6447497607",
+      "score": 917
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6670535436",
+      "score": 872
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6466444160",
+      "score": 849
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6748330304",
+      "score": 813
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6670758553",
+      "score": 805
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6599847974",
+      "score": 745
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6737143440",
+      "score": 724
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6612024746",
+      "score": 709
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6670787073",
+      "score": 681
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6503700976",
+      "score": 677
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6736755876",
+      "score": 653
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1540919737",
+      "score": 621
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6471411677",
+      "score": 598
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1158967485",
+      "score": 588
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1643900864",
+      "score": 576
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6448938098",
+      "score": 561
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1321463207",
+      "score": 548
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1608860892",
+      "score": 529
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6499528122",
+      "score": 528
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6590618349",
+      "score": 526
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6736605109",
+      "score": 522
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6479247184",
+      "score": 519
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1480338372",
+      "score": 514
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6742989602",
+      "score": 512
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1449842729",
+      "score": 505
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1515682612",
+      "score": 504
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "977549339",
+      "score": 503
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6449245166",
+      "score": 503
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1443249551",
+      "score": 503
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6444370981",
+      "score": 501
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6753583850",
+      "score": 500
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6447757125",
+      "score": 499
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "964220645",
+      "score": 499
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1488572081",
+      "score": 499
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1499321113",
+      "score": 499
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6480410032",
+      "score": 499
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1454183741",
+      "score": 499
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1524699590",
+      "score": 499
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6444696440",
+      "score": 499
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1534740597",
+      "score": 494
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1607882209",
+      "score": 480
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6738334778",
+      "score": 479
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1161747978",
+      "score": 464
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6467129396",
+      "score": 453
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6742402127",
+      "score": 451
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6741689722",
+      "score": 411
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1458335828",
+      "score": 405
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6739035759",
+      "score": 382
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1615935679",
+      "score": 374
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1229992908",
+      "score": 362
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "532137502",
+      "score": 350
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1387897651",
+      "score": 347
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6651859855",
+      "score": 333
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1616149789",
+      "score": 327
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1490384223",
+      "score": 324
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "903799541",
+      "score": 294
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1541122217",
+      "score": 292
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6456484806",
+      "score": 285
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6444808623",
+      "score": 283
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1669700746",
+      "score": 276
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6720720188",
+      "score": 272
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1456113016",
+      "score": 267
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1276546018",
+      "score": 265
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6755815889",
+      "score": 260
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6740193303",
+      "score": 258
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1530877393",
+      "score": 255
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1483222663",
+      "score": 251
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6736354145",
+      "score": 236
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1126772151",
+      "score": 231
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6480528410",
+      "score": 230
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1298920906",
+      "score": 218
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6471974327",
+      "score": 216
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6739710893",
+      "score": 216
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1529472714",
+      "score": 214
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1642293195",
+      "score": 209
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6502603211",
+      "score": 209
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "983281705",
+      "score": 205
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1642314616",
+      "score": 202
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6736979983",
+      "score": 198
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1113503715",
+      "score": 185
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6479677628",
+      "score": 182
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1191055960",
+      "score": 182
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1642698285",
+      "score": 178
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6502583412",
+      "score": 177
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "1512141303",
+      "score": 171
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6444008840",
+      "score": 171
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6450024628",
+      "score": 171
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6474010687",
+      "score": 170
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6448704688",
+      "score": 170
+    },
+    {
+      "store": 2,
+      "storeApplicationId": "6743289240",
+      "score": 169
+    }
+  ],
+  "countries": [
+    {
+      "country": "CH",
+      "score": 16
+    },
+    {
+      "country": "AU",
+      "score": 805
+    },
+    {
+      "country": "DE",
+      "score": 153
+    },
+    {
+      "country": "FR",
+      "score": 578
+    },
+    {
+      "country": "IT",
+      "score": 672
+    },
+    {
+      "country": "PK",
+      "score": 3071
+    },
+    {
+      "country": "AE",
+      "score": 2280
+    },
+    {
+      "country": "MX",
+      "score": 2992
+    },
+    {
+      "country": "GB",
+      "score": 13900
+    },
+    {
+      "country": "IL",
+      "score": 1641
+    },
+    {
+      "country": "US",
+      "score": 34809
+    },
+    {
+      "country": "TR",
+      "score": 1063
+    },
+    {
+      "country": "PL",
+      "score": 1548
+    },
+    {
+      "country": "CL",
+      "score": 5062
+    },
+    {
+      "country": "CA",
+      "score": 489
+    },
+    {
+      "country": "ES",
+      "score": 5963
+    },
+    {
+      "country": "UA",
+      "score": 9846
+    },
+    {
+      "country": "SA",
+      "score": 295
+    },
+    {
+      "country": "KR",
+      "score": 1433
+    },
+    {
+      "country": "KZ",
+      "score": 499
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "applovin",
+      "score": 87115
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Applovin",
+      "score": 87115
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "ios",
+      "score": 87115
+    }
+  ],
+  "childCount": 7
+}

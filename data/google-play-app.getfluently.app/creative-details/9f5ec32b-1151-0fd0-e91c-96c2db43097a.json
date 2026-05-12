@@ -1,0 +1,430 @@
+{
+  "creative": {
+    "id": "9f5ec32b-1151-0fd0-e91c-96c2db43097a",
+    "store": 1,
+    "storeApplicationId": "app.getfluently.app",
+    "targetUrl": "https://play.google.com/store/apps/details?id=app.getfluently.app",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQP0t9Wu_Law3bZIXiNLT3tPOogPDJcP7O_6Om9k4pPHZoaA44dtrOmIm-HA_vRP0pOFnp2oSGeU5b6Mz4nMJdhbgjOzgcSE8VzSFHW62gFEzg.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/9/9f/9f5/9f5e/9f5ec/9f5ec3/9f5ec32b-1151-0fd0-e91c-96c2db43097a/AQP0t9Wu_Law3bZIXiNLT3tPOogPDJcP7O_6Om9k4pPHZoaA44dtrOmIm-HA_vRP0pOFnp2oSGeU5b6Mz4nMJdhbgjOzgcSE8VzSFHW62gFEzg.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 48.8
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-02-25",
+    "score": 6010,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      1983661702185520,
+      1466252121746293,
+      1466792795091596,
+      27123614913947532,
+      722376590932759,
+      1937653870479131,
+      1643910756510165
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-02-25",
+      "score": 14
+    },
+    {
+      "date": "2026-02-26",
+      "score": 11
+    },
+    {
+      "date": "2026-02-27",
+      "score": 11
+    },
+    {
+      "date": "2026-02-28",
+      "score": 11
+    },
+    {
+      "date": "2026-03-01",
+      "score": 11
+    },
+    {
+      "date": "2026-03-02",
+      "score": 14
+    },
+    {
+      "date": "2026-03-03",
+      "score": 11
+    },
+    {
+      "date": "2026-03-04",
+      "score": 14
+    },
+    {
+      "date": "2026-03-05",
+      "score": 11
+    },
+    {
+      "date": "2026-03-06",
+      "score": 57
+    },
+    {
+      "date": "2026-03-07",
+      "score": 57
+    },
+    {
+      "date": "2026-03-08",
+      "score": 52
+    },
+    {
+      "date": "2026-03-09",
+      "score": 56
+    },
+    {
+      "date": "2026-03-10",
+      "score": 57
+    },
+    {
+      "date": "2026-03-11",
+      "score": 52
+    },
+    {
+      "date": "2026-03-12",
+      "score": 72
+    },
+    {
+      "date": "2026-03-13",
+      "score": 36
+    },
+    {
+      "date": "2026-03-14",
+      "score": 37
+    },
+    {
+      "date": "2026-03-15",
+      "score": 44
+    },
+    {
+      "date": "2026-03-16",
+      "score": 63
+    },
+    {
+      "date": "2026-03-17",
+      "score": 36
+    },
+    {
+      "date": "2026-03-18",
+      "score": 36
+    },
+    {
+      "date": "2026-03-19",
+      "score": 50
+    },
+    {
+      "date": "2026-03-20",
+      "score": 50
+    },
+    {
+      "date": "2026-03-21",
+      "score": 42
+    },
+    {
+      "date": "2026-03-22",
+      "score": 26
+    },
+    {
+      "date": "2026-03-23",
+      "score": 34
+    },
+    {
+      "date": "2026-03-24",
+      "score": 30
+    },
+    {
+      "date": "2026-03-25",
+      "score": 153
+    },
+    {
+      "date": "2026-03-26",
+      "score": 81
+    },
+    {
+      "date": "2026-03-27",
+      "score": 29
+    },
+    {
+      "date": "2026-03-28",
+      "score": 85
+    },
+    {
+      "date": "2026-03-29",
+      "score": 67
+    },
+    {
+      "date": "2026-03-30",
+      "score": 32
+    },
+    {
+      "date": "2026-03-31",
+      "score": 87
+    },
+    {
+      "date": "2026-04-01",
+      "score": 101
+    },
+    {
+      "date": "2026-04-02",
+      "score": 72
+    },
+    {
+      "date": "2026-04-03",
+      "score": 84
+    },
+    {
+      "date": "2026-04-04",
+      "score": 67
+    },
+    {
+      "date": "2026-04-05",
+      "score": 111
+    },
+    {
+      "date": "2026-04-06",
+      "score": 105
+    },
+    {
+      "date": "2026-04-07",
+      "score": 90
+    },
+    {
+      "date": "2026-04-08",
+      "score": 55
+    },
+    {
+      "date": "2026-04-09",
+      "score": 79
+    },
+    {
+      "date": "2026-04-10",
+      "score": 87
+    },
+    {
+      "date": "2026-04-11",
+      "score": 73
+    },
+    {
+      "date": "2026-04-12",
+      "score": 192
+    },
+    {
+      "date": "2026-04-13",
+      "score": 172
+    },
+    {
+      "date": "2026-04-14",
+      "score": 64
+    },
+    {
+      "date": "2026-04-15",
+      "score": 89
+    },
+    {
+      "date": "2026-04-16",
+      "score": 148
+    },
+    {
+      "date": "2026-04-17",
+      "score": 57
+    },
+    {
+      "date": "2026-04-18",
+      "score": 55
+    },
+    {
+      "date": "2026-04-19",
+      "score": 84
+    },
+    {
+      "date": "2026-04-20",
+      "score": 31
+    },
+    {
+      "date": "2026-04-21",
+      "score": 37
+    },
+    {
+      "date": "2026-04-22",
+      "score": 24
+    },
+    {
+      "date": "2026-04-23",
+      "score": 22
+    },
+    {
+      "date": "2026-04-24",
+      "score": 15
+    },
+    {
+      "date": "2026-04-25",
+      "score": 24
+    },
+    {
+      "date": "2026-04-26",
+      "score": 15
+    },
+    {
+      "date": "2026-04-27",
+      "score": 134
+    },
+    {
+      "date": "2026-04-28",
+      "score": 108
+    },
+    {
+      "date": "2026-04-29",
+      "score": 678
+    },
+    {
+      "date": "2026-04-30",
+      "score": 172
+    },
+    {
+      "date": "2026-05-01",
+      "score": 147
+    },
+    {
+      "date": "2026-05-02",
+      "score": 13
+    },
+    {
+      "date": "2026-05-03",
+      "score": 209
+    },
+    {
+      "date": "2026-05-04",
+      "score": 1
+    },
+    {
+      "date": "2026-05-05",
+      "score": 1
+    },
+    {
+      "date": "2026-05-06",
+      "score": 548
+    },
+    {
+      "date": "2026-05-07",
+      "score": 37
+    },
+    {
+      "date": "2026-05-08",
+      "score": 460
+    },
+    {
+      "date": "2026-05-09",
+      "score": 20
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "com.facebook.katana",
+      "score": 6010
+    }
+  ],
+  "countries": [
+    {
+      "country": "FI",
+      "score": 118
+    },
+    {
+      "country": "DE",
+      "score": 172
+    },
+    {
+      "country": "ES",
+      "score": 207
+    },
+    {
+      "country": "CA",
+      "score": 100
+    },
+    {
+      "country": "IL",
+      "score": 162
+    },
+    {
+      "country": "GB",
+      "score": 2694
+    },
+    {
+      "country": "IT",
+      "score": 302
+    },
+    {
+      "country": "SA",
+      "score": 63
+    },
+    {
+      "country": "FR",
+      "score": 251
+    },
+    {
+      "country": "PL",
+      "score": 246
+    },
+    {
+      "country": "NL",
+      "score": 126
+    },
+    {
+      "country": "US",
+      "score": 1181
+    },
+    {
+      "country": "KR",
+      "score": 80
+    },
+    {
+      "country": "JP",
+      "score": 23
+    },
+    {
+      "country": "AE",
+      "score": 111
+    },
+    {
+      "country": "SG",
+      "score": 18
+    },
+    {
+      "country": "PT",
+      "score": 147
+    },
+    {
+      "country": "BR",
+      "score": 9
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 6010
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 6010
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 6010
+    }
+  ],
+  "childCount": 3
+}

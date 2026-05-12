@@ -1,0 +1,1093 @@
+{
+  "sourceUrl": "https://appmagic.rocks/google-play/fluently-ai-english-tutor/app.getfluently.app/competitors",
+  "crawledAt": "2026-05-12T08:45:00.939Z",
+  "productSlug": "fluently-ai-english-tutor",
+  "store": 1,
+  "storeApplicationId": "app.getfluently.app",
+  "unitedApplicationId": 16008736,
+  "appIds": [
+    "app.getfluently.app",
+    "6683289805",
+    "1768359848"
+  ],
+  "apiResponses": [
+    {
+      "name": "01-search-by-ids",
+      "url": "https://appmagic.rocks/api/v2/united-applications/search-by-ids",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/01-search-by-ids.json"
+    },
+    {
+      "name": "02-app-info",
+      "url": "https://appmagic.rocks/api/v2/applications/app-info",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/02-app-info.json"
+    },
+    {
+      "name": "03-similarity-app-info",
+      "url": "https://appmagic.rocks/api/v2/similarity/app-info",
+      "method": "POST",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/03-similarity-app-info.json"
+    },
+    {
+      "name": "04-data-countries",
+      "url": "https://appmagic.rocks/api/v2/united-applications/data-countries?united_application_id=16008736",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/04-data-countries.json"
+    },
+    {
+      "name": "05-creative-infos",
+      "url": "https://appmagic.rocks/api/v2/dmint/tops/creativeInfos?aggregation=day&dateTo=2026-05-11&dateFrom=2026-02-10&country=WW&offset=0&scoreMetric=impression&count=50&sort=score&appIds=app.getfluently.app&appIds=6683289805&appIds=1768359848",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/05-creative-infos.json"
+    },
+    {
+      "name": "creative-447fb734-a2f5-0a39-e1c2-70b833162868",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=447fb734-a2f5-0a39-e1c2-70b833162868&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/447fb734-a2f5-0a39-e1c2-70b833162868.json"
+    },
+    {
+      "name": "creative-43474577-5fac-0822-e997-83e5a61948c7",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=43474577-5fac-0822-e997-83e5a61948c7&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/43474577-5fac-0822-e997-83e5a61948c7.json"
+    },
+    {
+      "name": "creative-05fe2957-67f5-0ce8-e113-2d3458ac9323",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=05fe2957-67f5-0ce8-e113-2d3458ac9323&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/05fe2957-67f5-0ce8-e113-2d3458ac9323.json"
+    },
+    {
+      "name": "creative-0bf0eea1-68f4-0f50-e49b-b3952dc4db40",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=0bf0eea1-68f4-0f50-e49b-b3952dc4db40&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/0bf0eea1-68f4-0f50-e49b-b3952dc4db40.json"
+    },
+    {
+      "name": "creative-a18c4ab8-66d3-0056-f4e7-af7c5c782c2c",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=a18c4ab8-66d3-0056-f4e7-af7c5c782c2c&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/a18c4ab8-66d3-0056-f4e7-af7c5c782c2c.json"
+    },
+    {
+      "name": "creative-07f33b59-8018-0188-e154-9eb20733b1f9",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=07f33b59-8018-0188-e154-9eb20733b1f9&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/07f33b59-8018-0188-e154-9eb20733b1f9.json"
+    },
+    {
+      "name": "creative-a18f120d-1fe8-01a2-e4bb-2fc56d1f3157",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=a18f120d-1fe8-01a2-e4bb-2fc56d1f3157&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/a18f120d-1fe8-01a2-e4bb-2fc56d1f3157.json"
+    },
+    {
+      "name": "creative-8d280b94-a80d-446f-b6b8-6b7fd2afc816",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=8d280b94-a80d-446f-b6b8-6b7fd2afc816&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/8d280b94-a80d-446f-b6b8-6b7fd2afc816.json"
+    },
+    {
+      "name": "creative-51c7b2b1-df54-022a-f614-3238b3156c62",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=51c7b2b1-df54-022a-f614-3238b3156c62&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/51c7b2b1-df54-022a-f614-3238b3156c62.json"
+    },
+    {
+      "name": "creative-f105a06a-e0fb-0514-e4d2-96264ad452b6",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=f105a06a-e0fb-0514-e4d2-96264ad452b6&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/f105a06a-e0fb-0514-e4d2-96264ad452b6.json"
+    },
+    {
+      "name": "creative-d66c87ba-fb62-016c-eb30-b71f4b1597d8",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d66c87ba-fb62-016c-eb30-b71f4b1597d8&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/d66c87ba-fb62-016c-eb30-b71f4b1597d8.json"
+    },
+    {
+      "name": "creative-d7c48c6b-47e7-0f4b-e62a-9523e758938c",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d7c48c6b-47e7-0f4b-e62a-9523e758938c&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/d7c48c6b-47e7-0f4b-e62a-9523e758938c.json"
+    },
+    {
+      "name": "creative-a82f8a1f-af97-421a-8330-a99f163861a4",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=a82f8a1f-af97-421a-8330-a99f163861a4&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/a82f8a1f-af97-421a-8330-a99f163861a4.json"
+    },
+    {
+      "name": "creative-5d0f6102-1dfe-4e74-b40b-e3f547d1014e",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=5d0f6102-1dfe-4e74-b40b-e3f547d1014e&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/5d0f6102-1dfe-4e74-b40b-e3f547d1014e.json"
+    },
+    {
+      "name": "creative-8c204843-5129-09d6-fdc2-4a4c9965004f",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=8c204843-5129-09d6-fdc2-4a4c9965004f&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/8c204843-5129-09d6-fdc2-4a4c9965004f.json"
+    },
+    {
+      "name": "creative-902beb6f-191b-0b34-f058-1787c6e0193d",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=902beb6f-191b-0b34-f058-1787c6e0193d&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/902beb6f-191b-0b34-f058-1787c6e0193d.json"
+    },
+    {
+      "name": "creative-c2326646-a58e-0f65-e846-59b2dacd76d3",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c2326646-a58e-0f65-e846-59b2dacd76d3&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/c2326646-a58e-0f65-e846-59b2dacd76d3.json"
+    },
+    {
+      "name": "creative-08e3eaec-1c1b-01a5-e3ac-bf07d126a0fd",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=08e3eaec-1c1b-01a5-e3ac-bf07d126a0fd&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/08e3eaec-1c1b-01a5-e3ac-bf07d126a0fd.json"
+    },
+    {
+      "name": "creative-8a339b30-13b9-0d39-f76b-f5433ad3e497",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=8a339b30-13b9-0d39-f76b-f5433ad3e497&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/8a339b30-13b9-0d39-f76b-f5433ad3e497.json"
+    },
+    {
+      "name": "creative-9c69aa78-a297-486f-92a2-b1181e8e1ce8",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=9c69aa78-a297-486f-92a2-b1181e8e1ce8&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/9c69aa78-a297-486f-92a2-b1181e8e1ce8.json"
+    },
+    {
+      "name": "creative-f6e816ef-6f0f-0241-f751-b7020ba3d793",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=f6e816ef-6f0f-0241-f751-b7020ba3d793&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/f6e816ef-6f0f-0241-f751-b7020ba3d793.json"
+    },
+    {
+      "name": "creative-d71f50e3-116b-4842-a7b9-1b9237abf1bf",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d71f50e3-116b-4842-a7b9-1b9237abf1bf&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/d71f50e3-116b-4842-a7b9-1b9237abf1bf.json"
+    },
+    {
+      "name": "creative-6be7ad59-e51e-0c2a-f0ba-e52311d3c6c4",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=6be7ad59-e51e-0c2a-f0ba-e52311d3c6c4&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/6be7ad59-e51e-0c2a-f0ba-e52311d3c6c4.json"
+    },
+    {
+      "name": "creative-d0f0bedf-2b19-4fbe-a185-f31da897b8e3",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d0f0bedf-2b19-4fbe-a185-f31da897b8e3&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/d0f0bedf-2b19-4fbe-a185-f31da897b8e3.json"
+    },
+    {
+      "name": "creative-69e8d86f-effc-036c-f44f-b6fb790a77ec",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=69e8d86f-effc-036c-f44f-b6fb790a77ec&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/69e8d86f-effc-036c-f44f-b6fb790a77ec.json"
+    },
+    {
+      "name": "creative-9f5ec32b-1151-0fd0-e91c-96c2db43097a",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=9f5ec32b-1151-0fd0-e91c-96c2db43097a&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/9f5ec32b-1151-0fd0-e91c-96c2db43097a.json"
+    },
+    {
+      "name": "creative-a0c9f132-90c2-0200-e2bb-4972bd76bfc6",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=a0c9f132-90c2-0200-e2bb-4972bd76bfc6&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/a0c9f132-90c2-0200-e2bb-4972bd76bfc6.json"
+    },
+    {
+      "name": "creative-156dffbb-2256-47b9-99f9-a86e67dfac29",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=156dffbb-2256-47b9-99f9-a86e67dfac29&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/156dffbb-2256-47b9-99f9-a86e67dfac29.json"
+    },
+    {
+      "name": "creative-066b0ceb-45eb-0d16-f1ae-312aea0fbf9e",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=066b0ceb-45eb-0d16-f1ae-312aea0fbf9e&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/066b0ceb-45eb-0d16-f1ae-312aea0fbf9e.json"
+    },
+    {
+      "name": "creative-c9a66611-d048-0b14-f130-142e0f6d2f9a",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c9a66611-d048-0b14-f130-142e0f6d2f9a&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/c9a66611-d048-0b14-f130-142e0f6d2f9a.json"
+    },
+    {
+      "name": "creative-a32c126e-2ae5-05a9-e986-585a6cbc7835",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=a32c126e-2ae5-05a9-e986-585a6cbc7835&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/a32c126e-2ae5-05a9-e986-585a6cbc7835.json"
+    },
+    {
+      "name": "creative-18229184-57e6-077a-e435-00e8f1f7f351",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=18229184-57e6-077a-e435-00e8f1f7f351&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/18229184-57e6-077a-e435-00e8f1f7f351.json"
+    },
+    {
+      "name": "creative-657afa1f-d13a-4c26-9767-cadfc8ba7c98",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=657afa1f-d13a-4c26-9767-cadfc8ba7c98&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/657afa1f-d13a-4c26-9767-cadfc8ba7c98.json"
+    },
+    {
+      "name": "creative-264cef65-7c74-07d1-ee72-fe91b6dd5ab0",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=264cef65-7c74-07d1-ee72-fe91b6dd5ab0&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/264cef65-7c74-07d1-ee72-fe91b6dd5ab0.json"
+    },
+    {
+      "name": "creative-d7dd61af-61d3-4458-98b8-593a9a4260f6",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d7dd61af-61d3-4458-98b8-593a9a4260f6&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/d7dd61af-61d3-4458-98b8-593a9a4260f6.json"
+    },
+    {
+      "name": "creative-6b187ee4-04d6-05c5-f765-743614c93a64",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=6b187ee4-04d6-05c5-f765-743614c93a64&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/6b187ee4-04d6-05c5-f765-743614c93a64.json"
+    },
+    {
+      "name": "creative-860ba4dc-cb34-085f-fd5a-dd35a1a61c81",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=860ba4dc-cb34-085f-fd5a-dd35a1a61c81&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/860ba4dc-cb34-085f-fd5a-dd35a1a61c81.json"
+    },
+    {
+      "name": "creative-25317c84-f722-063a-fe90-9cda157c9a79",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=25317c84-f722-063a-fe90-9cda157c9a79&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/25317c84-f722-063a-fe90-9cda157c9a79.json"
+    },
+    {
+      "name": "creative-510f144f-c08f-051e-fc3c-17188ff97153",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=510f144f-c08f-051e-fc3c-17188ff97153&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/510f144f-c08f-051e-fc3c-17188ff97153.json"
+    },
+    {
+      "name": "creative-c9de9364-b0e1-0c92-ecad-546f1d5f21b4",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=c9de9364-b0e1-0c92-ecad-546f1d5f21b4&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/c9de9364-b0e1-0c92-ecad-546f1d5f21b4.json"
+    },
+    {
+      "name": "creative-318173e0-2252-0df3-e191-b078de1c240b",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=318173e0-2252-0df3-e191-b078de1c240b&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/318173e0-2252-0df3-e191-b078de1c240b.json"
+    },
+    {
+      "name": "creative-ee6dde8a-66fb-0526-f558-016a724b08bb",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=ee6dde8a-66fb-0526-f558-016a724b08bb&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/ee6dde8a-66fb-0526-f558-016a724b08bb.json"
+    },
+    {
+      "name": "creative-4e130f2e-0569-0caa-f6b5-5de03bc7244e",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=4e130f2e-0569-0caa-f6b5-5de03bc7244e&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/4e130f2e-0569-0caa-f6b5-5de03bc7244e.json"
+    },
+    {
+      "name": "creative-4acec54f-5d18-0206-ecab-7e771b22d0c1",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=4acec54f-5d18-0206-ecab-7e771b22d0c1&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/4acec54f-5d18-0206-ecab-7e771b22d0c1.json"
+    },
+    {
+      "name": "creative-d98809fa-cf9e-04f0-f8e3-3b2b668bf804",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=d98809fa-cf9e-04f0-f8e3-3b2b668bf804&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/d98809fa-cf9e-04f0-f8e3-3b2b668bf804.json"
+    },
+    {
+      "name": "creative-2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f.json"
+    },
+    {
+      "name": "creative-7b297cdc-2748-096a-fc53-4eaa079e0de3",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=7b297cdc-2748-096a-fc53-4eaa079e0de3&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/7b297cdc-2748-096a-fc53-4eaa079e0de3.json"
+    },
+    {
+      "name": "creative-39eea998-c072-0446-e6d3-3f2c34ddb2fc",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=39eea998-c072-0446-e6d3-3f2c34ddb2fc&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/39eea998-c072-0446-e6d3-3f2c34ddb2fc.json"
+    },
+    {
+      "name": "creative-971a384a-6930-40d9-b9fa-93f1ec4c331d",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=971a384a-6930-40d9-b9fa-93f1ec4c331d&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/971a384a-6930-40d9-b9fa-93f1ec4c331d.json"
+    },
+    {
+      "name": "creative-af920cbb-9843-08a6-e991-705bbe7edff8",
+      "url": "https://appmagic.rocks/api/v2/dmint/creatives?id=af920cbb-9843-08a6-e991-705bbe7edff8&country=WW&scoreMetric=impression",
+      "method": "GET",
+      "status": 200,
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/creative-details/af920cbb-9843-08a6-e991-705bbe7edff8.json"
+    }
+  ],
+  "downloadedAssets": [
+    {
+      "creativeId": "447fb734-a2f5-0a39-e1c2-70b833162868",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOzeAdf6OR4XfHsY0wOjCaS7S5Oij-WqO_OAndB_mWM-Do9wvG0jW1OoqikMP4Ds9zP-JMpOESkZHgBg7LlDMZj6MXERRjCqra4dAEqYjvLew.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/447fb734-a2f5-0a39-e1c2-70b833162868-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 6785337
+    },
+    {
+      "creativeId": "447fb734-a2f5-0a39-e1c2-70b833162868",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/44/447/447f/447fb/447fb7/447fb734-a2f5-0a39-e1c2-70b833162868/AQP9L3iP3biDLiV4_471Porv9oRF5H23cf6kJntOLTnhTYAfuy6S3Qk4r2bGOzhu1UxQ9N1pqDzkA_oobLk5rA_Ms4u59zSQErDETtM8_5T03Q.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/447fb734-a2f5-0a39-e1c2-70b833162868-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 48544
+    },
+    {
+      "creativeId": "a18c4ab8-66d3-0056-f4e7-af7c5c782c2c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQO5yA2IifkrEoujKdbAu0U3X9OUtSDujHHgP6-vwKQnu7dDWbILua2gWNivVBJ1Im74uTr_vTwqMYd16t6WInLNbEAgN0iNz380RVV-1DtMjA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a18c4ab8-66d3-0056-f4e7-af7c5c782c2c-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3418696
+    },
+    {
+      "creativeId": "a18c4ab8-66d3-0056-f4e7-af7c5c782c2c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a1/a18/a18c/a18c4/a18c4a/a18c4ab8-66d3-0056-f4e7-af7c5c782c2c/AQO5yA2IifkrEoujKdbAu0U3X9OUtSDujHHgP6-vwKQnu7dDWbILua2gWNivVBJ1Im74uTr_vTwqMYd16t6WInLNbEAgN0iNz380RVV-1DtMjA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a18c4ab8-66d3-0056-f4e7-af7c5c782c2c-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43629
+    },
+    {
+      "creativeId": "05fe2957-67f5-0ce8-e113-2d3458ac9323",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPuQ2rBxhpnqDPNKNIlzHo5_z0ytA_uztAsHwqxkfUJpY6nwlwgQk-0PCy2CmGpabgeF1R_X4RIG-DaWbBfe1nnc2dK3dIYbBADSrU4F4Udeg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/05fe2957-67f5-0ce8-e113-2d3458ac9323-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4214072
+    },
+    {
+      "creativeId": "05fe2957-67f5-0ce8-e113-2d3458ac9323",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/05/05f/05fe/05fe2/05fe29/05fe2957-67f5-0ce8-e113-2d3458ac9323/AQPuQ2rBxhpnqDPNKNIlzHo5_z0ytA_uztAsHwqxkfUJpY6nwlwgQk-0PCy2CmGpabgeF1R_X4RIG-DaWbBfe1nnc2dK3dIYbBADSrU4F4Udeg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/05fe2957-67f5-0ce8-e113-2d3458ac9323-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 52962
+    },
+    {
+      "creativeId": "0bf0eea1-68f4-0f50-e49b-b3952dc4db40",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOmbLKtbFSJEIftmz6EkfrR142kt0-Nybr8KUMBJZyfkSOAq42SNEY7yLayFprDCmEoBL9oMAc2n2rD-3Zo-oy2_tC1WEevix04K8nBcPBzJQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/0bf0eea1-68f4-0f50-e49b-b3952dc4db40-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 6366846
+    },
+    {
+      "creativeId": "0bf0eea1-68f4-0f50-e49b-b3952dc4db40",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/0b/0bf/0bf0/0bf0e/0bf0ee/0bf0eea1-68f4-0f50-e49b-b3952dc4db40/AQOmbLKtbFSJEIftmz6EkfrR142kt0-Nybr8KUMBJZyfkSOAq42SNEY7yLayFprDCmEoBL9oMAc2n2rD-3Zo-oy2_tC1WEevix04K8nBcPBzJQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/0bf0eea1-68f4-0f50-e49b-b3952dc4db40-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 54518
+    },
+    {
+      "creativeId": "07f33b59-8018-0188-e154-9eb20733b1f9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMaB_QqzpWKk7DQwHteQqM9rhlTXOCzeLd3ZM_apq7sTgAOh3pdtiB5BnFNeReRtXQsziXYx2G-e6B_K_4vDB93TBnuWz6RNX9aHkvltVL24w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/07f33b59-8018-0188-e154-9eb20733b1f9-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2574904
+    },
+    {
+      "creativeId": "07f33b59-8018-0188-e154-9eb20733b1f9",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/07/07f/07f3/07f33/07f33b/07f33b59-8018-0188-e154-9eb20733b1f9/AQMaB_QqzpWKk7DQwHteQqM9rhlTXOCzeLd3ZM_apq7sTgAOh3pdtiB5BnFNeReRtXQsziXYx2G-e6B_K_4vDB93TBnuWz6RNX9aHkvltVL24w.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/07f33b59-8018-0188-e154-9eb20733b1f9-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 62861
+    },
+    {
+      "creativeId": "51c7b2b1-df54-022a-f614-3238b3156c62",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOT6R5gqb-8LbJE7akAnjP7W1S7eHJ5eVRyYxAnZ4TPVcUhbnX275L09OuR09xZS_SYBmSRbTRf-uhM1roTAZH57A5ma6W9e-o59NhYKMxAaQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/51c7b2b1-df54-022a-f614-3238b3156c62-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2924263
+    },
+    {
+      "creativeId": "51c7b2b1-df54-022a-f614-3238b3156c62",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/51/51c/51c7/51c7b/51c7b2/51c7b2b1-df54-022a-f614-3238b3156c62/AQOT6R5gqb-8LbJE7akAnjP7W1S7eHJ5eVRyYxAnZ4TPVcUhbnX275L09OuR09xZS_SYBmSRbTRf-uhM1roTAZH57A5ma6W9e-o59NhYKMxAaQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/51c7b2b1-df54-022a-f614-3238b3156c62-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 48334
+    },
+    {
+      "creativeId": "43474577-5fac-0822-e997-83e5a61948c7",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNBQqmxCVjOLsBZZe5u5iLwpBw0R_lcKn8vlxz7w-IK0erZ3ztw7tq_LdSaFEYFYx91_ipwg4L2bkqkgkUHPY49LOPltEaPmZMk3tm9VrXKlQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/43474577-5fac-0822-e997-83e5a61948c7-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5711550
+    },
+    {
+      "creativeId": "43474577-5fac-0822-e997-83e5a61948c7",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/43/434/4347/43474/434745/43474577-5fac-0822-e997-83e5a61948c7/AQNBQqmxCVjOLsBZZe5u5iLwpBw0R_lcKn8vlxz7w-IK0erZ3ztw7tq_LdSaFEYFYx91_ipwg4L2bkqkgkUHPY49LOPltEaPmZMk3tm9VrXKlQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/43474577-5fac-0822-e997-83e5a61948c7-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 59822
+    },
+    {
+      "creativeId": "d66c87ba-fb62-016c-eb30-b71f4b1597d8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPkrbdinXuhhc0FRtSR_5N1n6eX0zwGZxSvuzfKxB4JUo6drP4NQrwzXu0EBNaSAAQKJVps_01bsjaUGvKcxRqyUAmp2KVdtqbWp8Q5AXOpcw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d66c87ba-fb62-016c-eb30-b71f4b1597d8-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2522264
+    },
+    {
+      "creativeId": "d66c87ba-fb62-016c-eb30-b71f4b1597d8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d6/d66/d66c/d66c8/d66c87/d66c87ba-fb62-016c-eb30-b71f4b1597d8/AQPkrbdinXuhhc0FRtSR_5N1n6eX0zwGZxSvuzfKxB4JUo6drP4NQrwzXu0EBNaSAAQKJVps_01bsjaUGvKcxRqyUAmp2KVdtqbWp8Q5AXOpcw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d66c87ba-fb62-016c-eb30-b71f4b1597d8-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 34287
+    },
+    {
+      "creativeId": "f105a06a-e0fb-0514-e4d2-96264ad452b6",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMnh58p2EkkUKq0Lv8NO8JjEPXmNy0Nn2iqx5halLuiAnnz1IuPCfYkYBBpw73pW269oJKwAMGWDCO3DBtgdyUSltOLeXWzUjmiR7F516KaDQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/f105a06a-e0fb-0514-e4d2-96264ad452b6-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3463877
+    },
+    {
+      "creativeId": "f105a06a-e0fb-0514-e4d2-96264ad452b6",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/f/f1/f10/f105/f105a/f105a0/f105a06a-e0fb-0514-e4d2-96264ad452b6/AQMnh58p2EkkUKq0Lv8NO8JjEPXmNy0Nn2iqx5halLuiAnnz1IuPCfYkYBBpw73pW269oJKwAMGWDCO3DBtgdyUSltOLeXWzUjmiR7F516KaDQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/f105a06a-e0fb-0514-e4d2-96264ad452b6-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 44119
+    },
+    {
+      "creativeId": "a82f8a1f-af97-421a-8330-a99f163861a4",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/4c/4cb/4cba/4cbaa/4cbaa2/4cbaa293-334b-4d0d-8953-2340e4fca8a9/4a52d725-3bcd-42f7-897c-ad3ec22f15b1.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a82f8a1f-af97-421a-8330-a99f163861a4.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 85806
+    },
+    {
+      "creativeId": "a18f120d-1fe8-01a2-e4bb-2fc56d1f3157",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOdbB7pUYCFwxGacf2IsBepKz4mjfpm0TpanMWSuMULo2yBfXxF2-nwURCns9SOtoxGBSRM0xLzSslQUTk5nvlc4JyhEcbOLz064O0kwHBgTA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a18f120d-1fe8-01a2-e4bb-2fc56d1f3157-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5934314
+    },
+    {
+      "creativeId": "a18f120d-1fe8-01a2-e4bb-2fc56d1f3157",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/a/a1/a18/a18f/a18f1/a18f12/a18f120d-1fe8-01a2-e4bb-2fc56d1f3157/AQOdbB7pUYCFwxGacf2IsBepKz4mjfpm0TpanMWSuMULo2yBfXxF2-nwURCns9SOtoxGBSRM0xLzSslQUTk5nvlc4JyhEcbOLz064O0kwHBgTA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a18f120d-1fe8-01a2-e4bb-2fc56d1f3157-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 56993
+    },
+    {
+      "creativeId": "8d280b94-a80d-446f-b6b8-6b7fd2afc816",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQM_PXYrNfALKAUH4kXhF50BKAB-MxyiNW2j3lBJrOWdBIkD6qv24pNdcFEBfqW3cRuEOl2HMelJgAEUit0PYcQgrOP92_BGHfPG1zvOdd8m2g.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/8d280b94-a80d-446f-b6b8-6b7fd2afc816-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4482140
+    },
+    {
+      "creativeId": "8d280b94-a80d-446f-b6b8-6b7fd2afc816",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2a/2ac/2ac2/2ac20/2ac20b/2ac20b76-746d-088d-e457-105c0307e160/AQM_PXYrNfALKAUH4kXhF50BKAB-MxyiNW2j3lBJrOWdBIkD6qv24pNdcFEBfqW3cRuEOl2HMelJgAEUit0PYcQgrOP92_BGHfPG1zvOdd8m2g.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/8d280b94-a80d-446f-b6b8-6b7fd2afc816-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 42386
+    },
+    {
+      "creativeId": "5d0f6102-1dfe-4e74-b40b-e3f547d1014e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/5d/5d0/5d0f/5d0f6/5d0f61/5d0f6102-1dfe-4e74-b40b-e3f547d1014e/3c4a7e03-803e-482a-aba5-39d0c4f5771a",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/5d0f6102-1dfe-4e74-b40b-e3f547d1014e-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 834913
+    },
+    {
+      "creativeId": "5d0f6102-1dfe-4e74-b40b-e3f547d1014e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/5d/5d0/5d0f/5d0f6/5d0f61/5d0f6102-1dfe-4e74-b40b-e3f547d1014e/3c4a7e03-803e-482a-aba5-39d0c4f5771a.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/5d0f6102-1dfe-4e74-b40b-e3f547d1014e-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 19071
+    },
+    {
+      "creativeId": "5d0f6102-1dfe-4e74-b40b-e3f547d1014e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/5d/5d0/5d0f/5d0f6/5d0f61/5d0f6102-1dfe-4e74-b40b-e3f547d1014e/4ae0deb3-52b0-4da7-aadf-63763d1057e2.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/5d0f6102-1dfe-4e74-b40b-e3f547d1014e-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 201395
+    },
+    {
+      "creativeId": "c2326646-a58e-0f65-e846-59b2dacd76d3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMxjLsT2G4meOSlA_NYhuXKFBU5qxS3cA4txHHZknMsKcnGbxnqE4wWgPOzRK5rYz3xx4i7ZVTpJPe2Ur-c8LcCA4vtsnD3_UoRGFBTl84Ljg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/c2326646-a58e-0f65-e846-59b2dacd76d3-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2624022
+    },
+    {
+      "creativeId": "c2326646-a58e-0f65-e846-59b2dacd76d3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/c2/c23/c232/c2326/c23266/c2326646-a58e-0f65-e846-59b2dacd76d3/AQMxjLsT2G4meOSlA_NYhuXKFBU5qxS3cA4txHHZknMsKcnGbxnqE4wWgPOzRK5rYz3xx4i7ZVTpJPe2Ur-c8LcCA4vtsnD3_UoRGFBTl84Ljg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/c2326646-a58e-0f65-e846-59b2dacd76d3-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43408
+    },
+    {
+      "creativeId": "d7c48c6b-47e7-0f4b-e62a-9523e758938c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOQSCht5Nx6Sc6jr2UuhPf3cZUJ0_H-yQtbaCBZOpisl3Z5UAPn0RwFUqRQCQrDBGicTgcQH3Te8QJoUbD0nteNHVM0VSpyuWxDdTll2JIk2A.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d7c48c6b-47e7-0f4b-e62a-9523e758938c-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4284452
+    },
+    {
+      "creativeId": "d7c48c6b-47e7-0f4b-e62a-9523e758938c",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d7/d7c/d7c4/d7c48/d7c48c/d7c48c6b-47e7-0f4b-e62a-9523e758938c/AQOQSCht5Nx6Sc6jr2UuhPf3cZUJ0_H-yQtbaCBZOpisl3Z5UAPn0RwFUqRQCQrDBGicTgcQH3Te8QJoUbD0nteNHVM0VSpyuWxDdTll2JIk2A.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d7c48c6b-47e7-0f4b-e62a-9523e758938c-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 67600
+    },
+    {
+      "creativeId": "9c69aa78-a297-486f-92a2-b1181e8e1ce8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/9c/9c6/9c69/9c69a/9c69aa/9c69aa78-a297-486f-92a2-b1181e8e1ce8/dbfacc57-521c-46be-909e-0e46504f04ea.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/9c69aa78-a297-486f-92a2-b1181e8e1ce8.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 261945
+    },
+    {
+      "creativeId": "8a339b30-13b9-0d39-f76b-f5433ad3e497",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPyHWnHwgt1FJIseA01yNAEHjXV3x-B7TbPAJY1YgiCmgbSNqNCrW_PHsfZMgkUMEV9qUP7Bj8bEUdHVkM4iU7iCBFmiEulEHesEmB94Nr0bg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/8a339b30-13b9-0d39-f76b-f5433ad3e497-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4393181
+    },
+    {
+      "creativeId": "8a339b30-13b9-0d39-f76b-f5433ad3e497",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8a/8a3/8a33/8a339/8a339b/8a339b30-13b9-0d39-f76b-f5433ad3e497/AQPyHWnHwgt1FJIseA01yNAEHjXV3x-B7TbPAJY1YgiCmgbSNqNCrW_PHsfZMgkUMEV9qUP7Bj8bEUdHVkM4iU7iCBFmiEulEHesEmB94Nr0bg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/8a339b30-13b9-0d39-f76b-f5433ad3e497-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 92809
+    },
+    {
+      "creativeId": "d71f50e3-116b-4842-a7b9-1b9237abf1bf",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d7/d71/d71f/d71f5/d71f50/d71f50e3-116b-4842-a7b9-1b9237abf1bf/c3393e0f-b2c4-4e03-a695-75bd5d00c7f1.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d71f50e3-116b-4842-a7b9-1b9237abf1bf.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 85079
+    },
+    {
+      "creativeId": "902beb6f-191b-0b34-f058-1787c6e0193d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPq6G5n7tV3o9hTl0VxWkci2cd_GEkhSIrqqND2aZ4Gu56SXKIKKcm2q5UrHR5ta57BP86_Otl-po-gzN6ZjKNIvVhs_MpGZVaFh8fqXEiaNw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/902beb6f-191b-0b34-f058-1787c6e0193d-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 7574397
+    },
+    {
+      "creativeId": "902beb6f-191b-0b34-f058-1787c6e0193d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/6f/6f5/6f5c/6f5c7/6f5c75/6f5c7555-596c-063f-fbfb-3c8d5f302d15/AQPq6G5n7tV3o9hTl0VxWkci2cd_GEkhSIrqqND2aZ4Gu56SXKIKKcm2q5UrHR5ta57BP86_Otl-po-gzN6ZjKNIvVhs_MpGZVaFh8fqXEiaNw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/902beb6f-191b-0b34-f058-1787c6e0193d-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 52957
+    },
+    {
+      "creativeId": "d0f0bedf-2b19-4fbe-a185-f31da897b8e3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d0/d0f/d0f0/d0f0b/d0f0be/d0f0bedf-2b19-4fbe-a185-f31da897b8e3/7aeb03fb-ed29-480e-a1c8-380f7def8235.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d0f0bedf-2b19-4fbe-a185-f31da897b8e3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 86180
+    },
+    {
+      "creativeId": "f6e816ef-6f0f-0241-f751-b7020ba3d793",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOalFt2kSaTSW6T34o-G0uUrOMRyoJ3lO87Ufwuv4C5pbppJiZu1Sr0HznB5StoVdm04bUPE3jZrzGZrD3ZAlCV-8atoB2xu9MmwdRd_VNxhg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/f6e816ef-6f0f-0241-f751-b7020ba3d793-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2449133
+    },
+    {
+      "creativeId": "f6e816ef-6f0f-0241-f751-b7020ba3d793",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/ce/ce7/ce72/ce72a/ce72a9/ce72a908-db14-0ded-e383-c8234630e82f/AQOalFt2kSaTSW6T34o-G0uUrOMRyoJ3lO87Ufwuv4C5pbppJiZu1Sr0HznB5StoVdm04bUPE3jZrzGZrD3ZAlCV-8atoB2xu9MmwdRd_VNxhg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/f6e816ef-6f0f-0241-f751-b7020ba3d793-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 39659
+    },
+    {
+      "creativeId": "6be7ad59-e51e-0c2a-f0ba-e52311d3c6c4",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNBBLAOj_m15rGks63GCzk2Iez26_FABsB8QH1UJLH5iID2Jtrk4ZMH7Co_8h3UIdoktP1HUJXS99rCy1O1gZk4m6Ge3Uq6U-_vBnwGX8EF8Q.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/6be7ad59-e51e-0c2a-f0ba-e52311d3c6c4-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3319177
+    },
+    {
+      "creativeId": "6be7ad59-e51e-0c2a-f0ba-e52311d3c6c4",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/46/460/4600/46002/460022/4600220a-ac2e-0113-fef4-fb03de6859da/AQNBBLAOj_m15rGks63GCzk2Iez26_FABsB8QH1UJLH5iID2Jtrk4ZMH7Co_8h3UIdoktP1HUJXS99rCy1O1gZk4m6Ge3Uq6U-_vBnwGX8EF8Q.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/6be7ad59-e51e-0c2a-f0ba-e52311d3c6c4-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 47871
+    },
+    {
+      "creativeId": "08e3eaec-1c1b-01a5-e3ac-bf07d126a0fd",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNYaS0iFVC4vWdJtOFEQeXlCKyDLSvWUS9YxwwFzmgqldJ29kaR8ItZ_NORXmRPM2w5bj6BTxN2s7lOQp3pWcApLsDzOXQH67dtlThs6_wyXA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/08e3eaec-1c1b-01a5-e3ac-bf07d126a0fd-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 7923961
+    },
+    {
+      "creativeId": "08e3eaec-1c1b-01a5-e3ac-bf07d126a0fd",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/09/094/0946/0946e/0946ec/0946ec40-37b4-0f92-f025-1a7cf00ee6b0/AQNYaS0iFVC4vWdJtOFEQeXlCKyDLSvWUS9YxwwFzmgqldJ29kaR8ItZ_NORXmRPM2w5bj6BTxN2s7lOQp3pWcApLsDzOXQH67dtlThs6_wyXA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/08e3eaec-1c1b-01a5-e3ac-bf07d126a0fd-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 53065
+    },
+    {
+      "creativeId": "8c204843-5129-09d6-fdc2-4a4c9965004f",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8c/8c2/8c20/8c204/8c2048/8c204843-5129-09d6-fdc2-4a4c9965004f/AQPyiV1-OpLv7Glh6qk0ixZfsvAD0xr9qQgJxOoVIB_82_6Ys1PwufaGwgdMFhkPGE5vbkNXtj8BlRdtDEdnxgOw1qJdtxbBbB9Nrxgg39rB1Q.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/8c204843-5129-09d6-fdc2-4a4c9965004f-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 74424
+    },
+    {
+      "creativeId": "156dffbb-2256-47b9-99f9-a86e67dfac29",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/1/15/156/156d/156df/156dff/156dffbb-2256-47b9-99f9-a86e67dfac29/a9e33805-aca2-40fe-bac8-e6ffb9d4273b.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/156dffbb-2256-47b9-99f9-a86e67dfac29.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 230795
+    },
+    {
+      "creativeId": "69e8d86f-effc-036c-f44f-b6fb790a77ec",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPz8veKDAiN9G0hy26oPlJ2M-ZL5pqFJNUqDDEqUYYKXrZqug6V0M-eegWrCTT64wunV76mS2_34PBsE3AduXj-a3hNBvW_gNxIIBs1qkHIFA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/69e8d86f-effc-036c-f44f-b6fb790a77ec-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2560312
+    },
+    {
+      "creativeId": "69e8d86f-effc-036c-f44f-b6fb790a77ec",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/69/69e/69e8/69e8d/69e8d8/69e8d86f-effc-036c-f44f-b6fb790a77ec/AQPz8veKDAiN9G0hy26oPlJ2M-ZL5pqFJNUqDDEqUYYKXrZqug6V0M-eegWrCTT64wunV76mS2_34PBsE3AduXj-a3hNBvW_gNxIIBs1qkHIFA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/69e8d86f-effc-036c-f44f-b6fb790a77ec-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 34287
+    },
+    {
+      "creativeId": "066b0ceb-45eb-0d16-f1ae-312aea0fbf9e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNNeIeL87DstbSa-ETvbhGhx3yEfN3W6Xl5X4Fsdp0NbjXdqsMHdOazt-oFavqNIlNGelZN3oEr9ZIIoIWgYmcBfv9hoBRftM5GmYxkj1Q3qg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/066b0ceb-45eb-0d16-f1ae-312aea0fbf9e-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4120875
+    },
+    {
+      "creativeId": "066b0ceb-45eb-0d16-f1ae-312aea0fbf9e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/0/06/066/066b/066b0/066b0c/066b0ceb-45eb-0d16-f1ae-312aea0fbf9e/AQNNeIeL87DstbSa-ETvbhGhx3yEfN3W6Xl5X4Fsdp0NbjXdqsMHdOazt-oFavqNIlNGelZN3oEr9ZIIoIWgYmcBfv9hoBRftM5GmYxkj1Q3qg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/066b0ceb-45eb-0d16-f1ae-312aea0fbf9e-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 58853
+    },
+    {
+      "creativeId": "18229184-57e6-077a-e435-00e8f1f7f351",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/v/t39.35426-6/658132444_1240438141581039_7596066452690613346_n.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/18229184-57e6-077a-e435-00e8f1f7f351-1.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 86987
+    },
+    {
+      "creativeId": "18229184-57e6-077a-e435-00e8f1f7f351",
+      "sourceUrl": "https://html.dmint.dev/965192372745804/images/0/resized.html",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/18229184-57e6-077a-e435-00e8f1f7f351-2.html",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 17921
+    },
+    {
+      "creativeId": "18229184-57e6-077a-e435-00e8f1f7f351",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/f/f6/f6d/f6d1/f6d13/f6d13e/f6d13e96-3f1a-070f-ff73-2a9cc13daeae/c1c8a2c0-f1f8-4667-be71-822f4adaba43.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/18229184-57e6-077a-e435-00e8f1f7f351-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 223139
+    },
+    {
+      "creativeId": "a32c126e-2ae5-05a9-e986-585a6cbc7835",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOOCx5xDUuXGquIciz378mJoViHUD82Qlk0WgoS_34YbqUuVzNLUJxDy6ISJGa7P06V-q3n4k5PHm-NvFY4-c1_4yQCxdlqDwETgUen_nEj0w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a32c126e-2ae5-05a9-e986-585a6cbc7835-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3554093
+    },
+    {
+      "creativeId": "a32c126e-2ae5-05a9-e986-585a6cbc7835",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/5e/5e7/5e7a/5e7ac/5e7acb/5e7acb15-e6ba-054e-e80a-1c04c02e74ed/AQOOCx5xDUuXGquIciz378mJoViHUD82Qlk0WgoS_34YbqUuVzNLUJxDy6ISJGa7P06V-q3n4k5PHm-NvFY4-c1_4yQCxdlqDwETgUen_nEj0w.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a32c126e-2ae5-05a9-e986-585a6cbc7835-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 53251
+    },
+    {
+      "creativeId": "264cef65-7c74-07d1-ee72-fe91b6dd5ab0",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOROiMXrM34_xloP834ad6uHgWWHZaX_lRq5thEs6_RyB6RthYqHtlet9P1xo9NXP1iCHpGwtp5iADgvT65DpVtowBxcJd_6bMDICL4K4dp2w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/264cef65-7c74-07d1-ee72-fe91b6dd5ab0-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2919111
+    },
+    {
+      "creativeId": "264cef65-7c74-07d1-ee72-fe91b6dd5ab0",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/26/264/264c/264ce/264cef/264cef65-7c74-07d1-ee72-fe91b6dd5ab0/AQOROiMXrM34_xloP834ad6uHgWWHZaX_lRq5thEs6_RyB6RthYqHtlet9P1xo9NXP1iCHpGwtp5iADgvT65DpVtowBxcJd_6bMDICL4K4dp2w.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/264cef65-7c74-07d1-ee72-fe91b6dd5ab0-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 39508
+    },
+    {
+      "creativeId": "d7dd61af-61d3-4458-98b8-593a9a4260f6",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d7/d7d/d7dd/d7dd6/d7dd61/d7dd61af-61d3-4458-98b8-593a9a4260f6/e37c0269-c897-4d22-995d-42efe0fa2929.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d7dd61af-61d3-4458-98b8-593a9a4260f6.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 225508
+    },
+    {
+      "creativeId": "657afa1f-d13a-4c26-9767-cadfc8ba7c98",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/65/657/657a/657af/657afa/657afa1f-d13a-4c26-9767-cadfc8ba7c98/5e6e2723-ec8f-4968-8cbf-3fc039e497d1",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/657afa1f-d13a-4c26-9767-cadfc8ba7c98-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 4741680
+    },
+    {
+      "creativeId": "657afa1f-d13a-4c26-9767-cadfc8ba7c98",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/65/657/657a/657af/657afa/657afa1f-d13a-4c26-9767-cadfc8ba7c98/5e6e2723-ec8f-4968-8cbf-3fc039e497d1.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/657afa1f-d13a-4c26-9767-cadfc8ba7c98-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 53662
+    },
+    {
+      "creativeId": "657afa1f-d13a-4c26-9767-cadfc8ba7c98",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/65/657/657a/657af/657afa/657afa1f-d13a-4c26-9767-cadfc8ba7c98/9d097795-15db-41b2-944d-6ef5eb2339e9.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/657afa1f-d13a-4c26-9767-cadfc8ba7c98-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 46450
+    },
+    {
+      "creativeId": "860ba4dc-cb34-085f-fd5a-dd35a1a61c81",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOnAAXNGN5f0AO9eLqdjoTv93FSRRWvK0t4ISDSKgzjQ4E-fUDs7weUUuftWyC7Nkyb_DKmM1sU8q8UeJsFglCoUwL8rzA4zX33hbDMpHkpaA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/860ba4dc-cb34-085f-fd5a-dd35a1a61c81-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2638060
+    },
+    {
+      "creativeId": "860ba4dc-cb34-085f-fd5a-dd35a1a61c81",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/8/8d/8da/8da3/8da3d/8da3dd/8da3dd9a-dbec-0ec0-ecf9-63741968fa91/AQOnAAXNGN5f0AO9eLqdjoTv93FSRRWvK0t4ISDSKgzjQ4E-fUDs7weUUuftWyC7Nkyb_DKmM1sU8q8UeJsFglCoUwL8rzA4zX33hbDMpHkpaA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/860ba4dc-cb34-085f-fd5a-dd35a1a61c81-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 49628
+    },
+    {
+      "creativeId": "a0c9f132-90c2-0200-e2bb-4972bd76bfc6",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMmyyEFFbsuXfHRU_3i7VBJtQOLqXkvjHZPSJeIcwLH6FxmDUaZgyDL8TB6-4mrq2fia0XyRsvijelWzyyNsTMleHlG7wAqwKZczpoCxvtFRQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a0c9f132-90c2-0200-e2bb-4972bd76bfc6-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2829464
+    },
+    {
+      "creativeId": "a0c9f132-90c2-0200-e2bb-4972bd76bfc6",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/93/930/9305/9305f/9305f1/9305f17c-0aaf-0696-fce2-a0d7829edce6/AQMmyyEFFbsuXfHRU_3i7VBJtQOLqXkvjHZPSJeIcwLH6FxmDUaZgyDL8TB6-4mrq2fia0XyRsvijelWzyyNsTMleHlG7wAqwKZczpoCxvtFRQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/a0c9f132-90c2-0200-e2bb-4972bd76bfc6-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43935
+    },
+    {
+      "creativeId": "25317c84-f722-063a-fe90-9cda157c9a79",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/v/t39.35426-6/648970994_1275773171078561_8617290036218048406_n.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/25317c84-f722-063a-fe90-9cda157c9a79-1.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 62928
+    },
+    {
+      "creativeId": "25317c84-f722-063a-fe90-9cda157c9a79",
+      "sourceUrl": "https://html.dmint.dev/943784891536762/images/0/resized.html",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/25317c84-f722-063a-fe90-9cda157c9a79-2.html",
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 17921
+    },
+    {
+      "creativeId": "25317c84-f722-063a-fe90-9cda157c9a79",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/25/253/2531/25317/25317c/25317c84-f722-063a-fe90-9cda157c9a79/c85dae76-20a9-4044-b297-505b88af3a26.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/25317c84-f722-063a-fe90-9cda157c9a79-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 228396
+    },
+    {
+      "creativeId": "510f144f-c08f-051e-fc3c-17188ff97153",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOz1ZZDzptLRi0rLpa8HQ_Nn4Yzr2ggJyUDtf7WpxpRhbTHJfOXjY-OCHKB0krnCgm1_anvJp5ReQtxvxYFeG3ooirVHwqKUgvKoE8yEK1xcQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/510f144f-c08f-051e-fc3c-17188ff97153-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5468881
+    },
+    {
+      "creativeId": "510f144f-c08f-051e-fc3c-17188ff97153",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/51/510/510f/510f1/510f14/510f144f-c08f-051e-fc3c-17188ff97153/AQOz1ZZDzptLRi0rLpa8HQ_Nn4Yzr2ggJyUDtf7WpxpRhbTHJfOXjY-OCHKB0krnCgm1_anvJp5ReQtxvxYFeG3ooirVHwqKUgvKoE8yEK1xcQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/510f144f-c08f-051e-fc3c-17188ff97153-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 60236
+    },
+    {
+      "creativeId": "c9a66611-d048-0b14-f130-142e0f6d2f9a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNum-BMijUXgR-UniOnGFqSMVY59uIaxziOuDTmX0LU4iTMPBQn7PTUjft4ndZ6NFtLLNAWM7pANIWaf2Wd-G6IZktVCgyM7sHRC7qqRuASpA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/c9a66611-d048-0b14-f130-142e0f6d2f9a-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3475713
+    },
+    {
+      "creativeId": "c9a66611-d048-0b14-f130-142e0f6d2f9a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/c9/c9a/c9a6/c9a66/c9a666/c9a66611-d048-0b14-f130-142e0f6d2f9a/AQNum-BMijUXgR-UniOnGFqSMVY59uIaxziOuDTmX0LU4iTMPBQn7PTUjft4ndZ6NFtLLNAWM7pANIWaf2Wd-G6IZktVCgyM7sHRC7qqRuASpA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/c9a66611-d048-0b14-f130-142e0f6d2f9a-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 39551
+    },
+    {
+      "creativeId": "6b187ee4-04d6-05c5-f765-743614c93a64",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQP8skwLB_rjczGqcP1eumwKjEw4_ezE2zzVxwk8J2p9Orytsb8WKVAAQs93R-S3K9Sf8qv0rtBHeiI10F8fM7Wix51ZqWI9Wlj-axLKrmGZPQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/6b187ee4-04d6-05c5-f765-743614c93a64-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 6499315
+    },
+    {
+      "creativeId": "6b187ee4-04d6-05c5-f765-743614c93a64",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/6/6b/6b1/6b18/6b187/6b187e/6b187ee4-04d6-05c5-f765-743614c93a64/AQP8skwLB_rjczGqcP1eumwKjEw4_ezE2zzVxwk8J2p9Orytsb8WKVAAQs93R-S3K9Sf8qv0rtBHeiI10F8fM7Wix51ZqWI9Wlj-axLKrmGZPQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/6b187ee4-04d6-05c5-f765-743614c93a64-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 47303
+    },
+    {
+      "creativeId": "9f5ec32b-1151-0fd0-e91c-96c2db43097a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQP0t9Wu_Law3bZIXiNLT3tPOogPDJcP7O_6Om9k4pPHZoaA44dtrOmIm-HA_vRP0pOFnp2oSGeU5b6Mz4nMJdhbgjOzgcSE8VzSFHW62gFEzg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/9f5ec32b-1151-0fd0-e91c-96c2db43097a-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 9645167
+    },
+    {
+      "creativeId": "9f5ec32b-1151-0fd0-e91c-96c2db43097a",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/9f/9f5/9f5e/9f5ec/9f5ec3/9f5ec32b-1151-0fd0-e91c-96c2db43097a/AQP0t9Wu_Law3bZIXiNLT3tPOogPDJcP7O_6Om9k4pPHZoaA44dtrOmIm-HA_vRP0pOFnp2oSGeU5b6Mz4nMJdhbgjOzgcSE8VzSFHW62gFEzg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/9f5ec32b-1151-0fd0-e91c-96c2db43097a-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 81785
+    },
+    {
+      "creativeId": "ee6dde8a-66fb-0526-f558-016a724b08bb",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMwMlq7ARxYNmV3tO36-E-mPi5gGCfpsV9tx8a9w_moLFZGOtVqbokJN_vE0f9fM7cCVG_rw_x_XnprLxzu4x557-T00SKl5LWuLt_xr296ZA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/ee6dde8a-66fb-0526-f558-016a724b08bb-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3491232
+    },
+    {
+      "creativeId": "ee6dde8a-66fb-0526-f558-016a724b08bb",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/5/5e/5ee/5eea/5eea8/5eea87/5eea879e-7efe-0226-fb64-7e7f56b4a1fa/AQMwMlq7ARxYNmV3tO36-E-mPi5gGCfpsV9tx8a9w_moLFZGOtVqbokJN_vE0f9fM7cCVG_rw_x_XnprLxzu4x557-T00SKl5LWuLt_xr296ZA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/ee6dde8a-66fb-0526-f558-016a724b08bb-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 46544
+    },
+    {
+      "creativeId": "d98809fa-cf9e-04f0-f8e3-3b2b668bf804",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNAc7CY0nwHZO-OpsKh_mRkQ7NXCX_FsbLYUEBd3UKH6oBesbfIJeSwcj7Skur2ySkvX1wyFJULfSp-W703XIUooWaNdhM4oY4pmPNZ1bmDOw.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d98809fa-cf9e-04f0-f8e3-3b2b668bf804-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3373185
+    },
+    {
+      "creativeId": "d98809fa-cf9e-04f0-f8e3-3b2b668bf804",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/d/d9/d98/d988/d9880/d98809/d98809fa-cf9e-04f0-f8e3-3b2b668bf804/AQNAc7CY0nwHZO-OpsKh_mRkQ7NXCX_FsbLYUEBd3UKH6oBesbfIJeSwcj7Skur2ySkvX1wyFJULfSp-W703XIUooWaNdhM4oY4pmPNZ1bmDOw.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/d98809fa-cf9e-04f0-f8e3-3b2b668bf804-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43660
+    },
+    {
+      "creativeId": "318173e0-2252-0df3-e191-b078de1c240b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMCnueOTrOTYPL8KwI6x8KWp7JWKfT2EcZJDG-j3On-tGzIp_JQKxbNJWB1jWczJOdIaotEkLwhPjdw9QVPMc84qSCUDJxqJku37TQVBUQLtQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/318173e0-2252-0df3-e191-b078de1c240b-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3747384
+    },
+    {
+      "creativeId": "318173e0-2252-0df3-e191-b078de1c240b",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/31/318/3181/31817/318173/318173e0-2252-0df3-e191-b078de1c240b/AQMCnueOTrOTYPL8KwI6x8KWp7JWKfT2EcZJDG-j3On-tGzIp_JQKxbNJWB1jWczJOdIaotEkLwhPjdw9QVPMc84qSCUDJxqJku37TQVBUQLtQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/318173e0-2252-0df3-e191-b078de1c240b-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 52903
+    },
+    {
+      "creativeId": "7b297cdc-2748-096a-fc53-4eaa079e0de3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQMta_uaK_2qj28XmdmThwYKIAjQoPQgAtOCmbj4oiOouWanJ1KG50JQqV_YjVfBRyvPNR3Pn2EQGyhKpieRpgL_p6a7Xp0wS5cQ18nZTRlgbg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/7b297cdc-2748-096a-fc53-4eaa079e0de3-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2815864
+    },
+    {
+      "creativeId": "7b297cdc-2748-096a-fc53-4eaa079e0de3",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/7/7b/7b2/7b29/7b297/7b297c/7b297cdc-2748-096a-fc53-4eaa079e0de3/AQMta_uaK_2qj28XmdmThwYKIAjQoPQgAtOCmbj4oiOouWanJ1KG50JQqV_YjVfBRyvPNR3Pn2EQGyhKpieRpgL_p6a7Xp0wS5cQ18nZTRlgbg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/7b297cdc-2748-096a-fc53-4eaa079e0de3-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 48670
+    },
+    {
+      "creativeId": "4e130f2e-0569-0caa-f6b5-5de03bc7244e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQOSGrO0_1CnvsSfqYud1foa0hUIGlCzrQZN67mFZv0l3jE7C951zTctogpQ35ePmQylXllydLhXP-Hmrs5lDCeYiWmlrjW80BFJN6hNUajRug.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/4e130f2e-0569-0caa-f6b5-5de03bc7244e-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 7544654
+    },
+    {
+      "creativeId": "4e130f2e-0569-0caa-f6b5-5de03bc7244e",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/4e/4e1/4e13/4e130/4e130f/4e130f2e-0569-0caa-f6b5-5de03bc7244e/AQOSGrO0_1CnvsSfqYud1foa0hUIGlCzrQZN67mFZv0l3jE7C951zTctogpQ35ePmQylXllydLhXP-Hmrs5lDCeYiWmlrjW80BFJN6hNUajRug.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/4e130f2e-0569-0caa-f6b5-5de03bc7244e-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 65706
+    },
+    {
+      "creativeId": "c9de9364-b0e1-0c92-ecad-546f1d5f21b4",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPpzYmvJtwXpzKft1WQVOnvpu-yJj6piwAPiFgtqQggzs9ePY6ff3dXYuTNBvbZ5XlOM8-eVwd4FwiDUMmvgy03c3o82u1IOVMeK8O87rPKRg.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/c9de9364-b0e1-0c92-ecad-546f1d5f21b4-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 5520343
+    },
+    {
+      "creativeId": "c9de9364-b0e1-0c92-ecad-546f1d5f21b4",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/c/c9/c9d/c9de/c9de9/c9de93/c9de9364-b0e1-0c92-ecad-546f1d5f21b4/AQPpzYmvJtwXpzKft1WQVOnvpu-yJj6piwAPiFgtqQggzs9ePY6ff3dXYuTNBvbZ5XlOM8-eVwd4FwiDUMmvgy03c3o82u1IOVMeK8O87rPKRg.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/c9de9364-b0e1-0c92-ecad-546f1d5f21b4-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 75403
+    },
+    {
+      "creativeId": "2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPbyjIzlUI6wAAq96hoFv9Y52lIKZpaOeHmd1H9ZXKmpPDziRcNluToO-NM8f98YV0pMCUD2e-hWetVeSgcnk3kOYhSFwCpm12DvO2YhB50wQ.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 2508886
+    },
+    {
+      "creativeId": "2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/2/2f/2f8/2f83/2f833/2f8337/2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f/AQPbyjIzlUI6wAAq96hoFv9Y52lIKZpaOeHmd1H9ZXKmpPDziRcNluToO-NM8f98YV0pMCUD2e-hWetVeSgcnk3kOYhSFwCpm12DvO2YhB50wQ.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 59082
+    },
+    {
+      "creativeId": "4acec54f-5d18-0206-ecab-7e771b22d0c1",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPDaCe8EM3MCCeDvW9oAkwxUeoWJDTG81qti8keEncDPf2NQHVxoWZrIxf7x7GIO-9Q8kGH2UlnC6ztQKqh3vjWd6O_2Pcdn4WFtYRrVvne0w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/4acec54f-5d18-0206-ecab-7e771b22d0c1-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 4293586
+    },
+    {
+      "creativeId": "4acec54f-5d18-0206-ecab-7e771b22d0c1",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/4/4a/4ac/4ace/4acec/4acec5/4acec54f-5d18-0206-ecab-7e771b22d0c1/AQPDaCe8EM3MCCeDvW9oAkwxUeoWJDTG81qti8keEncDPf2NQHVxoWZrIxf7x7GIO-9Q8kGH2UlnC6ztQKqh3vjWd6O_2Pcdn4WFtYRrVvne0w.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/4acec54f-5d18-0206-ecab-7e771b22d0c1-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 43961
+    },
+    {
+      "creativeId": "971a384a-6930-40d9-b9fa-93f1ec4c331d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/97/971/971a/971a3/971a38/971a384a-6930-40d9-b9fa-93f1ec4c331d/ba1f5025-2977-4d69-88e2-021012b967ba",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/971a384a-6930-40d9-b9fa-93f1ec4c331d-1.bin",
+      "contentType": "video/mp4",
+      "bytes": 933054
+    },
+    {
+      "creativeId": "971a384a-6930-40d9-b9fa-93f1ec4c331d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/97/971/971a/971a3/971a38/971a384a-6930-40d9-b9fa-93f1ec4c331d/ba1f5025-2977-4d69-88e2-021012b967ba.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/971a384a-6930-40d9-b9fa-93f1ec4c331d-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 4591
+    },
+    {
+      "creativeId": "971a384a-6930-40d9-b9fa-93f1ec4c331d",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/9/97/971/971a/971a3/971a38/971a384a-6930-40d9-b9fa-93f1ec4c331d/d18d1c1e-1b69-4d5d-98b7-2339cdec2ab4.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/971a384a-6930-40d9-b9fa-93f1ec4c331d-3.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 112536
+    },
+    {
+      "creativeId": "39eea998-c072-0446-e6d3-3f2c34ddb2fc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQN_pJ_Lz8hv-R9xGGWJwUzXeXqN_-1OKwp8olp9IeKQBlSqdK4CG4xqOdqd3ZBEh95isC-MWLUO-eMFIO7BUBXH9d_KgQZvKlMlRpgQVRSZ6w.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/39eea998-c072-0446-e6d3-3f2c34ddb2fc-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3344133
+    },
+    {
+      "creativeId": "39eea998-c072-0446-e6d3-3f2c34ddb2fc",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/3/39/39e/39ee/39eea/39eea9/39eea998-c072-0446-e6d3-3f2c34ddb2fc/AQN_pJ_Lz8hv-R9xGGWJwUzXeXqN_-1OKwp8olp9IeKQBlSqdK4CG4xqOdqd3ZBEh95isC-MWLUO-eMFIO7BUBXH9d_KgQZvKlMlRpgQVRSZ6w.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/39eea998-c072-0446-e6d3-3f2c34ddb2fc-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 44056
+    },
+    {
+      "creativeId": "af920cbb-9843-08a6-e991-705bbe7edff8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPFonc7MHADxoVsMHsLZ7gaq2LWqx1JlM7fuzO9MYd8DIRAosnEnu7Xt0tQVFudnJfbqwoMZJpVPk8P17nngTeaeNqDpFhKwO2ZWzzx6emrHA.mp4",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/af920cbb-9843-08a6-e991-705bbe7edff8-1.mp4",
+      "contentType": "video/mp4",
+      "bytes": 3137624
+    },
+    {
+      "creativeId": "af920cbb-9843-08a6-e991-705bbe7edff8",
+      "sourceUrl": "https://adint-assets.appmagic.rocks/f/f0/f09/f097/f0975/f09756/f09756f7-9b61-0a93-fc80-6befa6e9e6c2/AQPFonc7MHADxoVsMHsLZ7gaq2LWqx1JlM7fuzO9MYd8DIRAosnEnu7Xt0tQVFudnJfbqwoMZJpVPk8P17nngTeaeNqDpFhKwO2ZWzzx6emrHA.mp4.frame.0.00.jpg",
+      "savedTo": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media/af920cbb-9843-08a6-e991-705bbe7edff8-2.jpg",
+      "contentType": "image/jpeg",
+      "bytes": 47156
+    }
+  ],
+  "artifacts": {
+    "directory": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app",
+    "mediaDirectory": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/media",
+    "manifestPath": "/Users/maiducgiang/Documents/New project 2/data/google-play-app.getfluently.app/manifest.json"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "creative": {
+    "id": "2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f",
+    "store": 1,
+    "storeApplicationId": "app.getfluently.app",
+    "targetUrl": "https://play.google.com/store/apps/details?id=app.getfluently.app",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPbyjIzlUI6wAAq96hoFv9Y52lIKZpaOeHmd1H9ZXKmpPDziRcNluToO-NM8f98YV0pMCUD2e-hWetVeSgcnk3kOYhSFwCpm12DvO2YhB50wQ.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/2/2f/2f8/2f83/2f833/2f8337/2f8337a0-bad6-0f80-ffa7-c625d0a7fa6f/AQPbyjIzlUI6wAAq96hoFv9Y52lIKZpaOeHmd1H9ZXKmpPDziRcNluToO-NM8f98YV0pMCUD2e-hWetVeSgcnk3kOYhSFwCpm12DvO2YhB50wQ.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 34.208333
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-04-01",
+    "score": 506,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      1281788600592035
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-04-01",
+      "score": 34
+    },
+    {
+      "date": "2026-04-02",
+      "score": 205
+    },
+    {
+      "date": "2026-04-03",
+      "score": 267
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "com.facebook.katana",
+      "score": 506
+    }
+  ],
+  "countries": [
+    {
+      "country": "ES",
+      "score": 13
+    },
+    {
+      "country": "FI",
+      "score": 7
+    },
+    {
+      "country": "DE",
+      "score": 12
+    },
+    {
+      "country": "NL",
+      "score": 8
+    },
+    {
+      "country": "PT",
+      "score": 11
+    },
+    {
+      "country": "FR",
+      "score": 34
+    },
+    {
+      "country": "PL",
+      "score": 42
+    },
+    {
+      "country": "GB",
+      "score": 335
+    },
+    {
+      "country": "IT",
+      "score": 44
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 506
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 506
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 506
+    }
+  ],
+  "childCount": 1
+}

@@ -1,0 +1,100 @@
+{
+  "creative": {
+    "id": "71c40768-79f3-03ad-f45e-8f499671fb8c",
+    "store": 2,
+    "storeApplicationId": "6478287397",
+    "targetUrl": "https://apps.apple.com/app/id6478287397",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQPG9fs2P9HbLmouIgIS9uvzkAflrulSGfPs-7FIsrgEYvxyZBn__z7qowfvHLJ1jhklyqyHQOjPq75p2Aj9OetAOqCmL5Ruu1EH-Ls92pAjmQ.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/7/71/71c/71c4/71c40/71c407/71c40768-79f3-03ad-f45e-8f499671fb8c/AQPG9fs2P9HbLmouIgIS9uvzkAflrulSGfPs-7FIsrgEYvxyZBn__z7qowfvHLJ1jhklyqyHQOjPq75p2Aj9OetAOqCmL5Ruu1EH-Ls92pAjmQ.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 92.466667
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-04-09",
+    "score": 58052,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      1865318344139713
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-04-09",
+      "score": 5064
+    },
+    {
+      "date": "2026-04-10",
+      "score": 3551
+    },
+    {
+      "date": "2026-04-11",
+      "score": 3078
+    },
+    {
+      "date": "2026-04-12",
+      "score": 12271
+    },
+    {
+      "date": "2026-04-13",
+      "score": 14096
+    },
+    {
+      "date": "2026-04-14",
+      "score": 12958
+    },
+    {
+      "date": "2026-04-15",
+      "score": 7034
+    }
+  ],
+  "apps": [
+    {
+      "store": 2,
+      "storeApplicationId": "284882215",
+      "score": 58052
+    }
+  ],
+  "countries": [
+    {
+      "country": "GB",
+      "score": 9325
+    },
+    {
+      "country": "AU",
+      "score": 2556
+    },
+    {
+      "country": "US",
+      "score": 43540
+    },
+    {
+      "country": "CA",
+      "score": 2631
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 58052
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 58052
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "ios",
+      "score": 58052
+    }
+  ],
+  "childCount": 1
+}

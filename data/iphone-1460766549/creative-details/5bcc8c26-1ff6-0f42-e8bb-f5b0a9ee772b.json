@@ -1,0 +1,223 @@
+{
+  "creative": {
+    "id": "5bcc8c26-1ff6-0f42-e8bb-f5b0a9ee772b",
+    "store": 2,
+    "storeApplicationId": "1460766549",
+    "targetUrl": "https://apps.apple.com/app/id1460766549",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQM5ahL-gEdwY5Ng266v6XnEPOM0jhgCxf4-Pun227fhhDcVJHkzZ9yT0Ve3eaxB3dzObs8JPQwrTvJjOI1MpBpfUC_Za189ERDeXYQZa0nNRg.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/5/5b/5bc/5bcc/5bcc8/5bcc8c/5bcc8c26-1ff6-0f42-e8bb-f5b0a9ee772b/AQM5ahL-gEdwY5Ng266v6XnEPOM0jhgCxf4-Pun227fhhDcVJHkzZ9yT0Ve3eaxB3dzObs8JPQwrTvJjOI1MpBpfUC_Za189ERDeXYQZa0nNRg.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 63.263263
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-04-02",
+    "score": 4235,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      1235925471654977,
+      1645957260060970,
+      1540438537543421,
+      2699064690493231
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-04-02",
+      "score": 6
+    },
+    {
+      "date": "2026-04-03",
+      "score": 18
+    },
+    {
+      "date": "2026-04-04",
+      "score": 34
+    },
+    {
+      "date": "2026-04-05",
+      "score": 38
+    },
+    {
+      "date": "2026-04-06",
+      "score": 46
+    },
+    {
+      "date": "2026-04-07",
+      "score": 63
+    },
+    {
+      "date": "2026-04-08",
+      "score": 68
+    },
+    {
+      "date": "2026-04-09",
+      "score": 91
+    },
+    {
+      "date": "2026-04-10",
+      "score": 87
+    },
+    {
+      "date": "2026-04-11",
+      "score": 91
+    },
+    {
+      "date": "2026-04-12",
+      "score": 83
+    },
+    {
+      "date": "2026-04-13",
+      "score": 88
+    },
+    {
+      "date": "2026-04-14",
+      "score": 122
+    },
+    {
+      "date": "2026-04-15",
+      "score": 116
+    },
+    {
+      "date": "2026-04-16",
+      "score": 107
+    },
+    {
+      "date": "2026-04-17",
+      "score": 115
+    },
+    {
+      "date": "2026-04-18",
+      "score": 112
+    },
+    {
+      "date": "2026-04-19",
+      "score": 100
+    },
+    {
+      "date": "2026-04-20",
+      "score": 99
+    },
+    {
+      "date": "2026-04-21",
+      "score": 109
+    },
+    {
+      "date": "2026-04-22",
+      "score": 113
+    },
+    {
+      "date": "2026-04-23",
+      "score": 166
+    },
+    {
+      "date": "2026-04-24",
+      "score": 148
+    },
+    {
+      "date": "2026-04-25",
+      "score": 135
+    },
+    {
+      "date": "2026-04-26",
+      "score": 163
+    },
+    {
+      "date": "2026-04-27",
+      "score": 129
+    },
+    {
+      "date": "2026-04-28",
+      "score": 118
+    },
+    {
+      "date": "2026-04-29",
+      "score": 162
+    },
+    {
+      "date": "2026-04-30",
+      "score": 118
+    },
+    {
+      "date": "2026-05-01",
+      "score": 120
+    },
+    {
+      "date": "2026-05-02",
+      "score": 164
+    },
+    {
+      "date": "2026-05-03",
+      "score": 130
+    },
+    {
+      "date": "2026-05-04",
+      "score": 191
+    },
+    {
+      "date": "2026-05-05",
+      "score": 172
+    },
+    {
+      "date": "2026-05-06",
+      "score": 144
+    },
+    {
+      "date": "2026-05-07",
+      "score": 116
+    },
+    {
+      "date": "2026-05-08",
+      "score": 149
+    },
+    {
+      "date": "2026-05-09",
+      "score": 97
+    },
+    {
+      "date": "2026-05-10",
+      "score": 107
+    }
+  ],
+  "apps": [
+    {
+      "store": 2,
+      "storeApplicationId": "284882215",
+      "score": 4235
+    }
+  ],
+  "countries": [
+    {
+      "country": "TW",
+      "score": 1603
+    },
+    {
+      "country": "HK",
+      "score": 2632
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 4235
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 4235
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "ios",
+      "score": 4235
+    }
+  ],
+  "childCount": 1
+}

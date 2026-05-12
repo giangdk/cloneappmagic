@@ -1,0 +1,590 @@
+{
+  "creative": {
+    "id": "8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c",
+    "store": 1,
+    "storeApplicationId": "com.duolingo",
+    "targetUrl": "https://play.google.com/store/apps/details?id=com.duolingo",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/yt/l/lr/lrH/lrH7/lrH7C/lrH7Ck/lrH7CkZxr3o.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/8/84/842/8426/8426c/8426c0/8426c0c7-b2c9-0b03-eb2f-40a9259d2b1c/lrH7CkZxr3o.mp4.frame.7.49.jpg",
+    "videoInfo": {
+      "duration": 29.966667
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-01-26",
+    "score": 7232524,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": null
+  },
+  "history": [
+    {
+      "date": "2026-01-26",
+      "score": 92865
+    },
+    {
+      "date": "2026-01-27",
+      "score": 136979
+    },
+    {
+      "date": "2026-01-28",
+      "score": 221587
+    },
+    {
+      "date": "2026-01-29",
+      "score": 257449
+    },
+    {
+      "date": "2026-01-30",
+      "score": 226586
+    },
+    {
+      "date": "2026-01-31",
+      "score": 181468
+    },
+    {
+      "date": "2026-02-01",
+      "score": 131576
+    },
+    {
+      "date": "2026-02-02",
+      "score": 157429
+    },
+    {
+      "date": "2026-02-03",
+      "score": 169077
+    },
+    {
+      "date": "2026-02-04",
+      "score": 183037
+    },
+    {
+      "date": "2026-02-05",
+      "score": 177658
+    },
+    {
+      "date": "2026-02-06",
+      "score": 190296
+    },
+    {
+      "date": "2026-02-07",
+      "score": 175912
+    },
+    {
+      "date": "2026-02-08",
+      "score": 145861
+    },
+    {
+      "date": "2026-02-09",
+      "score": 123631
+    },
+    {
+      "date": "2026-02-10",
+      "score": 118727
+    },
+    {
+      "date": "2026-02-11",
+      "score": 126405
+    },
+    {
+      "date": "2026-02-12",
+      "score": 107308
+    },
+    {
+      "date": "2026-02-13",
+      "score": 91964
+    },
+    {
+      "date": "2026-02-14",
+      "score": 70700
+    },
+    {
+      "date": "2026-02-15",
+      "score": 79559
+    },
+    {
+      "date": "2026-02-16",
+      "score": 81081
+    },
+    {
+      "date": "2026-02-17",
+      "score": 93385
+    },
+    {
+      "date": "2026-02-18",
+      "score": 94036
+    },
+    {
+      "date": "2026-02-19",
+      "score": 90703
+    },
+    {
+      "date": "2026-02-20",
+      "score": 84890
+    },
+    {
+      "date": "2026-02-21",
+      "score": 78957
+    },
+    {
+      "date": "2026-02-22",
+      "score": 79186
+    },
+    {
+      "date": "2026-02-23",
+      "score": 71859
+    },
+    {
+      "date": "2026-02-24",
+      "score": 67627
+    },
+    {
+      "date": "2026-02-25",
+      "score": 66682
+    },
+    {
+      "date": "2026-02-26",
+      "score": 64316
+    },
+    {
+      "date": "2026-02-27",
+      "score": 60250
+    },
+    {
+      "date": "2026-02-28",
+      "score": 53989
+    },
+    {
+      "date": "2026-03-01",
+      "score": 50891
+    },
+    {
+      "date": "2026-03-02",
+      "score": 49984
+    },
+    {
+      "date": "2026-03-03",
+      "score": 52472
+    },
+    {
+      "date": "2026-03-04",
+      "score": 64961
+    },
+    {
+      "date": "2026-03-05",
+      "score": 75341
+    },
+    {
+      "date": "2026-03-06",
+      "score": 81646
+    },
+    {
+      "date": "2026-03-07",
+      "score": 82330
+    },
+    {
+      "date": "2026-03-08",
+      "score": 76515
+    },
+    {
+      "date": "2026-03-09",
+      "score": 66405
+    },
+    {
+      "date": "2026-03-10",
+      "score": 56375
+    },
+    {
+      "date": "2026-03-11",
+      "score": 62024
+    },
+    {
+      "date": "2026-03-12",
+      "score": 71153
+    },
+    {
+      "date": "2026-03-13",
+      "score": 74455
+    },
+    {
+      "date": "2026-03-14",
+      "score": 71367
+    },
+    {
+      "date": "2026-03-15",
+      "score": 69907
+    },
+    {
+      "date": "2026-03-16",
+      "score": 72527
+    },
+    {
+      "date": "2026-03-17",
+      "score": 65553
+    },
+    {
+      "date": "2026-03-18",
+      "score": 56878
+    },
+    {
+      "date": "2026-03-19",
+      "score": 50427
+    },
+    {
+      "date": "2026-03-20",
+      "score": 51640
+    },
+    {
+      "date": "2026-03-21",
+      "score": 60859
+    },
+    {
+      "date": "2026-03-22",
+      "score": 62841
+    },
+    {
+      "date": "2026-03-23",
+      "score": 51498
+    },
+    {
+      "date": "2026-03-24",
+      "score": 33256
+    },
+    {
+      "date": "2026-03-25",
+      "score": 25269
+    },
+    {
+      "date": "2026-03-26",
+      "score": 44654
+    },
+    {
+      "date": "2026-03-27",
+      "score": 77877
+    },
+    {
+      "date": "2026-03-28",
+      "score": 95036
+    },
+    {
+      "date": "2026-03-29",
+      "score": 92886
+    },
+    {
+      "date": "2026-03-30",
+      "score": 76123
+    },
+    {
+      "date": "2026-03-31",
+      "score": 66034
+    },
+    {
+      "date": "2026-04-01",
+      "score": 63568
+    },
+    {
+      "date": "2026-04-02",
+      "score": 55508
+    },
+    {
+      "date": "2026-04-03",
+      "score": 49701
+    },
+    {
+      "date": "2026-04-04",
+      "score": 34560
+    },
+    {
+      "date": "2026-04-05",
+      "score": 29359
+    },
+    {
+      "date": "2026-04-06",
+      "score": 32900
+    },
+    {
+      "date": "2026-04-07",
+      "score": 44099
+    },
+    {
+      "date": "2026-04-08",
+      "score": 51539
+    },
+    {
+      "date": "2026-04-09",
+      "score": 48243
+    },
+    {
+      "date": "2026-04-10",
+      "score": 42074
+    },
+    {
+      "date": "2026-04-11",
+      "score": 36486
+    },
+    {
+      "date": "2026-04-12",
+      "score": 36724
+    },
+    {
+      "date": "2026-04-13",
+      "score": 41898
+    },
+    {
+      "date": "2026-04-14",
+      "score": 43988
+    },
+    {
+      "date": "2026-04-15",
+      "score": 42222
+    },
+    {
+      "date": "2026-04-16",
+      "score": 36312
+    },
+    {
+      "date": "2026-04-17",
+      "score": 31533
+    },
+    {
+      "date": "2026-04-18",
+      "score": 27260
+    },
+    {
+      "date": "2026-04-19",
+      "score": 21379
+    },
+    {
+      "date": "2026-04-20",
+      "score": 18009
+    },
+    {
+      "date": "2026-04-21",
+      "score": 17751
+    },
+    {
+      "date": "2026-04-22",
+      "score": 17923
+    },
+    {
+      "date": "2026-04-23",
+      "score": 17084
+    },
+    {
+      "date": "2026-04-24",
+      "score": 15570
+    },
+    {
+      "date": "2026-04-25",
+      "score": 18147
+    },
+    {
+      "date": "2026-04-26",
+      "score": 21139
+    },
+    {
+      "date": "2026-04-27",
+      "score": 24785
+    },
+    {
+      "date": "2026-04-28",
+      "score": 24220
+    },
+    {
+      "date": "2026-04-29",
+      "score": 21760
+    },
+    {
+      "date": "2026-04-30",
+      "score": 18100
+    },
+    {
+      "date": "2026-05-01",
+      "score": 17774
+    },
+    {
+      "date": "2026-05-02",
+      "score": 17484
+    },
+    {
+      "date": "2026-05-03",
+      "score": 14715
+    },
+    {
+      "date": "2026-05-04",
+      "score": 10548
+    },
+    {
+      "date": "2026-05-05",
+      "score": 7168
+    },
+    {
+      "date": "2026-05-06",
+      "score": 6912
+    },
+    {
+      "date": "2026-05-07",
+      "score": 6849
+    },
+    {
+      "date": "2026-05-08",
+      "score": 7733
+    },
+    {
+      "date": "2026-05-09",
+      "score": 8274
+    },
+    {
+      "date": "2026-05-10",
+      "score": 9007
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "com.google.android.youtube",
+      "score": 7232524
+    }
+  ],
+  "countries": [
+    {
+      "country": "CA",
+      "score": 56536
+    },
+    {
+      "country": "CL",
+      "score": 4718
+    },
+    {
+      "country": "IT",
+      "score": 777217
+    },
+    {
+      "country": "AE",
+      "score": 192
+    },
+    {
+      "country": "AU",
+      "score": 6629
+    },
+    {
+      "country": "MX",
+      "score": 63279
+    },
+    {
+      "country": "PL",
+      "score": 2699930
+    },
+    {
+      "country": "SG",
+      "score": 285
+    },
+    {
+      "country": "TR",
+      "score": 19041
+    },
+    {
+      "country": "NL",
+      "score": 200540
+    },
+    {
+      "country": "CH",
+      "score": 36279
+    },
+    {
+      "country": "KR",
+      "score": 12658
+    },
+    {
+      "country": "FR",
+      "score": 758651
+    },
+    {
+      "country": "UA",
+      "score": 5460
+    },
+    {
+      "country": "JP",
+      "score": 451347
+    },
+    {
+      "country": "ID",
+      "score": 6617
+    },
+    {
+      "country": "IL",
+      "score": 58932
+    },
+    {
+      "country": "TW",
+      "score": 20
+    },
+    {
+      "country": "KZ",
+      "score": 468
+    },
+    {
+      "country": "DE",
+      "score": 94989
+    },
+    {
+      "country": "SA",
+      "score": 381
+    },
+    {
+      "country": "US",
+      "score": 21934
+    },
+    {
+      "country": "GB",
+      "score": 9821
+    },
+    {
+      "country": "PT",
+      "score": 192852
+    },
+    {
+      "country": "PK",
+      "score": 5695
+    },
+    {
+      "country": "BR",
+      "score": 63325
+    },
+    {
+      "country": "ES",
+      "score": 1603593
+    },
+    {
+      "country": "IN",
+      "score": 38806
+    },
+    {
+      "country": "FI",
+      "score": 42329
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "youtube",
+      "score": 7232524
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Youtube",
+      "score": 7232524
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 7232524
+    }
+  ],
+  "childCount": 1
+}

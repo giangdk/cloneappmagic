@@ -1,0 +1,142 @@
+{
+  "creative": {
+    "id": "e864f65f-011c-06ff-e187-31b036e8cc50",
+    "store": 1,
+    "storeApplicationId": "com.codeway.aitutor",
+    "targetUrl": "https://play.google.com/store/apps/details?id=com.codeway.aitutor",
+    "type": "video",
+    "videoUrl": "https://adint-assets.appmagic.rocks/fblib/o1/v/t2/f2/m366/AQNHvilV4qmTPjX93de2sIPqw-0hOb65CEbUuUoCLGDVPJ5GlkSXVTS2fu9O7iVVE3gUCk43M836WL_uWsCFhjmcTMz_ESpO1-w-RRij_4nMlg.mp4",
+    "videoScreenshot": "https://adint-assets.appmagic.rocks/e/e8/e86/e864/e864f/e864f6/e864f65f-011c-06ff-e187-31b036e8cc50/AQNHvilV4qmTPjX93de2sIPqw-0hOb65CEbUuUoCLGDVPJ5GlkSXVTS2fu9O7iVVE3gUCk43M836WL_uWsCFhjmcTMz_ESpO1-w-RRij_4nMlg.mp4.frame.0.00.jpg",
+    "videoInfo": {
+      "duration": 78.133333
+    },
+    "endImageUrl": "",
+    "htmlUrl": "",
+    "htmlScreenshot": "",
+    "isPlayable": false,
+    "createdDate": "2026-02-10",
+    "score": 72016,
+    "scorePrc": 1,
+    "web2app": false,
+    "days": 0,
+    "ad_archive_ids": [
+      4287934001460999,
+      4076395422612186,
+      2343833392794201
+    ]
+  },
+  "history": [
+    {
+      "date": "2026-02-10",
+      "score": 14300
+    },
+    {
+      "date": "2026-02-11",
+      "score": 15959
+    },
+    {
+      "date": "2026-02-12",
+      "score": 9857
+    },
+    {
+      "date": "2026-02-13",
+      "score": 8240
+    },
+    {
+      "date": "2026-02-14",
+      "score": 11734
+    },
+    {
+      "date": "2026-02-15",
+      "score": 9040
+    },
+    {
+      "date": "2026-02-16",
+      "score": 629
+    },
+    {
+      "date": "2026-02-17",
+      "score": 264
+    },
+    {
+      "date": "2026-02-18",
+      "score": 269
+    },
+    {
+      "date": "2026-02-19",
+      "score": 298
+    },
+    {
+      "date": "2026-02-20",
+      "score": 457
+    },
+    {
+      "date": "2026-02-21",
+      "score": 373
+    },
+    {
+      "date": "2026-02-22",
+      "score": 596
+    }
+  ],
+  "apps": [
+    {
+      "store": 1,
+      "storeApplicationId": "com.facebook.katana",
+      "score": 72016
+    }
+  ],
+  "countries": [
+    {
+      "country": "IT",
+      "score": 12
+    },
+    {
+      "country": "FR",
+      "score": 11
+    },
+    {
+      "country": "ES",
+      "score": 8
+    },
+    {
+      "country": "FI",
+      "score": 6
+    },
+    {
+      "country": "PL",
+      "score": 1486
+    },
+    {
+      "country": "GB",
+      "score": 70304
+    },
+    {
+      "country": "DE",
+      "score": 82
+    },
+    {
+      "country": "NL",
+      "score": 107
+    }
+  ],
+  "networks": [
+    {
+      "adNetwork": "facebook",
+      "score": 72016
+    }
+  ],
+  "ad_sources": [
+    {
+      "adSource": "Facebook",
+      "score": 72016
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "android",
+      "score": 72016
+    }
+  ],
+  "childCount": 1
+}

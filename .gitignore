@@ -1,5 +1,6 @@
 node_modules/
 dist/
 .env
+.drive-oauth-token.json
 playwright-report/
 test-results/

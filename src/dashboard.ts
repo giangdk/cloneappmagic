@@ -95,6 +95,37 @@ export function dashboardHtml() {
       font-weight: 800;
       text-transform: uppercase;
     }
+    .drive-connect {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .drive-connect input {
+      width: 100%;
+      height: 32px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0 10px;
+      background: #fff;
+      color: var(--text);
+      font-size: 12px;
+    }
+    .drive-connect button {
+      height: 32px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      color: var(--text);
+      font-weight: 700;
+      padding: 0 10px;
+    }
+    .side-hint {
+      margin: 0 0 10px;
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
     .app-row {
       width: 100%;
       display: flex;
@@ -759,6 +790,12 @@ export function dashboardHtml() {
   </div>
   <div class="layout">
     <aside class="sidebar">
+      <h3 class="side-title">Google Drive</h3>
+      <div class="drive-connect">
+        <input id="driveFolderInput" placeholder="Dán link folder Drive hoặc ID" />
+        <button id="driveConnectBtn">Kết nối</button>
+      </div>
+      <p class="side-hint">Để trống nếu muốn xem dữ liệu local trong thư mục data.</p>
       <h3 class="side-title">Native apps</h3>
       <div id="apps"></div>
     </aside>
@@ -777,11 +814,12 @@ export function dashboardHtml() {
     </div>
   </div>
   <script>
-    const state = { apps: [], activeSlug: "", dashboard: null, tab: "summary", search: "", sort: "score", period: "last30" };
+    const state = { apps: [], activeSlug: "", dashboard: null, tab: "summary", search: "", sort: "score", period: "last30", driveFolder: "" };
     const appListEl = document.querySelector("#apps");
     const detailEl = document.querySelector("#detail");
     const modal = document.querySelector("#modal");
     const modalBody = document.querySelector("#modalBody");
+    const driveFolderInput = document.querySelector("#driveFolderInput");
     const colors = ["#1684ff", "#16b96d", "#ff4b55", "#ff8a00", "#5b8def", "#37c96b", "#b35cff", "#9aa4aa"];
 
     document.querySelector("#closeModal").addEventListener("click", closeModal);
@@ -791,10 +829,25 @@ export function dashboardHtml() {
       renderApps();
     });
 
+    document.querySelector("#driveConnectBtn").addEventListener("click", () => {
+      state.driveFolder = driveFolderInput.value.trim();
+      syncDriveQueryToUrl();
+      loadApps();
+    });
+
+    driveFolderInput.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter") return;
+      state.driveFolder = driveFolderInput.value.trim();
+      syncDriveQueryToUrl();
+      loadApps();
+    });
+
+    initDriveFolderFromUrl();
+
     loadApps();
 
     async function loadApps() {
-      state.apps = await fetch("/api/apps").then((res) => res.json());
+      state.apps = await fetch(apiUrl("/api/apps")).then((res) => res.json());
       renderApps();
       if (state.apps[0]) loadDashboard(state.apps[0].slug);
       else detailEl.innerHTML = '<div class="empty">Chưa có dữ liệu crawl trong thư mục data.</div>';
@@ -803,9 +856,30 @@ export function dashboardHtml() {
     async function loadDashboard(slug) {
       state.activeSlug = slug;
       state.tab = "summary";
-      state.dashboard = await fetch('/api/apps/' + encodeURIComponent(slug) + '/dashboard').then((res) => res.json());
+      state.dashboard = await fetch(apiUrl('/api/apps/' + encodeURIComponent(slug) + '/dashboard')).then((res) => res.json());
       renderApps();
       renderDashboard();
+    }
+
+    function initDriveFolderFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const folder = params.get("driveFolder") || "";
+      state.driveFolder = folder;
+      driveFolderInput.value = folder;
+    }
+
+    function syncDriveQueryToUrl() {
+      const url = new URL(window.location.href);
+      if (state.driveFolder) url.searchParams.set("driveFolder", state.driveFolder);
+      else url.searchParams.delete("driveFolder");
+      history.replaceState(null, "", url.toString());
+    }
+
+    function apiUrl(basePath) {
+      if (!state.driveFolder) return basePath;
+      const url = new URL(basePath, window.location.origin);
+      url.searchParams.set("driveFolder", state.driveFolder);
+      return url.pathname + url.search;
     }
 
     function renderApps() {
@@ -1039,18 +1113,20 @@ export function dashboardHtml() {
     }
 
     function renderFiles(data) {
+      const jsonLinks = data.jsonFileLinks || data.jsonFiles.map((name) => ({ name, url: '/data/' + encodeURIComponent(data.slug) + '/' + encodeURIComponent(name) }));
+      const mediaLinks = data.mediaLinks || data.media.map((name) => ({ name, url: '/data/' + encodeURIComponent(data.slug) + '/media/' + encodeURIComponent(name) }));
       return \`
         <div class="panel-grid">
           <div class="card section-card">
             <h2>Raw JSON</h2>
             <table class="country-table"><tbody>
-              \${data.jsonFiles.map((file) => '<tr><td>' + escapeHtml(file) + '</td><td class="num"><a target="_blank" href="/data/' + encodeURIComponent(data.slug) + '/' + encodeURIComponent(file) + '">Open</a></td></tr>').join("")}
+              \${jsonLinks.map((file) => '<tr><td>' + escapeHtml(file.name) + '</td><td class="num"><a target="_blank" href="' + escapeAttr(file.url) + '">Open</a></td></tr>').join("")}
             </tbody></table>
           </div>
           <div class="card section-card">
             <h2>Media</h2>
             <table class="country-table"><tbody>
-              \${data.media.slice(0, 160).map((file) => '<tr><td>' + escapeHtml(file) + '</td><td class="num"><a target="_blank" href="/data/' + encodeURIComponent(data.slug) + '/media/' + encodeURIComponent(file) + '">Open</a></td></tr>').join("")}
+              \${mediaLinks.slice(0, 160).map((file) => '<tr><td>' + escapeHtml(file.name) + '</td><td class="num"><a target="_blank" href="' + escapeAttr(file.url) + '">Open</a></td></tr>').join("")}
             </tbody></table>
           </div>
         </div>

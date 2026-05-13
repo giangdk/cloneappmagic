@@ -6,6 +6,7 @@ import { pinoHttp } from "pino-http";
 import { z } from "zod";
 import { config } from "./config.js";
 import { dashboardHtml } from "./dashboard.js";
+import { isDriveConfigured, listDriveApps, readDriveDashboardData, readDriveStoredApp, resolveDriveFolderId } from "./driveData.js";
 import { crawlAppMagicProduct, listStoredApps, readStoredApp } from "./scrapers/appmagic.js";
 
 const crawlRequestSchema = z.object({
@@ -39,6 +40,11 @@ app.get("/", (_req, res) => {
 
 app.get("/api/apps", async (_req, res, next) => {
   try {
+    const driveConfig = getDriveReadConfig(_req);
+    if (driveConfig) {
+      res.json(await listDriveApps(driveConfig));
+      return;
+    }
     res.json(await listStoredApps());
   } catch (error) {
     next(error);
@@ -47,6 +53,11 @@ app.get("/api/apps", async (_req, res, next) => {
 
 app.get("/api/apps/:slug", async (req, res, next) => {
   try {
+    const driveConfig = getDriveReadConfig(req);
+    if (driveConfig) {
+      res.json(await readDriveStoredApp(driveConfig, req.params.slug));
+      return;
+    }
     res.json(await readStoredApp(req.params.slug));
   } catch (error) {
     next(error);
@@ -55,6 +66,11 @@ app.get("/api/apps/:slug", async (req, res, next) => {
 
 app.get("/api/apps/:slug/dashboard", async (req, res, next) => {
   try {
+    const driveConfig = getDriveReadConfig(req);
+    if (driveConfig) {
+      res.json(await readDriveDashboardData(driveConfig, req.params.slug));
+      return;
+    }
     res.json(await readDashboardData(req.params.slug));
   } catch (error) {
     next(error);
@@ -135,7 +151,9 @@ async function readDashboardData(slug: string) {
     countries: sortByNumber(countries, "Last30DaysRevenue"),
     ads,
     media,
+    mediaLinks: media.map((name) => ({ name, url: `/data/${encodeURIComponent(safeSlug)}/media/${encodeURIComponent(name)}` })),
     jsonFiles,
+    jsonFileLinks: jsonFiles.map((name) => ({ name, url: `/data/${encodeURIComponent(safeSlug)}/${encodeURIComponent(name)}` })),
     totals: {
       last30Revenue: sum(countries, "Last30DaysRevenue"),
       last30Downloads: sum(countries, "Last30DaysDownloads"),
@@ -206,6 +224,18 @@ function countrySegments(rows: Array<Record<string, unknown>>, key: string) {
     revenuePercent: Number(row.Last30DaysRevenuePercent ?? 0),
     downloadsPercent: Number(row.Last30DaysDownloadsPercent ?? 0)
   }));
+}
+
+function getDriveReadConfig(req: express.Request) {
+  const rawFolderInput = typeof req.query.driveFolder === "string" ? req.query.driveFolder : config.driveFolderId;
+  const folderId = resolveDriveFolderId(rawFolderInput);
+  const apiKey = typeof req.query.driveApiKey === "string" ? req.query.driveApiKey : config.googleDriveApiKey;
+
+  if (!folderId && rawFolderInput) {
+    throw new Error("Invalid driveFolder. Provide Google Drive folder ID or folder link.");
+  }
+  if (!isDriveConfigured(folderId, apiKey)) return undefined;
+  return { folderId: folderId!, apiKey: apiKey! };
 }
 
 function renderIndexHtml() {

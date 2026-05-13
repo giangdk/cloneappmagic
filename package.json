@@ -8,6 +8,7 @@
     "dev": "tsx watch src/server.ts",
     "start": "node dist/server.js",
     "crawl": "tsx src/cli.ts",
+    "drive:upload": "tsx src/driveUploadCli.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

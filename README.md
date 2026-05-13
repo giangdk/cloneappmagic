@@ -63,3 +63,46 @@ Body:
   "outputDir": "data"
 }
 ```
+
+## Upload data len Google Drive (OAuth local)
+
+Khong can gui token cho assistant. Ban dang nhap OAuth tren may cua ban, token duoc luu local.
+
+1) Tao OAuth Client ID (Desktop app) trong Google Cloud Console, sau do set `.env`:
+
+```bash
+GOOGLE_OAUTH_CLIENT_ID=...
+GOOGLE_OAUTH_CLIENT_SECRET=...
+GOOGLE_DRIVE_TOKEN_FILE=.drive-oauth-token.json
+```
+
+2) Chay upload thu muc local `data` len folder Drive:
+
+```bash
+npm run drive:upload -- --folder "https://drive.google.com/drive/folders/1HgPpr_47M519J22SSqybz1V9u0boweGj" --source data --target data
+```
+
+Lan dau tien command se mo browser yeu cau ban login Google va cap quyen Drive. Tu lan sau se tu refresh token.
+
+Lenh se:
+- Tao/lay thu muc con `data` trong folder Drive dich
+- Upload file moi va update file da ton tai
+
+## Hien thi du lieu tu Google Drive
+
+Co 2 cach:
+
+1) Cau hinh qua `.env`:
+
+```bash
+DRIVE_FOLDER_URL=https://drive.google.com/drive/folders/1HgPpr_47M519J22SSqybz1V9u0boweGj
+GOOGLE_DRIVE_API_KEY=...
+```
+
+2) Hoac nhap link folder truc tiep tren dashboard (o sidebar "Google Drive")
+
+Sau do chay:
+
+```bash
+npm run dev
+```

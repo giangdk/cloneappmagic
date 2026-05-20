@@ -7,7 +7,7 @@ import { z } from "zod";
 import { config } from "./config.js";
 import { dashboardHtml } from "./dashboard.js";
 import { isDriveConfigured, listDriveApps, readDriveDashboardData, readDriveStoredApp, resolveDriveFolderId } from "./driveData.js";
-import { crawlAppMagicProduct, listStoredApps, readStoredApp } from "./scrapers/appmagic.js";
+import { crawlAppMagicProduct } from "./scrapers/appmagic.js";
 
 const crawlRequestSchema = z.object({
   url: z.string().url(),
@@ -40,12 +40,7 @@ app.get("/", (_req, res) => {
 
 app.get("/api/apps", async (_req, res, next) => {
   try {
-    const driveConfig = getDriveReadConfig(_req);
-    if (driveConfig) {
-      res.json(await listDriveApps(driveConfig));
-      return;
-    }
-    res.json(await listStoredApps());
+    res.json(await listDriveApps(getDriveReadConfig(_req)));
   } catch (error) {
     next(error);
   }
@@ -53,12 +48,7 @@ app.get("/api/apps", async (_req, res, next) => {
 
 app.get("/api/apps/:slug", async (req, res, next) => {
   try {
-    const driveConfig = getDriveReadConfig(req);
-    if (driveConfig) {
-      res.json(await readDriveStoredApp(driveConfig, req.params.slug));
-      return;
-    }
-    res.json(await readStoredApp(req.params.slug));
+    res.json(await readDriveStoredApp(getDriveReadConfig(req), req.params.slug));
   } catch (error) {
     next(error);
   }
@@ -66,18 +56,11 @@ app.get("/api/apps/:slug", async (req, res, next) => {
 
 app.get("/api/apps/:slug/dashboard", async (req, res, next) => {
   try {
-    const driveConfig = getDriveReadConfig(req);
-    if (driveConfig) {
-      res.json(await readDriveDashboardData(driveConfig, req.params.slug));
-      return;
-    }
-    res.json(await readDashboardData(req.params.slug));
+    res.json(await readDriveDashboardData(getDriveReadConfig(req), req.params.slug));
   } catch (error) {
     next(error);
   }
 });
-
-app.use("/data", express.static(config.outputDir));
 
 app.post("/crawl/appmagic/product", async (req, res, next) => {
   try {
@@ -234,7 +217,9 @@ function getDriveReadConfig(req: express.Request) {
   if (!folderId && rawFolderInput) {
     throw new Error("Invalid driveFolder. Provide Google Drive folder ID or folder link.");
   }
-  if (!isDriveConfigured(folderId, apiKey)) return undefined;
+  if (!isDriveConfigured(folderId, apiKey)) {
+    throw new Error("Drive data source is required. Set DRIVE_FOLDER_ID and GOOGLE_DRIVE_API_KEY.");
+  }
   return { folderId: folderId!, apiKey: apiKey! };
 }
 
